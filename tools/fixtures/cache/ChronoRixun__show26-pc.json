@@ -1,0 +1,30 @@
+[
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<h2>Downloads</h2><p>Download text.</p><h2>New in 0.1.2</h2><ul><li>Show 26 change.</li></ul><h2>Known limitations</h2><ul><li>6 GB cards can slow down.</li></ul>",
+  "created_at": "2026-11-28T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/v0.1.2",
+  "name": "v0.1.2",
+  "prerelease": false,
+  "published_at": "2026-11-28T10:00:00Z",
+  "tag_name": "v0.1.2"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<p>Old beta.</p>",
+  "created_at": "2026-11-27T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/v0.1.1",
+  "name": "v0.1.1",
+  "prerelease": true,
+  "published_at": "2026-11-27T10:00:00Z",
+  "tag_name": "v0.1.1"
+ }
+]

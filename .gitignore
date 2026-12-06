@@ -1,0 +1,13 @@
+# Fetched release data and build output
+/cache/
+/site/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

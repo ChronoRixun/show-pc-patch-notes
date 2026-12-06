@@ -1,0 +1,30 @@
+[
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<h2>What's fixed</h2><ul><li>Show 24 fix.</li></ul>",
+  "created_at": "2026-11-27T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.1.0",
+  "name": "set-v0.1.0",
+  "prerelease": false,
+  "published_at": "2026-11-27T10:00:00Z",
+  "tag_name": "set-v0.1.0"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "someone-else"
+  },
+  "body_html": "<p>Upstream release.</p>",
+  "created_at": "2026-11-26T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.0.9",
+  "name": "set-v0.0.9",
+  "prerelease": false,
+  "published_at": "2026-11-26T10:00:00Z",
+  "tag_name": "set-v0.0.9"
+ }
+]

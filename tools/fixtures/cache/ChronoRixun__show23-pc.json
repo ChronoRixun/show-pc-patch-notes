@@ -1,0 +1,72 @@
+[
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<h2>What's new</h2><ul><li>Beta two.</li></ul>",
+  "created_at": "2026-11-30T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.3.0-beta.2",
+  "name": "set-v0.3.0-beta.2",
+  "prerelease": true,
+  "published_at": "2026-11-30T10:00:00Z",
+  "tag_name": "set-v0.3.0-beta.2"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<p>Intro <script>alert(1)</script><a href=\"javascript:alert(2)\" onclick=\"x()\">bad link</a> <a href=\"https://example.org/ok\" onmouseover=\"y()\">good link</a><img src=x onerror=\"z()\"><span style=\"color:red\">kept text</span></p><h2>What's new</h2><ul><li>Stable fix.</li></ul><h2>Files</h2><p>Files text.</p>",
+  "created_at": "2026-11-29T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.2.1",
+  "name": "set-v0.2.1",
+  "prerelease": false,
+  "published_at": "2026-11-29T10:00:00Z",
+  "tag_name": "set-v0.2.1"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<h2>What's new</h2><ul><li>Beta one.</li></ul>",
+  "created_at": "2026-11-28T10:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.3.0-beta.1",
+  "name": "set-v0.3.0-beta.1",
+  "prerelease": true,
+  "published_at": "2026-11-28T10:00:00Z",
+  "tag_name": "set-v0.3.0-beta.1"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<p>Wrong tag style.</p>",
+  "created_at": "2026-11-28T11:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/v9.9.9",
+  "name": "v9.9.9",
+  "prerelease": false,
+  "published_at": "2026-11-28T11:00:00Z",
+  "tag_name": "v9.9.9"
+ },
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<p>Draft.</p>",
+  "created_at": "2026-11-30T12:00:00Z",
+  "draft": true,
+  "html_url": "https://github.com/example/releases/tag/set-v0.4.0",
+  "name": "set-v0.4.0",
+  "prerelease": false,
+  "published_at": "2026-11-30T12:00:00Z",
+  "tag_name": "set-v0.4.0"
+ }
+]

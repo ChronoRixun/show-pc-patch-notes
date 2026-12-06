@@ -1,0 +1,82 @@
+{
+  "SITE_TITLE": "The Show PC",
+  "SITE_URL": "https://chronorixun.github.io/show-pc-patch-notes/",
+  "DISCORD_INVITE_URL": "https://discord.gg/",
+  "OWNER": "ChronoRixun",
+  "languages": [
+    "en",
+    "es",
+    "fr",
+    "ru",
+    "ko"
+  ],
+  "sources": [
+    {
+      "id": "launcher",
+      "label": "Launcher",
+      "label_key": "source_launcher",
+      "intro_key": "source_intro_launcher",
+      "repo": "ChronoRixun/show-pc-launcher",
+      "tag_pattern": "^v\\d",
+      "page": "launcher.html",
+      "tile": "LN",
+      "color": "launcher"
+    },
+    {
+      "id": "show20",
+      "label": "Show 20",
+      "full_name": "MLB The Show 20",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show20-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show20.html",
+      "tile": "20",
+      "color": "20"
+    },
+    {
+      "id": "show23",
+      "label": "Show 23",
+      "full_name": "MLB The Show 23",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show23-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show23.html",
+      "tile": "23",
+      "color": "23"
+    },
+    {
+      "id": "show24",
+      "label": "Show 24",
+      "full_name": "MLB The Show 24",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show24-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show24.html",
+      "tile": "24",
+      "color": "24"
+    },
+    {
+      "id": "show26",
+      "label": "Show 26",
+      "full_name": "MLB The Show 26",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show26-pc",
+      "tag_pattern": "^v\\d",
+      "page": "show26.html",
+      "tile": "26",
+      "color": "26"
+    },
+    {
+      "id": "show23-old-launcher",
+      "label": "Earlier Show 23 launcher",
+      "label_key": "older_launcher_label",
+      "intro_key": "older_launcher_intro",
+      "summary_key": "older_launcher_summary",
+      "archive_for": "show23",
+      "repo": "ChronoRixun/show23-pc-launcher",
+      "tag_pattern": "^v\\d",
+      "tile": "LN",
+      "color": "launcher"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+/* The Show PC - Patch Notes: design tokens
+   Dark theme is the default. Light theme applies with
+   <html data-theme="light"> (or data-theme="light" on any element), or automatically when the visitor's
+   system prefers light and no data-theme is set.
+   System font stacks only; no hosted font files. */
+
+:root {
+  color-scheme: dark;
+
+  /* Ground and surfaces (night-game navy) */
+  --color-bg: #0A1222;
+  --color-surface: #101B30;
+  --color-surface-2: #162440;
+  --color-surface-hover: #1B2B4C;
+  --color-border: #22324F;
+  --color-border-strong: #33466A;
+
+  /* Text */
+  --color-text: #EAF0F8;        /* chalk */
+  --color-text-muted: #A3B1C8;  /* 8.6:1 on --color-bg */
+  --color-text-faint: #8392AD;  /* 5.9:1 on --color-bg; meta text only */
+
+  /* Brand accent: seam stitch red */
+  --color-accent: #FF5A4E;
+  --color-accent-ink: #0A1222;  /* text on accent fills */
+  --color-link: #8FB8FF;
+  --color-link-hover: #B9D2FF;
+  --color-focus: #FFC93C;
+
+  /* Known issues (warning) */
+  --color-warn: #FFC93C;
+  --color-warn-bg: rgba(255, 201, 60, 0.08);
+  --color-warn-border: rgba(255, 201, 60, 0.38);
+  --color-warn-text: #FFE3A1;
+
+  /* Per-source accents. Always pair with the code tile (LN/20/23/24/26)
+     so colour is never the only cue. */
+  --game-launcher: #FF5A4E;
+  --game-20: #8BD45A;
+  --game-23: #2FC6D6;
+  --game-24: #6E95FF;
+  --game-26: #B48CFF;
+  --game-launcher-tint: rgba(255, 90, 78, 0.14);
+  --game-20-tint: rgba(139, 212, 90, 0.14);
+  --game-23-tint: rgba(47, 198, 214, 0.14);
+  --game-24-tint: rgba(110, 149, 255, 0.14);
+  --game-26-tint: rgba(180, 140, 255, 0.14);
+  --game-ink: #0A1222;          /* text on a solid game colour */
+
+  /* Channel badges (shape, not hue, tells them apart) */
+  --channel-stable-bg: #EAF0F8;
+  --channel-stable-fg: #0A1222;
+  --channel-beta-bg: transparent;
+  --channel-beta-fg: #EAF0F8;
+  --channel-beta-border: #8392AD;
+
+  /* Type */
+  /* Every stack ends in fonts that cover Latin, Cyrillic and Hangul:
+     Windows: Segoe UI / Bahnschrift (Latin + Cyrillic), Malgun Gothic (Hangul);
+     macOS/iOS: SF via -apple-system, Apple SD Gothic Neo;
+     Android/Linux: Roboto / Noto Sans, Noto Sans KR / Noto Sans CJK KR. */
+  --font-display: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow",
+    sans-serif-condensed, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR",
+    "Noto Sans CJK KR", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", Arial, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR",
+    "Noto Sans CJK KR", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas,
+    "Roboto Mono", monospace;
+
+  --text-xs: 0.75rem;    /* 12 badges, meta */
+  --text-sm: 0.875rem;   /* 14 secondary */
+  --text-base: 1rem;     /* 16 body */
+  --text-md: 1.125rem;   /* 18 card title (phone) */
+  --text-lg: 1.375rem;   /* 22 card title */
+  --text-xl: 1.75rem;    /* 28 section / month heading */
+  --text-2xl: 2.25rem;   /* 36 page title (phone) */
+  --text-3xl: 3rem;      /* 48 page title */
+  --text-4xl: 4.5rem;    /* 72 game number on game pages */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-body: 1.6;
+  --tracking-label: 0.08em;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing (4 px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Elevation and layout */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.28);
+  --content-max: 1120px;
+  --reading-max: 720px;
+  --rail-width: 2px;
+  --touch-min: 44px;
+
+  /* Header and language menu */
+  --header-height: 64px;
+  --header-height-phone: 56px;
+  --lang-menu-width: 220px;
+  --z-header: 50;
+  --z-menu: 60;
+}
+
+/* Korean: the condensed display face has no Hangul, so headings use the
+   body stack; no tracking, and keep words whole when wrapping. */
+:root:lang(ko) {
+  --font-display: var(--font-body);
+  --tracking-label: 0;
+}
+
+/* Light theme: same tokens, daytime values */
+/* [data-theme="light"] also works on any element, to scope a light panel */
+:root[data-theme="light"], [data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #F4F6FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #EDF1F7;
+  --color-surface-hover: #E4EAF3;
+  --color-border: #D5DDEA;
+  --color-border-strong: #B4C0D4;
+  --color-text: #0E1A2E;
+  --color-text-muted: #45536B;
+  --color-text-faint: #5D6B83;
+  --color-accent: #D23A30;
+  --color-accent-ink: #FFFFFF;
+  --color-link: #1F5FD1;
+  --color-link-hover: #163F8C;
+  --color-focus: #B87800;
+  --color-warn: #8F5800;
+  --color-warn-bg: #FFF6DD;
+  --color-warn-border: #EBC66B;
+  --color-warn-text: #5C3A00;
+  --game-launcher: #D23A30;
+  --game-20: #347A0F;
+  --game-23: #0A7684;
+  --game-24: #2F5FD6;
+  --game-26: #7444D0;
+  --game-launcher-tint: rgba(210, 58, 48, 0.10);
+  --game-20-tint: rgba(52, 122, 15, 0.10);
+  --game-23-tint: rgba(10, 118, 132, 0.10);
+  --game-24-tint: rgba(47, 95, 214, 0.10);
+  --game-26-tint: rgba(116, 68, 208, 0.10);
+  --game-ink: #FFFFFF;
+  --channel-stable-bg: #0E1A2E;
+  --channel-stable-fg: #FFFFFF;
+  --channel-beta-fg: #0E1A2E;
+  --channel-beta-border: #5D6B83;
+  --shadow-card: 0 1px 2px rgba(14, 26, 46, 0.06), 0 6px 18px rgba(14, 26, 46, 0.06);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --color-bg: #F4F6FA;
+    --color-surface: #FFFFFF;
+    --color-surface-2: #EDF1F7;
+    --color-surface-hover: #E4EAF3;
+    --color-border: #D5DDEA;
+    --color-border-strong: #B4C0D4;
+    --color-text: #0E1A2E;
+    --color-text-muted: #45536B;
+    --color-text-faint: #5D6B83;
+    --color-accent: #D23A30;
+    --color-accent-ink: #FFFFFF;
+    --color-link: #1F5FD1;
+    --color-link-hover: #163F8C;
+    --color-focus: #B87800;
+    --color-warn: #8F5800;
+    --color-warn-bg: #FFF6DD;
+    --color-warn-border: #EBC66B;
+    --color-warn-text: #5C3A00;
+    --game-launcher: #D23A30;
+    --game-20: #347A0F;
+    --game-23: #0A7684;
+    --game-24: #2F5FD6;
+    --game-26: #7444D0;
+    --game-launcher-tint: rgba(210, 58, 48, 0.10);
+    --game-20-tint: rgba(52, 122, 15, 0.10);
+    --game-23-tint: rgba(10, 118, 132, 0.10);
+    --game-24-tint: rgba(47, 95, 214, 0.10);
+    --game-26-tint: rgba(116, 68, 208, 0.10);
+    --game-ink: #FFFFFF;
+    --channel-stable-bg: #0E1A2E;
+    --channel-stable-fg: #FFFFFF;
+    --channel-beta-fg: #0E1A2E;
+    --channel-beta-border: #5D6B83;
+    --shadow-card: 0 1px 2px rgba(14, 26, 46, 0.06), 0 6px 18px rgba(14, 26, 46, 0.06);
+  }
+}

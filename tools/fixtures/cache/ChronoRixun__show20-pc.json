@@ -1,0 +1,16 @@
+[
+ {
+  "assets": [],
+  "author": {
+   "login": "ChronoRixun"
+  },
+  "body_html": "<p>Show 20 intro.</p><p><strong>New</strong></p><ul><li>Show 20 change.</li></ul><p><strong>Known issues:</strong></p><ul><li>Gloves look mottled.</li></ul><table><thead><tr><th>File</th><th align=\"right\">Size</th></tr></thead><tbody><tr><td>a.zip</td><td>1</td></tr></tbody></table>",
+  "created_at": "2026-11-25T08:00:00Z",
+  "draft": false,
+  "html_url": "https://github.com/example/releases/tag/set-v0.1.0",
+  "name": "set-v0.1.0",
+  "prerelease": false,
+  "published_at": "2026-11-25T08:00:00Z",
+  "tag_name": "set-v0.1.0"
+ }
+]
