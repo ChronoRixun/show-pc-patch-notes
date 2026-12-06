@@ -244,6 +244,10 @@ summary { cursor: pointer; }
   background: var(--color-bg); background: color-mix(in srgb, var(--color-bg) 88%, transparent);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid var(--color-border); }
 .site-header .wrap { height: 100%; display: flex; align-items: center; gap: var(--space-6); }
+.site-header .wrap { max-width: 1440px; }
+/* site.js adds .nav-collapsed when the links don't fit (any language): use the menu button instead. */
+.site-header.nav-collapsed .nav { display: none; }
+.site-header.nav-collapsed .menu { display: block; }
 .brand { display: flex; align-items: center; gap: var(--space-3); color: var(--color-text); white-space: nowrap; }
 .brand:hover { text-decoration: none; color: var(--color-text); }
 .brand img { width: 32px; height: 32px; display: block; }
@@ -475,8 +479,10 @@ a.stat:hover { border-color: var(--g, var(--color-border-strong)); text-decorati
 .site-footer p { margin: 0; max-width: 72ch; }
 
 /* ---------- Narrower desktop: tighten the header ---------- */
-@media (max-width: 1100px) {
+@media (max-width: 1380px) {
   .brand span { display: none; }
+}
+@media (max-width: 1100px) {
   .site-header .wrap { gap: var(--space-3); }
 }
 
@@ -529,4 +535,7 @@ a.stat:hover { border-color: var(--g, var(--color-border-strong)); text-decorati
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
+}
+@media (min-width: 721px) {
+  .site-header.nav-collapsed .menu-sheet { top: calc(var(--header-height) + 6px); }
 }

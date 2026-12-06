@@ -101,4 +101,16 @@
       });
     });
   });
+  /* Header: if the nav links overflow (long labels in some languages, narrow
+     desktop windows), switch to the menu button instead of clipping them. */
+  var header = document.querySelector(".site-header");
+  var nav = header ? header.querySelector(".nav") : null;
+  function fitNav() {
+    if (!header || !nav) return;
+    header.classList.remove("nav-collapsed");
+    if (nav.scrollWidth > nav.clientWidth + 1) header.classList.add("nav-collapsed");
+  }
+  fitNav();
+  window.addEventListener("resize", fitNav);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNav);
 })();
