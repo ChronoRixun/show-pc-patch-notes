@@ -206,6 +206,27 @@ class I18nTests(unittest.TestCase):
         self.assertEqual(tables["ru"].date("2026-12-06"), "6 декабря 2026 г.")
         self.assertEqual(tables["ko"].date("2026-12-06"), "2026년 12월 6일")
 
+    def test_short_dates_add_the_year_only_when_needed(self):
+        tables = build.load_i18n(I18N, LANGS)
+        self.assertEqual(tables["en"].short_date("2026-12-06", 2026), "Dec 6")
+        self.assertEqual(tables["en"].short_date("2025-12-06", 2026), "Dec 6, 2025")
+        self.assertEqual(tables["es"].short_date("2026-12-06", 2026), "6 dic")
+        self.assertEqual(tables["fr"].short_date("2026-12-06", 2026), "6 déc.")
+        self.assertEqual(tables["ru"].short_date("2026-12-06", 2026), "6 дек.")
+        self.assertEqual(tables["ko"].short_date("2026-12-06", 2026), "12월 6일")
+        self.assertEqual(tables["ko"].short_date("2025-12-06", 2026), "2025년 12월 6일")
+
+    def test_start_page_uses_launcher_labels(self):
+        # Labels as the launcher's own UI shows them (show-pc-launcher i18n.js).
+        tables = build.load_i18n(I18N, LANGS)
+        expected = {"es": ("Configurar", "Ajustes > Actualizaciones"),
+                    "fr": ("Configurer", "Paramètres > Mises à jour"),
+                    "ru": ("«Настроить»", "«Настройки > Обновления»"),
+                    "ko": ("(Set up)", "(Settings > Updates)")}
+        for lang, (setup, updates) in expected.items():
+            self.assertIn(setup, tables[lang].raw("start_step2_body"), lang)
+            self.assertIn(updates, tables[lang].raw("start_step4_body"), lang)
+
 
 class OfflineBuildTests(unittest.TestCase):
     @classmethod
@@ -322,6 +343,8 @@ class OfflineBuildTests(unittest.TestCase):
         self.assertIn('<b aria-hidden="true">—</b><i class="sr">None</i>', s26)
         known = s26.split(current, 1)[1].split("</aside>", 1)[0]
         self.assertIn("6 GB cards can slow down.", known)
+        rail = s26.split('id="versions-h"', 1)[1].split("</section>", 1)[0]
+        self.assertIn('<time datetime="2026-11-28" title="November 28, 2026">Nov 28</time>', rail)
 
         s20 = self.page("en", "show20.html")
         self.assertIn("Gloves look mottled.", s20.split(current, 1)[1].split("</aside>", 1)[0])

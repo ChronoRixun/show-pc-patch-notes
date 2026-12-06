@@ -479,6 +479,12 @@ class Translator:
         fmt = self.raw("date_format_day1" if d == 1 else "date_format")
         return html.escape(fmt.format(year=y, month=self.raw(f"month_{m}"), day=d), quote=True)
 
+    def short_date(self, iso_date: str, ref_year: int) -> str:
+        """"Dec 6" / "6 dic"; the year is added when it differs from ref_year."""
+        y, m, d = (int(p) for p in iso_date[:10].split("-"))
+        fmt = self.raw("date_format_short" if y == ref_year else "date_format_short_year")
+        return html.escape(fmt.format(year=y, month=self.raw(f"month_abbr_{m}"), day=d), quote=True)
+
 
 def load_i18n(i18n_dir: Path, languages: list) -> dict:
     tables = {}
@@ -921,8 +927,10 @@ def render_source(ctx: Ctx, lang: str, src: dict) -> str:
         side.append(issues_callout(
             t, t("current_known_issues"), render_sections([Section(None, section.nodes)], stable.notes, 3),
             f'<p class="issues-from">{t("known_issues_from", name=label, version=esc(stable.version))}</p>\n'))
+    ref_year = int(ctx.updated[:4])  # the data's date, not the clock, so builds stay reproducible
     vlist = "".join(f'<li><a href="#{esc(r.anchor())}"><span class="v">{esc(r.version)}</span>'
-                    f'<span class="d"><time datetime="{esc(r.date)}">{t.date(r.date)}</time></span>'
+                    f'<span class="d"><time datetime="{esc(r.date)}" title="{t.date(r.date)}">'
+                    f'{t.short_date(r.date, ref_year)}</time></span>'
                     f'{badge(t, r.channel, True)}</a></li>' for r in releases)
     if vlist:
         side.append(f'<section class="panel" aria-labelledby="versions-h"><h2 id="versions-h">{t("versions")}</h2>'
@@ -981,7 +989,12 @@ def render_start(ctx: Ctx, lang: str) -> str:
 def prepare_out(out: Path) -> None:
     if out.exists():
         if (out / BUILD_MARKER).exists():
-            shutil.rmtree(out)
+            # Empty the folder but keep it: a local web server may be serving from it.
+            for child in sorted(out.iterdir()):
+                if child.is_dir() and not child.is_symlink():
+                    shutil.rmtree(child)
+                else:
+                    child.unlink()
         elif any(out.iterdir()):
             raise BuildError(f"{out} is not empty and was not made by this builder; refusing to overwrite")
     out.mkdir(parents=True, exist_ok=True)

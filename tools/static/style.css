@@ -447,7 +447,7 @@ a.stat:hover { border-color: var(--g, var(--color-border-strong)); text-decorati
   border-radius: var(--radius-sm); color: var(--color-text); }
 .vlist a:hover { background: var(--color-surface-hover); text-decoration: none; }
 .vlist .v { font: 700 17px/1 var(--font-display); font-variant-numeric: tabular-nums; min-width: 64px; }
-.vlist .d { color: var(--color-text-faint); font-size: var(--text-sm); flex: 1; }
+.vlist .d { color: var(--color-text-faint); font-size: var(--text-sm); flex: 1; white-space: nowrap; }
 .glist { display: grid; gap: 2px; }
 .glist a { display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch-min); color: var(--color-text); font-size: var(--text-sm); }
 .archive { margin-top: var(--space-12); }
