@@ -23,7 +23,8 @@ FIXTURE_CACHE = Path(__file__).resolve().parent / "fixtures" / "cache"
 CONFIG = ROOT / "site.json"
 I18N = ROOT / "i18n"
 LANGS = json.loads(CONFIG.read_text(encoding="utf-8"))["languages"]
-PAGES = ["index.html", "start.html", "launcher.html", "show20.html", "show23.html", "show24.html", "show26.html"]
+PAGES = ["index.html", "start.html", "online.html", "launcher.html", "show20.html", "show23.html", "show24.html",
+         "show26.html"]
 
 
 def tiny_png(width=4, height=2) -> bytes:
@@ -227,6 +228,34 @@ class I18nTests(unittest.TestCase):
             self.assertIn(setup, tables[lang].raw("start_step2_body"), lang)
             self.assertIn(updates, tables[lang].raw("start_step4_body"), lang)
 
+    def test_online_keys_in_every_language(self):
+        en = json.loads((I18N / "en.json").read_text(encoding="utf-8"))
+        keys = ["nav_online", "online_title", "online_description", "online_intro", "online_more_note"]
+        keys += [f"online_step{i}_{part}" for i in range(1, 6) for part in ("title", "body")]
+        for key in keys:
+            self.assertIn(key, en)
+        for lang in LANGS:
+            table = json.loads((I18N / f"{lang}.json").read_text(encoding="utf-8"))
+            for key in keys:
+                self.assertTrue(table.get(key, "").strip(), f"{lang}.{key}")
+
+    def test_online_page_uses_launcher_labels(self):
+        # Labels as the launcher's own UI shows them (show-pc-launcher i18n.js).
+        tables = build.load_i18n(I18N, LANGS)
+        expected = {"es": ("«Jugar en línea»", "«Juego en línea»", "«Guardar registros para soporte»", "Importar caras"),
+                    "fr": ("« Jouer en ligne »", "« Jeu en ligne »", "« Enregistrer les journaux pour l'assistance »",
+                           "Importer les visages"),
+                    "ru": ("«Играть по сети»", "«Игра по сети»", "«Сохранить журналы для поддержки»",
+                           "Импортировать лица")}
+        for lang, (switch, section, logs, faces) in expected.items():
+            step2 = tables[lang].raw("online_step2_body")
+            self.assertIn(switch, step2, lang)
+            self.assertIn(section, step2, lang)
+            self.assertIn(logs, tables[lang].raw("online_step5_body"), lang)
+            self.assertIn(faces, tables[lang].raw("online_step4_body"), lang)
+        self.assertIn("Play online", tables["ko"].raw("online_step2_body"))
+        self.assertIn("Save logs for support", tables["ko"].raw("online_step5_body"))
+
 
 class OfflineBuildTests(unittest.TestCase):
     @classmethod
@@ -364,6 +393,40 @@ class OfflineBuildTests(unittest.TestCase):
             self.assertNotIn("/releases/download/", text)  # buttons go to the release page
             self.assertIn('class="btn" href="https://github.com/example/releases/tag/v1.1.0"', text)
             self.assertIn(self.tables[lang]("start_step4_title"), text)
+
+    def test_online_page(self):
+        for lang in LANGS:
+            text = self.page(lang, "online.html")
+            t = self.tables[lang]
+            self.assertIn(f'<h1>{t("online_title")}</h1>', text)
+            self.assertIn(f'<p class="lede">{t("online_intro")}</p>', text)
+            steps = text.split('<ol class="steps">', 1)[1].split("</ol>", 1)[0]
+            self.assertEqual(steps.count('<li class="card">'), 5, lang)
+            for i in range(1, 6):
+                self.assertIn(f'<h2>{t(f"online_step{i}_title")}</h2>', steps, f"{lang} step {i}")
+            self.assertIn(f'<p class="muted">{t("online_more_note")}</p>', text)
+
+    def test_online_page_in_nav(self):
+        for lang in LANGS:
+            t = self.tables[lang]
+            for name in PAGES:
+                nav = self.page(lang, name).split('class="nav"', 1)[1].split("</nav>", 1)[0]
+                self.assertIn('href="online.html"', nav, f"{lang}/{name}")
+                self.assertIn(t("nav_online"), nav, f"{lang}/{name}")
+
+    def test_online_page_content(self):
+        text = self.page("en", "online.html")
+        nav = text.split('class="nav"', 1)[1].split("</nav>", 1)[0]
+        self.assertIn('href="online.html" aria-current="page"', nav)
+        for phrase in ("MLB The Show 24", "Play online switch", "Online Rated and DD Casual",
+                       "Ranked Seasons, Events and Battle Royale", "3 to 16 letters, digits, hyphens or underscores",
+                       "Mods → Import faces", "Save logs for support",
+                       "help channel for that game", "More games may get online play later.",
+                       "same game files release", "Offline mode off"):
+            self.assertIn(phrase, text, phrase)
+        discord = json.loads(CONFIG.read_text(encoding="utf-8"))["DISCORD_INVITE_URL"]
+        self.assertIn(f'href="{discord}"', text)
+        self.assertNotIn("internet", text.lower())
 
     def test_deterministic(self):
         second = self.tmp / "again"

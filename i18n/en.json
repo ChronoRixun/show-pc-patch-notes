@@ -60,6 +60,7 @@
   "nav_label_main": "Main",
   "nav_whats_new": "What's new",
   "nav_start_here": "Start here",
+  "nav_online": "Online play",
   "language_label": "Language",
   "source_launcher": "Launcher",
   "channel_stable": "Stable",
@@ -118,5 +119,19 @@
   "release_count": "Releases: {count}",
   "breadcrumb": "Breadcrumb",
   "start_download_button": "Download the launcher",
-  "start_zip_name": "The file is named {file}."
+  "start_zip_name": "The file is named {file}.",
+  "online_title": "Online play",
+  "online_description": "How online play works in MLB The Show 24 on the Beta.",
+  "online_intro": "Online play is Diamond Dynasty against other players, from the game's own menus. It currently covers MLB The Show 24 on the Beta.",
+  "online_step1_title": "What you can play",
+  "online_step1_body": "With MLB The Show 24 on the Beta, play Diamond Dynasty against other players from the game's own menus: the friend challenge, Online Rated and DD Casual. Ranked Seasons, Events and Battle Royale are there on Beta sets that include them.",
+  "online_step2_title": "Turn it on",
+  "online_step2_body": "In the launcher, open MLB The Show 24 and use the Play online switch in the Online play section. New installs have it on by default. Online play needs the launcher online (Offline mode off) and a network connection; without that, Play starts the game without online play.",
+  "online_step3_title": "Your online name",
+  "online_step3_body": "Other players see this name, and it is also your player name in Settings. Start with a letter (A–Z); use 3 to 16 letters, digits, hyphens or underscores in total.",
+  "online_step4_title": "What both players must match",
+  "online_step4_body": "Both players need the same game files release (the same Show 24 Beta set), the same roster mods, and the same face import (Mods → Import faces) — both on or both off. Mods are for personal use.",
+  "online_step5_title": "If something goes wrong",
+  "online_step5_body": "In the launcher's Support page, use Save logs for support and pick the game. It makes a ZIP without your Windows user name; post it in the Discord's help channel for that game: {discord}.",
+  "online_more_note": "More games may get online play later. Follow the patch notes."
 }

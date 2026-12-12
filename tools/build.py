@@ -709,7 +709,8 @@ def head_html(ctx: Ctx, lang: str, page: str, title: str, description: str) -> s
 
 def nav_items(ctx: Ctx, lang: str):
     t = ctx.tr[lang]
-    items = [("index.html", t("nav_whats_new")), ("start.html", t("nav_start_here"))]
+    items = [("index.html", t("nav_whats_new")), ("start.html", t("nav_start_here")),
+             ("online.html", t("nav_online"))]
     return items + [(s["page"], short_label(ctx, t, s)) for s in ctx.sources]
 
 
@@ -982,6 +983,24 @@ def render_start(ctx: Ctx, lang: str) -> str:
     return page_html(ctx, lang, "start.html", t("start_title"), t("start_description"), body, "start")
 
 
+def render_online(ctx: Ctx, lang: str) -> str:
+    t = ctx.tr[lang]
+    discord = esc(ctx.config.get("DISCORD_INVITE_URL") or "https://discord.gg/")
+    steps = [
+        ("online_step1_title", t("online_step1_body")),
+        ("online_step2_title", t("online_step2_body")),
+        ("online_step3_title", t("online_step3_body")),
+        ("online_step4_title", t("online_step4_body")),
+        ("online_step5_title", t("online_step5_body", discord=f'<a href="{discord}">{t("footer_discord")}</a>')),
+    ]
+    items = "\n".join(f'<li class="card"><h2>{t(title)}</h2>\n<p>{body}</p></li>' for title, body in steps)
+    body = (f'<main id="main" tabindex="-1" class="start-page"><div class="wrap">\n'
+            f'<h1>{t("online_title")}</h1>\n<p class="lede">{t("online_intro")}</p>\n'
+            f'<ol class="steps">\n{items}\n</ol>\n'
+            f'<p class="muted">{t("online_more_note")}</p>\n</div></main>')
+    return page_html(ctx, lang, "online.html", t("online_title"), t("online_description"), body, "online")
+
+
 # ---------------------------------------------------------------------------
 # Build
 # ---------------------------------------------------------------------------
@@ -1038,7 +1057,8 @@ def build(config: dict, data: dict, fetched_at: str | None, out: Path, design_di
     pages = []
     for lang in langs:
         base = out / lang_dir(ctx, lang)
-        rendered = [("index.html", render_index(ctx, lang)), ("start.html", render_start(ctx, lang))]
+        rendered = [("index.html", render_index(ctx, lang)), ("start.html", render_start(ctx, lang)),
+                    ("online.html", render_online(ctx, lang))]
         rendered += [(s["page"], render_source(ctx, lang, s)) for s in sources]
         for name, text in rendered:
             write_text(base / name, text)

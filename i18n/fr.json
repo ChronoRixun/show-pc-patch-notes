@@ -60,6 +60,7 @@
   "nav_label_main": "Navigation principale",
   "nav_whats_new": "Nouveautés",
   "nav_start_here": "Pour commencer",
+  "nav_online": "Jeu en ligne",
   "language_label": "Langue",
   "source_launcher": "Lanceur",
   "channel_stable": "Stable",
@@ -118,5 +119,19 @@
   "release_count": "Versions : {count}",
   "breadcrumb": "Fil d'Ariane",
   "start_download_button": "Télécharger le lanceur",
-  "start_zip_name": "Le fichier s'appelle {file}."
+  "start_zip_name": "Le fichier s'appelle {file}.",
+  "online_title": "Jeu en ligne",
+  "online_description": "Comment fonctionne le jeu en ligne dans MLB The Show 24 sur la Bêta.",
+  "online_intro": "Le jeu en ligne, c'est du Diamond Dynasty contre d'autres joueurs, depuis les menus du jeu. Il couvre pour l'instant MLB The Show 24 sur la Bêta.",
+  "online_step1_title": "À quoi vous pouvez jouer",
+  "online_step1_body": "Avec MLB The Show 24 sur la Bêta, jouez à Diamond Dynasty contre d'autres joueurs depuis les menus du jeu : le défi entre amis, Online Rated et DD Casual. Ranked Seasons, Events et Battle Royale sont disponibles dans les ensembles Beta qui les incluent.",
+  "online_step2_title": "Activez-le",
+  "online_step2_body": "Dans le lanceur, ouvrez MLB The Show 24 et utilisez l'interrupteur « Jouer en ligne », dans la section « Jeu en ligne ». Les nouvelles installations l'ont activé par défaut. Le jeu en ligne nécessite que le lanceur soit en ligne (mode hors ligne désactivé) et une connexion réseau ; sans cela, Jouer lance le jeu sans le jeu en ligne.",
+  "online_step3_title": "Votre nom en ligne",
+  "online_step3_body": "Les autres joueurs voient ce nom, et c'est aussi votre nom de joueur dans les Paramètres. Il commence par une lettre (A–Z) ; au total, de 3 à 16 lettres, chiffres, traits d'union ou traits de soulignement.",
+  "online_step4_title": "Ce que les deux joueurs doivent avoir en commun",
+  "online_step4_body": "Les deux joueurs doivent avoir la même version des fichiers du jeu (le même ensemble Beta de Show 24), les mêmes mods d'effectifs et la même importation de visages (Mods → Importer les visages) : les deux activés ou les deux désactivés. Les mods sont réservés à un usage personnel.",
+  "online_step5_title": "En cas de problème",
+  "online_step5_body": "Dans la page Support du lanceur, utilisez « Enregistrer les journaux pour l'assistance » et choisissez le jeu. Cela crée un ZIP sans votre nom d'utilisateur Windows ; publiez-le dans le canal d'aide du Discord pour ce jeu : {discord}.",
+  "online_more_note": "D'autres jeux pourraient recevoir le jeu en ligne plus tard. Suivez les notes de version."
 }
