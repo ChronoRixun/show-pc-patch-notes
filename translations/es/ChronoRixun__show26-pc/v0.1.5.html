@@ -1,0 +1,35 @@
+<p>MLB The Show 26 0.1.5 para Windows, una versión inicial. Ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>) e incluye un servidor local para Diamond Dynasty. No contiene ningún archivo del juego.</p>
+<p><strong>Descarga</strong> <code>show26-pc-0.1.5.zip</code>, 527,999,367 bytes<br>
+SHA-256 <code>bd1acf43aea2a065795954f20ab85c415cedaf6020628d18305c0d2ee9efd631</code></p>
+<p>A partir de la versión 1.2.1 del lanzador show-pc, la ficha de Show 26 se encarga de descargar y configurar esta versión.</p>
+<p><strong>Novedades de 0.1.5</strong></p>
+<ul>
+<li><strong>Ya se pueden configurar copias extraídas de un PKG.</strong> Si el archivo <code>sce_module/libc.prx</code> de tu copia difiere del de una copia extraída de la consola, la configuración usa la biblioteca del propio entorno de ejecución en lugar de rechazar la copia. Si algún otro archivo no coincide, un mensaje sencillo indica su nombre (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a>).</li>
+<li><strong>Tu progreso se conserva.</strong> Al actualizar desde 0.1.4, tus partidas guardadas y tu progreso en Diamond Dynasty se copian a la nueva versión. La versión anterior conserva su propia copia.</li>
+<li><strong>Mucho más contenido de Diamond Dynasty.</strong>
+<ul>
+<li>13 programas temáticos, entre ellos 99 OVR World Baseball Classic, All-Time Teams, MLB at Field of Dreams, Pack Palooza, 2026 All-Star Game y 2026 Home Run Derby.</li>
+<li>Programas de Team Affinity y <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a> Fan para los 30 clubes.</li>
+<li>39 mapas de Conquest, 12 Showdowns, 16 ligas de Mini Seasons, más de 500 Moments y 12 misiones de Diamond Quest.</li>
+<li>Más ofertas en Shop, incluido Turkey Bundle.</li>
+</ul>
+</li>
+<li><strong>Correcciones.</strong>
+<ul>
+<li>La XP de juego ahora coincide con la que muestra el juego.</li>
+<li>Las recompensas de los programas muestran las cartas de jugadores, los nombres y la XP correctos.</li>
+<li>Varias correcciones visuales.</li>
+</ul>
+</li>
+<li><strong>Desbloquear todas las cartas.</strong> Escribe <code>{"unlock_all_cards":true}</code> en <code>unlock-all-cards.json</code> en tu carpeta de ejecución o ejecuta <code>play26.py --unlock-all-cards online</code>.</li>
+</ul>
+<p><strong>Limitaciones conocidas</strong></p>
+<ul>
+<li>Las pruebas de Diamond Quest están incompletas. Hay pruebas que cubren terminar un partido en un estadio y usar Leave Safely, pero todavía no se han completado esas acciones dentro del juego.</li>
+<li>Los uniformes personalizados de los equipos creados se ven borrosos (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>). Por ahora, usa un uniforme predeterminado.</li>
+<li>Todavía no se puede jugar cara a cara y Marketplace no está disponible.</li>
+<li>El cuadro de anotación nativo puede mostrar nombres de clubes incorrectos. Los marcadores y las recompensas son correctos.</li>
+<li>Se probó en una PC con RTX 5070 (controlador 621.40), Ryzen 7 5700X y Windows 11. Cuéntanos cómo te va con otras tarjetas gráficas.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>El ZIP incluye el código fuente completo correspondiente al entorno de ejecución (AnyKyty, GPL-2.0) y el código fuente de FFmpeg (LGPL-2.1-or-later). Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>.</p>

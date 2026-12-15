@@ -5,6 +5,8 @@
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import re
 import shutil
@@ -37,7 +39,7 @@ def tiny_png(width=4, height=2) -> bytes:
 
 def run_build(out: Path, design: Path | None = None, i18n: Path = I18N, extra=()) -> int:
     args = ["--offline", "--quiet", "--cache", str(FIXTURE_CACHE), "--out", str(out),
-            "--config", str(CONFIG), "--i18n", str(i18n),
+            "--config", str(CONFIG), "--i18n", str(i18n), "--translations", str(out.parent / "translations"),
             "--design", str(design if design else out.parent / "no-design")]
     return build.main(args + list(extra))
 
@@ -257,6 +259,84 @@ class I18nTests(unittest.TestCase):
         self.assertIn("Save logs for support", tables["ko"].raw("online_step5_body"))
 
 
+class ReleaseTranslationTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.out = self.root / "site"
+        self.directory = self.root / "translations" / "es" / "ChronoRixun__show26-pc"
+        self.directory.mkdir(parents=True)
+        self.translation = self.directory / "v0.1.2.html"
+        self.translation.write_text(
+            "<h2>Descargas</h2><p>Archivos.</p><h2>Novedades de 0.1.2</h2><p>Cambio de Show 26.</p>"
+            "<script>unsafe()</script><h2>Limitaciones conocidas</h2><p>Puede ir lento.</p>", encoding="utf-8")
+
+    def test_spanish_preview_details_and_known_issues(self):
+        self.assertEqual(run_build(self.out), 0)
+        for page in ("index.html", "show26.html"):
+            text = (self.out / "es" / page).read_text(encoding="utf-8")
+            card = text.split('id="show26-0.1.2"', 1)[1].split("</article>", 1)[0]
+            preview, details = card.split("<details", 1)
+            self.assertIn('class="notes" lang="es"', preview)
+            self.assertIn("Cambio de Show 26.", preview)
+            self.assertIn("Archivos.", details)
+            self.assertIn('class="issues-body" lang="es"', card)
+            self.assertEqual(text.count("Puede ir lento."), 2 if page == "show26.html" else 1)
+            for unwanted in ("Show 26 change.", "unsafe()", 'class="lang-note"'):
+                self.assertNotIn(unwanted, card)
+            for lang in ("", "fr", "ru", "ko"):
+                other = (self.out / lang / page).read_text(encoding="utf-8")
+                self.assertIn("Show 26 change.", other)
+                self.assertNotIn("Cambio de Show 26.", other)
+
+    def test_spanish_fallback_only_on_missing_card(self):
+        self.assertEqual(run_build(self.out), 0)
+        page = (self.out / "es/show26.html").read_text(encoding="utf-8")
+        note = "Notas en inglés por ahora; traducción en camino."
+        self.assertEqual(page.count(note), 1)
+        missing = page.split('id="show26-0.1.1"', 1)[1].split("</article>", 1)[0]
+        self.assertIn(note, missing)
+        self.assertIn('<div class="notes" lang="en"><p>Old beta.</p>', missing)
+
+    def test_check_translations_uses_cache_and_includes_archive(self):
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            self.assertEqual(build.main(["--check-translations", "--cache", str(FIXTURE_CACHE),
+                                         "--translations", str(self.root / "translations"),
+                                         "--out", str(self.out)]), 0)
+        self.assertFalse(self.out.exists())
+        self.assertIn("ChronoRixun/show26-pc v0.1.1", output.getvalue())
+        self.assertIn("ChronoRixun/show23-pc-launcher v0.2.0", output.getvalue())
+        self.assertNotIn("ChronoRixun/show26-pc v0.1.2", output.getvalue())
+
+    def test_hash_tables_are_byte_identical(self):
+        # Compare the actual translations with their English bodies when a cache is present.
+        # A fresh checkout only has the fixture, so also exercise the rendering path below.
+        for source in build.load_config(CONFIG)["sources"]:
+            cache = build.cache_file(ROOT / "cache", source["repo"])
+            if not cache.exists():
+                continue
+            for raw in json.loads(cache.read_text(encoding="utf-8")):
+                path = ROOT / "translations/es" / cache.stem / (raw["tag_name"] + ".html")
+                if path.is_file():
+                    tables = re.compile(rb"<table\b.*?</table>", re.S)
+                    self.assertEqual(tables.findall((raw["body_html"] or "").encode()),
+                                     tables.findall(path.read_bytes()), path)
+
+        cache = self.root / "cache"
+        shutil.copytree(FIXTURE_CACHE, cache)
+        path = cache / "ChronoRixun__show26-pc.json"
+        releases = json.loads(path.read_text(encoding="utf-8"))
+        table = "<table><tr><th>SHA-256</th></tr><tr><td><code>" + "ab" * 32 + "</code></td></tr></table>"
+        releases[0]["body_html"] += table
+        build.write_json(path, releases)
+        self.translation.write_text("<p>Descargas</p>" + table, encoding="utf-8")
+        self.assertEqual(run_build(self.out, extra=["--cache", str(cache)]), 0)
+        for lang in ("", "es"):
+            self.assertIn(table.encode(), (self.out / lang / "show26.html").read_bytes())
+
+
 class OfflineBuildTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -320,14 +400,14 @@ class OfflineBuildTests(unittest.TestCase):
                 self.assertIsNone(re.search(r"\{[a-z_]+\}", re.sub(r'data-status="[^"]*"', "", text)),
                                   f"unfilled placeholder in {lang}/{name}")
 
-    def test_english_note_only_on_translated_pages(self):
-        for lang in LANGS:
-            text = self.page(lang, "index.html")
-            note = self.tables[lang]("notes_in_english")
-            if lang == LANGS[0]:
-                self.assertNotIn('class="lang-note"', text)
-            else:
-                self.assertIn(note, text)
+    def test_translation_in_progress_once_per_page(self):
+        for name in PAGES:
+            self.assertNotIn('class="lang-note"', self.page("en", name))
+            for lang, phrase in (("fr", "traduction est en cours"), ("ru", "Работаем над переводом"),
+                                 ("ko", "번역을 진행 중입니다")):
+                text = self.page(lang, name)
+                self.assertEqual(text.count(self.tables[lang]("notes_in_english")), 1)
+                self.assertIn(phrase, text)
 
     def test_unsafe_content_never_reaches_pages(self):
         for path in self.out.rglob("*.html"):

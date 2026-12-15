@@ -1,0 +1,70 @@
+<p><strong>Versión de prueba (beta).</strong> Versión de prueba del motor de MLB The Show 24 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.1.0 y posteriores). Solo se ofrece a los jugadores que eligen el canal Beta. Los demás siguen en la versión 0.1.4.</p>
+<h2>Qué se pone a prueba</h2>
+<ul>
+<li>Una posible corrección para los cierres inesperados en <strong>tarjetas GeForce GTX de las series 16 y 10</strong> (por ejemplo, GTX 1660 Ti o GTX 1070),<br>
+en las que el juego se cierra con un error gráfico en la pantalla <strong>Swing Analysis</strong> o en el campo. Ahora el motor<br>
+convierte correctamente los datos de profundidad entre el formato de 16 bits del juego y el formato alternativo que usan estas tarjetas.</li>
+</ul>
+<p>Todavía falta confirmarlo en esas tarjetas. Ese es el objetivo de esta versión de prueba. El servidor local es el<br>
+mismo que en 0.1.4.</p>
+<h2>Cómo probarlo</h2>
+<ol>
+<li>En el lanzador, abre <strong>Ajustes → Actualizaciones</strong>.</li>
+<li>En el grupo de MLB The Show 24, elige el canal <strong>Beta</strong>.</li>
+<li>Descarga e instala la actualización que se ofrece (unos 21 MB).</li>
+</ol>
+<p>Para volver, usa <strong>Restaurar el motor y el servidor anteriores</strong> en el mismo grupo y vuelve a elegir el canal Estable.</p>
+<p>Cuéntanos qué ocurre, tanto si el juego se cierra como si sigue funcionando, e indica tu tarjeta gráfica en el foro de errores de<br>
+<a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ni MLB Players Association, ni cuenta con su respaldo. No incluye archivos del juego. Necesitas tu propia copia del juego obtenida legalmente.</p>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>780 bytes</td>
+<td><code>7babf6e1ae8772a7d9adc1ed44d091a797cf31b04427fe57dd7374b735c79985</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.5-beta.1.zip</code></td>
+<td>21,777,136 bytes</td>
+<td><code>8633f043fa813f114ec979edf338dc5d94975a3ee8217d689b5b844d4309e8f6</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.4.zip</code></td>
+<td>19,738,896 bytes</td>
+<td><code>a1d31b953c7e3d0a45a2a186aaafc741e0098cf0fbf4143cd133f62a70a157f4</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>355 bytes</td>
+<td><code>f471c7ea286dff8713269c6df9fe16a178ac6434a9f1a328b72cd047f1bf25cc</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego</strong> (<code>show24-emulator-0.1.5-beta.1.zip</code>). GNU General Public License, versión 2 o, si lo<br>
+prefieres, cualquier versión posterior (<code>LICENSE</code> en el ZIP). El código fuente correspondiente está en <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(rama show24-beta, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4"><tt>1add9cb</tt></a>). El archivo <code>SOURCE.txt</code> del ZIP indica exactamente<br>
+cuál es. La conversión de profundidad sigue la corrección de <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.4.zip</code>, sin cambios). Licencia MIT (<code>LICENSE.txt</code> en el ZIP). El código fuente está en la<br>
+carpeta <code>server/</code> del mismo repositorio (commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6"><tt>9886988</tt></a>).</li>
+</ul>
+<h2>Créditos</h2>
+<p>La adaptación es <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basada en<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> y <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La lista completa de proyectos está en el README del repositorio.</p>

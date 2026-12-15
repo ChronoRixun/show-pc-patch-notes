@@ -1,0 +1,70 @@
+<p>Una corrección para el servidor local de MLB The Show 24 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.1.0 y posteriores). El motor del juego no cambió.</p>
+<h2>Correcciones</h2>
+<ul>
+<li><strong>Storylines ya no provoca el cierre inesperado del juego.</strong> Antes, al seleccionar la ficha de Storylines en el menú principal, se cerraba el<br>
+juego. Ahora aparece un mensaje que indica que el modo no está disponible en el servidor local y vuelves al menú.<br>
+Todavía no se puede jugar a Storylines.</li>
+<li>Otras pantallas que el servidor local todavía no admite (las de Storylines de Derek Jeter y algunas de las<br>
+ligas) ahora también vuelven al menú para evitar posibles cierres inesperados.</li>
+</ul>
+<h2>Cómo obtener la actualización</h2>
+<p>El lanzador ofrece esta actualización en <strong>Ajustes → Actualizaciones</strong>, en el grupo de MLB The Show 24. Solo cambia el servidor,<br>
+así que la descarga es de unos 20 MB.</p>
+<p>Para preguntas, informes de errores y consejos, visita <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ni MLB Players Association, ni cuenta con su respaldo. No incluye archivos del juego. Necesitas tu propia copia del juego obtenida legalmente.</p>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>5135baefd4c12d63b96c671fa508011e74911d8a18a4ae5dcb663cc46347f93a</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.3.zip</code></td>
+<td>21,756,063 bytes</td>
+<td><code>fd81cf68e0986c6e868ff4b09b80206dedfa528c59c8a1ee5da65ccecbf5674e</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.5.zip</code></td>
+<td>19,739,004 bytes</td>
+<td><code>8a146b362775597569570d8ca44b2d0f2ebeb5fd8ad9608646b925dc4941aa17</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>8f4440748dd6dac316c25729ebace50c3a63455b0af719fedb951292938b3f4c</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> describe el conjunto para el lanzador y <code>SHA256SUMS.txt</code> incluye los mismos hashes. El archivo del motor es el<br>
+mismo que en set-v0.1.3 y el del perfil es el mismo que en set-v0.1.0.</p>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego</strong> (<code>show24-emulator-0.1.3.zip</code>, sin cambios). GNU General Public License, versión 2 o, si lo<br>
+prefieres, cualquier versión posterior (<code>LICENSE</code> en el ZIP). El código fuente correspondiente está en <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(rama show24-local, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>). El archivo <code>SOURCE.txt</code> del ZIP indica exactamente<br>
+cuál es.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.5.zip</code>). Licencia MIT (<code>LICENSE.txt</code> en el ZIP). El código fuente está en la carpeta <code>server/</code><br>
+de <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (rama show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677"><tt>07df395</tt></a>). El ZIP también incluye la versión integrada oficial de Python 3.14.7 y<br>
+Pillow 13.0.0 con sus propias licencias.</li>
+</ul>
+<h2>Créditos</h2>
+<p>La adaptación es <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basada en<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> y <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La lista completa de proyectos está en el README del repositorio. El servidor local se deriva del servidor local de Show 23<br>
+del proyecto show23-pc.</p>

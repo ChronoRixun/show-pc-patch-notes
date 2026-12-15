@@ -1,0 +1,71 @@
+<p>Una corrección para el servidor local de MLB The Show 24 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.1.0 y posteriores). El motor del juego no cambió.</p>
+<h2>Correcciones</h2>
+<ul>
+<li><strong>Los jugadores de mayor peso ya no aparecen delgados y estirados.</strong> El juego recibía un peso incorrecto para los jugadores de más de 255 lb (por ejemplo,<br>
+Rowdy Tellez), así que sus cuerpos se veían aplastados y sin<br>
+detalles en el uniforme. Esto afectaba a unos 40 jugadores en Diamond Dynasty, Mini Seasons y los demás modos que<br>
+usan los rosters del servidor.</li>
+<li>Las cartas especiales importadas del sitio oficial ahora también tienen el peso correcto.</li>
+</ul>
+<p>Tus partidas guardadas no cambian. El servidor reconstruye los datos de los rosters en el siguiente inicio.</p>
+<h2>Cómo obtener la actualización</h2>
+<p>El lanzador ofrece esta actualización en <strong>Ajustes → Actualizaciones</strong>, en el grupo de MLB The Show 24. Solo cambia el servidor,<br>
+así que la descarga es de unos 20 MB.</p>
+<p>Para preguntas, informes de errores y consejos, visita <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ni MLB Players Association, ni cuenta con su respaldo. No incluye archivos del juego. Necesitas tu propia copia del juego obtenida legalmente.</p>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>635de1aba5556bc4deb4c198cd9ae28b3c58a203282b5eb5c24df62ad3eca412</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.3.zip</code></td>
+<td>21,756,063 bytes</td>
+<td><code>fd81cf68e0986c6e868ff4b09b80206dedfa528c59c8a1ee5da65ccecbf5674e</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.4.zip</code></td>
+<td>19,738,896 bytes</td>
+<td><code>a1d31b953c7e3d0a45a2a186aaafc741e0098cf0fbf4143cd133f62a70a157f4</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>aedaf007c7e891b2424c67e995258a798339507e7a96228f116e5b007c409aac</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> describe el conjunto para el lanzador y <code>SHA256SUMS.txt</code> incluye los mismos hashes. El archivo del motor es el<br>
+mismo que en set-v0.1.3 y el del perfil es el mismo que en set-v0.1.0.</p>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego</strong> (<code>show24-emulator-0.1.3.zip</code>, sin cambios). GNU General Public License, versión 2 o, si lo<br>
+prefieres, cualquier versión posterior (<code>LICENSE</code> en el ZIP). El código fuente correspondiente está en <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(rama show24-local, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>). El archivo <code>SOURCE.txt</code> del ZIP indica exactamente<br>
+cuál es.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.4.zip</code>). Licencia MIT (<code>LICENSE.txt</code> en el ZIP). El código fuente está en la carpeta <code>server/</code><br>
+de <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (rama show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6"><tt>9886988</tt></a>). El ZIP también incluye la versión integrada oficial de Python 3.14.7 y Pillow 13.0.0 con sus propias<br>
+licencias.</li>
+</ul>
+<h2>Créditos</h2>
+<p>La adaptación es <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basada en<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> y <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La lista completa de proyectos está en el README del repositorio. El servidor local se deriva del servidor local de Show 23<br>
+del proyecto show23-pc.</p>

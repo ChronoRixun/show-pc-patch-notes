@@ -1,0 +1,74 @@
+<p>MLB The Show 26 0.1.11 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que cambiaron desde 0.1.10. El entorno de ejecución y las herramientas suman unos 188 MB. Se reutilizan los componentes del servidor y de Python.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.11.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.11.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>b52be18f5a0f5d090a6786b3b8746ce6830dad563696e72fe569d8cd5ecd79ff</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.11.zip</code></td>
+<td align="right">186,751,331</td>
+<td><code>467902d6bf29ecf9a124e4f155154993dfea312087d9a8da0f33e276a827fe2c</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.11.zip</code></td>
+<td align="right">831,020</td>
+<td><code>259f4e53a69c0a16bc2e0076e442957d96ab9ec23c2a68b72119074e35707c11</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.11.zip</code></td>
+<td align="right">320,683,126</td>
+<td><code>7989e619c522bac13daa08af083957ae32ac3c5dc0faf90532280b4f853a62ac</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.11.zip</code></td>
+<td align="right">528,522,788</td>
+<td><code>06ef2175995b7ed2567fe1ca91e3dbb6bb911d145ee7233043d4d1745527ee35</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>43fc24d5d1546acaf85e83e8fc14c47eaa466f25f6011c5f9fe50fb72f22a807</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Novedades de 0.1.11</h2>
+<ul>
+<li><strong>Mejor recuperación cuando se llena la memoria gráfica.</strong> El juego intenta mantener en la memoria gráfica los búferes que usa con frecuencia. Si tiene que pasarlos a la RAM del sistema, puede devolverlos a la memoria gráfica cuando haya espacio.</li>
+<li><strong>Más formas de iniciar el juego con controladores gráficos antiguos.</strong> Si falla el primer intento de iniciar el dispositivo gráfico, el juego vuelve a intentarlo con menos funciones gráficas opcionales.</li>
+<li><strong>Se conservan las cachés de sombreadores compatibles.</strong> Las instalaciones administradas pueden reutilizar la caché al cambiar la resolución de renderizado o al actualizar si no cambian los archivos de los que depende la caché. La preparación previa opcional puede empezar a llenar una caché vacía antes de abrir el menú de la pantalla de título. Esta actualización cambia el entorno de ejecución gráfico, así que la caché se reconstruye una sola vez durante el primer partido después de actualizar.</li>
+</ul>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li><strong>Las tarjetas gráficas de 6 GB</strong> todavía pueden sufrir ralentizaciones en el campo, sobre todo cuando otras aplicaciones usan memoria gráfica. Prueba la resolución de renderizado de 720p y evalúa el rendimiento después de que el primer partido haya generado la caché de sombreadores.</li>
+<li><strong>Pausas en el primer uso y renderizado del cabello.</strong> La traducción de sombreadores en segundo plano y la opción alternativa de renderizado del cabello son experimentales y están desactivadas de forma predeterminada. La traducción en segundo plano puede ocultar brevemente partes de una escena. La opción del cabello puede causar una pausa la primera vez que se usa un sombreador nuevo.</li>
+<li><strong>¿El juego se cierra justo después de pulsar Jugar?</strong> Actualiza el controlador gráfico. En una RTX 5060 Ti, un controlador más reciente permitió volver a iniciar el juego.</li>
+<li>Los botones de la colección Inning Boss de XP Path siguen sin estar disponibles. Los sobres que ganas en XP Path se agregan a tu inventario aunque no aparezcan en el panel Rewards.</li>
+<li>El multijugador por internet y Marketplace no están disponibles.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">el Discord de The Show PC Community</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución y de FFmpeg está tanto en el ZIP del código fuente como en el ZIP completo.</p>

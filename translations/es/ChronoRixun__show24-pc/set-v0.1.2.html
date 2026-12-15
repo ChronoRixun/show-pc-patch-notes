@@ -1,0 +1,68 @@
+<p>Una corrección para el servidor local de MLB The Show 24 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.1.0 y posteriores). El motor del juego no cambió.</p>
+<h2>Correcciones</h2>
+<ul>
+<li><strong>En Diamond Dynasty, Player Updates → Roster Update ya no provoca el cierre del juego.</strong> El servidor local no tiene un<br>
+historial de cambios de rosters que mostrar, así que ahora el juego indica «Player updates are unavailable on the local server»<br>
+y vuelve a la pestaña Home.</li>
+</ul>
+<h2>Cómo obtener la actualización</h2>
+<p>El lanzador ofrece esta actualización en <strong>Ajustes → Actualizaciones</strong>, en el grupo de MLB The Show 24. Solo cambia el servidor,<br>
+así que la descarga es de unos 20 MB.</p>
+<p>Para preguntas, informes de errores y consejos, visita <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ni MLB Players Association, ni cuenta con su respaldo. No incluye archivos del juego. Necesitas tu propia copia del juego obtenida legalmente.</p>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>05e443be18137db4f3e0eb8fb05afded9de90020baea397085df773a2e83faa9</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.0.zip</code></td>
+<td>21,752,521 bytes</td>
+<td><code>6297a99bd2516537fa8886bdcd1b9bdb4ec4cda1e22c68693e50b37d2d5185af</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.2.zip</code></td>
+<td>19,738,962 bytes</td>
+<td><code>9fa2ade43a0d8938704ef4d95083da82ed80e4cc38a5dba146db8f643d78b4bf</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>797f7dbf3448f4d8ed05fc8f0331bbc32afe31aa541fa1a0720536ad93d93ccb</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> describe el conjunto para el lanzador y <code>SHA256SUMS.txt</code> incluye los mismos hashes. Los archivos del motor y del perfil<br>
+son los mismos que en set-v0.1.0.</p>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego</strong> (<code>show24-emulator-0.1.0.zip</code>, sin cambios). GNU General Public License, versión 2 o, si lo<br>
+prefieres, cualquier versión posterior (<code>LICENSE</code> en el ZIP). El código fuente correspondiente está en <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(rama show24-local, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268"><tt>2b6ecc1</tt></a>). El archivo <code>SOURCE.txt</code> del ZIP indica exactamente<br>
+cuál es. FFmpeg y las demás bibliotecas se documentan en <code>licenses/</code> y <code>MANIFEST.tsv</code> como en set-v0.1.0.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.2.zip</code>). Licencia MIT (<code>LICENSE.txt</code> en el ZIP). El código fuente está en la carpeta <code>server/</code><br>
+de <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (rama show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6e4c693624d5485677fd54e2107dbd7c60531362/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6e4c693624d5485677fd54e2107dbd7c60531362"><tt>6e4c693</tt></a>). El ZIP también incluye la versión integrada oficial de Python 3.14.7 y Pillow 13.0.0 con sus propias<br>
+licencias.</li>
+</ul>
+<h2>Créditos</h2>
+<p>La adaptación es <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basada en<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> y <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La lista completa de proyectos está en el README del repositorio. El servidor local se deriva del servidor local de Show 23<br>
+del proyecto show23-pc.</p>

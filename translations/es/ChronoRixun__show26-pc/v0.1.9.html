@@ -1,0 +1,77 @@
+<p>MLB The Show 26 0.1.9 para Windows. Ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>) y no contiene ningún archivo del juego.</p>
+<p><strong>Descargas</strong></p>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que cambiaron desde 0.1.8 (entorno de ejecución, servidor y herramientas, unos 187 MB). Se reutiliza el componente de Python.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.9.zip</code> (con <code>show26-set.json</code>).</li>
+<li><strong>Código fuente</strong> en <code>show26-source-0.1.9.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>444d258daf310f55f608e99333631f9b0d84760fab779cb1576dd8c498672510</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.9.zip</code></td>
+<td align="right">186,339,151</td>
+<td><code>b4fdfbe4da5a755f9b7290220d10a225927eb13068aae2254c2c4c9a96915c21</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.9.zip</code></td>
+<td align="right">213,908</td>
+<td><code>b070a3cbfebbad98ed84a8914e1157839343f6aba18527207f7326631caec14a</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.9.zip</code></td>
+<td align="right">826,214</td>
+<td><code>e83f8a07ddecd675dfbbd8279674a91eddc619b9a41b4dc8f46fa968ce3032ec</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.9.zip</code></td>
+<td align="right">320,631,691</td>
+<td><code>2504b66462b7b8056872d3b8cf114dff359d25e6fcd1f5000c0e3801083422fc</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.9.zip</code></td>
+<td align="right">528,053,084</td>
+<td><code>577f467c6fc252d19b567d09a07aca8ee292de1bc321fb205bef2be9f7294697</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>579236025853245e47cae242c32a699f85fead7f6d564ae230df4f45cdc1d6b1</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Novedades de 0.1.9</strong></p>
+<ul>
+<li><strong>Carrusel de inicio de Diamond Dynasty.</strong> La pantalla de inicio muestra las ofertas gratuitas de Shop en fichas rojas con el texto «Free in Shop» y la imagen de cada sobre. Al seleccionar una, se abre la página de sobres de Shop con las ofertas gratuitas primero.</li>
+<li><strong>Recompensas después del partido.</strong> Después de los partidos de Play vs CPU y Mini Seasons, el panel Rewards muestra la XP y los Stubs que realmente ganaste en lugar de «No Rewards».</li>
+<li><strong>Nombres en Mini Seasons.</strong> La barra del marcador y el cuadro de anotación muestran los clubes correctos de los rivales de Mini Seasons, tanto de local como de visitante.</li>
+<li><strong>Resolución de renderizado para tarjetas gráficas de menor capacidad.</strong> Si el juego va mucho más lento en el campo que en los menús (en el Administrador de tareas, la memoria dedicada de la GPU está casi llena y el uso de memoria compartida de la GPU va en aumento), el juego se está quedando sin memoria gráfica. Elige una resolución de renderizado menor con <code>--render-1080p</code> o con las nuevas opciones experimentales <code>--render-height 900</code> o <code>--render-height 720</code>. Pasa la opción tanto a la configuración como a Jugar. Si el lanzador tiene un ajuste de Render size, lo hace por ti. En las pruebas, 720p redujo el uso máximo de memoria gráfica de unos 5.3 a 4.7 GiB y mejoró la velocidad en el campo. Evalúa el resultado en un segundo partido, después de que el primero haya generado la caché de sombreadores. Si tienes una tarjeta de 6 GB, cuéntanos cómo te va.</li>
+<li><strong>Recomendaciones de memoria.</strong> El README indica un mínimo provisional de 8 GB de memoria gráfica y 16 GB de RAM.</li>
+</ul>
+<p><strong>Limitaciones conocidas</strong></p>
+<ul>
+<li>El panel Rewards aún no muestra los sobres que ganas al alcanzar un nivel de XP. El sobre se agrega a tu inventario de todas formas.</li>
+<li>El resumen del partido que aparece por separado en DD puede mostrar un logotipo provisional para algunos clubes.</li>
+<li>Al seleccionar una ficha del carrusel de inicio, se abre la página de sobres de Shop en lugar de la oferta específica.</li>
+<li>Las resoluciones de renderizado de 900p y 720p son experimentales y todavía no se han verificado en una tarjeta real de 6 GB.</li>
+<li>Las pruebas de Diamond Quest están incompletas. Hay pruebas que cubren terminar un partido en un estadio y usar Leave Safely, pero todavía no se han completado esas acciones dentro del juego.</li>
+<li>Todavía no se puede jugar cara a cara y Marketplace no está disponible.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución (AnyKyty, GPL-2.0) y el de FFmpeg (LGPL-2.1-or-later) están en <code>show26-source-0.1.9.zip</code> y dentro de <code>show26-pc-0.1.9.zip</code>.</p>

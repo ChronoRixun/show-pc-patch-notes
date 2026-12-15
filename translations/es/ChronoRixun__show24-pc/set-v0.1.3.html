@@ -1,0 +1,77 @@
+<p>Una actualización del motor y del servidor local de MLB The Show 24 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.1.0 y posteriores).</p>
+<h2>Correcciones</h2>
+<ul>
+<li><strong>Los uniformes personalizados ya se ven en el campo.</strong> Antes, un uniforme diseñado en el editor se veía borroso o<br>
+con rayas al empezar un partido porque el motor guardaba en blanco las imágenes de la camiseta y los pantalones. El<br>
+motor ahora guarda las imágenes completas, así que tu diseño se ve correctamente en Play vs. CPU y en los demás partidos de<br>
+Diamond Dynasty. (<a href="https://github.com/ChronoRixun/show23-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show23-pc/issues/1/hovercard">Incidencia de show23-pc #1</a>)</li>
+<li><strong>Los uniformes existentes se reparan automáticamente.</strong> Si el juego ya guardó un uniforme personalizado en blanco, el<br>
+motor lo aparta la próxima vez que juegues (como <code>GENERATEDUNIFORM.BIN.blank-bak</code>) y el juego lo reconstruye<br>
+a partir de tu diseño. Los uniformes que ya tienen imágenes nunca se modifican.</li>
+<li>Si elegiste un uniforme personalizado, tu equipo ahora lo usa en lugar del uniforme provisional Combine Gray.</li>
+</ul>
+<p>La corrección está activada de forma predeterminada y su costo es mínimo. En nuestras pruebas, la diferencia de tiempo por fotograma no superó los 0.05 ms<br>
+(unos 17 ms por fotograma en ambos casos) en las versiones 1.00 y 1.21 del juego. Si ejecutas el motor y el servidor<br>
+manualmente, puedes desactivarla con <code>BB_SHOW_UNIFORM_READBACK=0</code>.</p>
+<h2>Cómo obtener la actualización</h2>
+<p>El lanzador ofrece esta actualización en <strong>Ajustes → Actualizaciones</strong>, en el grupo de MLB The Show 24. Cambian el motor y el servidor,<br>
+así que la descarga es de unos 40 MB.</p>
+<p>Para preguntas, informes de errores y consejos, visita <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ni MLB Players Association, ni cuenta con su respaldo. No incluye archivos del juego. Necesitas tu propia copia del juego obtenida legalmente.</p>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>cfb0fab4363decc1a7e1ee017a7fce23051ba8496d5a5bf46b6f3bf6c8f9151b</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.3.zip</code></td>
+<td>21,756,063 bytes</td>
+<td><code>fd81cf68e0986c6e868ff4b09b80206dedfa528c59c8a1ee5da65ccecbf5674e</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.3.zip</code></td>
+<td>19,738,932 bytes</td>
+<td><code>a6158e7e2f21d1184271181e0888a36dcedde49ee852b88250eb075bf56336e2</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>005800d13dad25670f392e33e9014c1b1e6caec6b530a4f1a756c57c0f8d3203</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> describe el conjunto para el lanzador y <code>SHA256SUMS.txt</code> incluye los mismos hashes. El archivo del perfil es<br>
+el mismo que en set-v0.1.0.</p>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego</strong> (<code>show24-emulator-0.1.3.zip</code>). GNU General Public License, versión 2 o, si lo prefieres,<br>
+cualquier versión posterior (<code>LICENSE</code> en el ZIP). El código fuente correspondiente está en <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(rama show24-local, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>). El archivo <code>SOURCE.txt</code> del ZIP indica exactamente<br>
+cuál es. FFmpeg y las demás bibliotecas no han cambiado y se documentan en <code>licenses/</code> y <code>MANIFEST.tsv</code> como en<br>
+set-v0.1.0.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.3.zip</code>). Licencia MIT (<code>LICENSE.txt</code> en el ZIP). El código fuente está en la carpeta <code>server/</code><br>
+de <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (rama show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>). El ZIP también incluye la versión integrada oficial de Python 3.14.7 y<br>
+Pillow 13.0.0 con sus propias licencias.</li>
+</ul>
+<h2>Créditos</h2>
+<p>La adaptación es <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basada en<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> y <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La lista completa de proyectos está en el README del repositorio. El servidor local se deriva del servidor local de Show 23<br>
+del proyecto show23-pc. La corrección de uniformes personalizados se hizo primero para el motor de show23-pc.</p>

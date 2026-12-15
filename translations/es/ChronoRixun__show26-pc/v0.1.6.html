@@ -1,0 +1,39 @@
+<p>MLB The Show 26 0.1.6 <strong>beta</strong> para Windows. Ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>) e incluye un servidor local para Diamond Dynasty. No contiene ningún archivo del juego.</p>
+<p>Esta es una beta. El canal Estable sigue en la versión 0.1.5. Para obtenerla, en el lanzador show-pc elige <strong>Beta</strong> para Show 26 en Ajustes &gt; Actualizaciones.</p>
+<p><strong>Descarga</strong> <code>show26-pc-0.1.6.zip</code>, 528,016,042 bytes<br>
+SHA-256 <code>f9154819d0c2d7b923c3b66c336e40637a6dc580d7260aa4d7fd40e442c929b5</code></p>
+<p><strong>Novedades de 0.1.6</strong></p>
+<ul>
+<li><strong>Los uniformes personalizados se renderizan correctamente (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> Los uniformes de los equipos creados ya no se ven borrosos. Si una versión anterior guardó un uniforme en blanco, se reconstruye en el siguiente inicio y la copia anterior se guarda a su lado como <code>.blank-bak</code>. Usa <code>BB_SHOW_UNIFORM_READBACK=0</code> para desactivar esta función.</li>
+<li><strong>Las actualizaciones conservan tus cartas.</strong> Al actualizar desde 0.1.5 se transfieren tu lista de cartas y las imágenes para que no se vuelvan a descargar. En nuestra PC de prueba tardó 23 segundos en lugar de 29 minutos.</li>
+<li><strong>Primer acceso más rápido a Diamond Dynasty.</strong> El servidor local coloca las imágenes de las cartas directamente en la caché del juego, así que la primera espera de Live Roster pasa de unos 3 minutos a unos 20 segundos.</li>
+<li><strong>Diamond Dynasty se parece más al juego comercial.</strong>
+<ul>
+<li>Fichas de Themed Programs y paneles de Team Affinity a color, con imágenes de tus propios archivos del juego.</li>
+<li>Imágenes de los diseños de bates de WBC, los artículos desbloqueables Spooky, el estadio Field of Dreams y el sobre Pipeline.</li>
+<li>Los recorridos de programas muestran estrellas de programas y símbolos de Team Affinity en lugar de iconos de XP.</li>
+<li>Diamond Quest muestra sus probabilidades reales y las bonificaciones por abandono y encuentro. Las ventajas ya no tienen insignias que no les corresponden.</li>
+<li>Collections carga sus grupos en la primera visita, con portadas para Finest y G.O.A.T.</li>
+<li>La pantalla de carga de Play vs CPU muestra los logotipos, los abridores y las alineaciones de ambos equipos.</li>
+</ul>
+</li>
+<li><strong>Correcciones.</strong>
+<ul>
+<li>Abrir el sobre de elección de diseños de bates ya no bloquea el juego (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>Los artículos de uniforme de los sobres muestran sus imágenes (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>El juego puede mostrar tu propio nombre de jugador en lugar de «Player» (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Configura <code>BB_USER_NAME</code> (de 3 a 16 letras, números, <code>-</code> o <code>_</code>, con una letra al principio) antes de pulsar Jugar. El lanzador enviará tu nombre en una próxima versión.</li>
+<li>Las recompensas de Forever Moonshot muestran las portadas y los nombres reales de los sobres.</li>
+<li>Jugar espera al servidor local mientras carga una colección grande de cartas, en lugar de dejar de esperar a los 30 segundos.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Limitaciones conocidas</strong></p>
+<ul>
+<li>La pantalla de inicio de Diamond Dynasty todavía no tiene el carrusel de sobres del juego comercial.</li>
+<li>Las pruebas de Diamond Quest están incompletas. Hay pruebas que cubren terminar un partido en un estadio y usar Leave Safely, pero todavía no se han completado esas acciones dentro del juego.</li>
+<li>Todavía no se puede jugar cara a cara y Marketplace no está disponible.</li>
+<li>El cuadro de anotación nativo puede mostrar nombres de clubes incorrectos. Los marcadores y las recompensas son correctos.</li>
+<li>Se probó en una PC con RTX 5070 (controlador 621.40), Ryzen 7 5700X y Windows 11. Cuéntanos cómo te va con otras tarjetas gráficas.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>El ZIP incluye el código fuente completo correspondiente al entorno de ejecución (AnyKyty, GPL-2.0) y el código fuente de FFmpeg (LGPL-2.1-or-later). Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>.</p>

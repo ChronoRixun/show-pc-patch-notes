@@ -1,0 +1,27 @@
+<p>Versión Beta 0.3.0-beta.1 del motor y del servidor de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a> (versión 1.0.0 y posteriores). Permite <strong>jugar cara a cara contra otra persona por internet</strong> desde los propios menús del juego.</p>
+<p>Esta es una beta. Hasta ahora, todas las pruebas se hicieron con dos PC en la misma red doméstica. Esta versión es la primera prueba entre redes distintas y a distancias reales. Cuéntanos cómo te va en los partidos, incluso cuando todo funcione bien.</p>
+<h2>Novedades</h2>
+<ul>
+<li><strong>Juego cara a cara desde los propios menús del juego.</strong> Online Rated con equipos de la MLB y, en Diamond Dynasty, <strong>Casual 1 vs 1</strong>, <strong>Ranked 1 vs 1 (Solo)</strong>, <strong>Events</strong> y <strong>Battle Royale</strong> con tu propia plantilla. Cada modo solo te empareja con jugadores que buscan partido en ese mismo modo.</li>
+<li><strong>Tus propias plantillas.</strong> En Diamond Dynasty, cada juego carga la alineación, el nombre del equipo, los uniformes y el equipo deportivo del rival. Ambos usan el estadio del jugador local.</li>
+<li><strong>Resultados y recompensas.</strong> Ambos servidores acuerdan un solo resultado por partido y las recompensas se entregan una sola vez, incluso si se vuelve a enviar un resultado. En Casual, cada jugador recibe 200 Stubs más la XP de juego por terminar el partido. En Ranked, la puntuación empieza en 175 y cambia en 25 con cada resultado. Events rota cada lunes a medianoche UTC.</li>
+<li><strong>Modelos de jugadores con algunos controladores de la serie RTX 50.</strong> Se corrigieron los triángulos alargados y la desaparición de uniformes que se observaron en una RTX 5060 Ti.</li>
+</ul>
+<p>El <a href="https://github.com/ChronoRixun/show23-pc#head-to-head-beta">README</a> detalla qué se ha probado y qué queda por probar en cada modo.</p>
+<h2>Cómo participar</h2>
+<ol>
+<li>Ambos jugadores deben ir a <strong>Ajustes &gt; Actualizaciones</strong> en el lanzador show-pc, cambiar al canal <strong>Beta</strong> y luego seleccionar <strong>Buscar actualizaciones</strong>, <strong>Descargar 0.3.0-beta.1</strong> y <strong>Actualizar archivos del juego</strong>. Tus partidas guardadas, progreso en Diamond Dynasty, ajustes y cartas importadas se mantienen en su lugar.</li>
+<li>Pulsa <strong>Jugar</strong> y elige el modo en los menús del juego. Ambos jugadores deben tener la versión 0.3.0-beta.1.</li>
+</ol>
+<p>Tu juego sigue comunicándose solo con el servidor local de tu PC. Para disputar un partido, ese servidor solicita un rival al servicio público de emparejamiento <code>showpc.aethyrion.org</code> y el tráfico del partido pasa por el servidor de retransmisión de ese servicio. No necesitas abrir ni redirigir puertos y tu rival no ve tu dirección IP. No hay cuentas. El servicio no almacena tráfico del juego y sus registros no contienen direcciones de jugadores. El servidor local verifica el servicio con una huella del certificado que viene incluida en los archivos del servidor.</p>
+<h2>Cómo enviar informes</h2>
+<p>Usa el formulario de incidencias <strong>Head-to-head (beta)</strong> para contar cómo te fue en un partido, bien o mal, y el formulario <strong>Game problem</strong> para cualquier otro asunto.</p>
+<h2>Archivos</h2>
+<p><code>set.json</code> enumera los tres componentes que el lanzador descarga y verifica (motor del juego, servidor local y perfil del juego). Puedes consultar la lista de todos los archivos en <code>SHA256SUMS.txt</code>.</p>
+<p>Este proyecto no tiene relación con Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo. Necesitas tu propia copia del juego.</p>
+<h2>Código fuente</h2>
+<ul>
+<li>Servidor en este repositorio, etiqueta v0.3.0-beta.1 (<code>server/</code>).</li>
+<li>Servicio de emparejamiento en este repositorio, etiqueta v0.3.0-beta.1 (<code>pvp-service/</code>).</li>
+<li>Motor del juego en este repositorio, etiqueta v0.3.0-beta.1, <code>engine/</code> (GPL-2.0-or-later). Los cambios de esta beta figuran en <code>engine/README.md</code>.</li>
+</ul>

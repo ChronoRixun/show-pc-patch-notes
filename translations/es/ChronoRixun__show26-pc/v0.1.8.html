@@ -1,0 +1,65 @@
+<p>MLB The Show 26 0.1.8 para Windows incluye pequeñas correcciones sobre la versión 0.1.7. Ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>) y no contiene ningún archivo del juego.</p>
+<p><strong>Descargas</strong></p>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que cambiaron desde 0.1.7 (entorno de ejecución y herramientas, unos 187 MB). Se reutilizan los componentes del servidor y de Python de la versión 0.1.7.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.8.zip</code> (con <code>show26-set.json</code>).</li>
+<li><strong>Código fuente</strong> en <code>show26-source-0.1.8.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>7039681b2a07af33011239b4b9791874f55d81f88a0ce1cac2440b5334e45d9f</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.8.zip</code></td>
+<td align="right">186,333,992</td>
+<td><code>5e520de612593c90c6458c16172668db211ec281dba87044f2b42808e276929e</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.7.zip</code></td>
+<td align="right">212,744</td>
+<td><code>6924e7cd7278a0f6ede1850c4fd9617d1b68440a27d6e6557d5707289d404afb</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.8.zip</code></td>
+<td align="right">825,039</td>
+<td><code>63ddbd5c712946c4c0a3935e266d60f47981697244abfd7bbc7b7efd6368b614</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.8.zip</code></td>
+<td align="right">320,624,650</td>
+<td><code>fbd6dcbf62765a8df9597b37c5dd81f1b2f007d048a93f3dd33b18ac04fcc8d7</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.8.zip</code></td>
+<td align="right">528,038,544</td>
+<td><code>f3948480ca6554d5964b909f4f826b652182210af9c107ecd7f8747641f19437</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>24a12c027ae7350d0547b52e5370eca877f62b14fa1ea9e98fde1832781e51fb</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Correcciones de 0.1.8</strong></p>
+<ul>
+<li><strong>Ya se puede jugar con extracciones de PKG cuya tabla de instalación tiene un solo bloque (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768875577" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/7" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/7/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/7">#7</a>).</strong> Algunos programas de extracción de PKG generan un archivo <code>sce_sys/playgo-chunk.dat</code> que indica un solo bloque de instalación en lugar de dos. La configuración ahora lo acepta y lo incluye en la lista de diferencias admitidas. El entorno de ejecución informa que el juego está instalado por completo, así que Diamond Dynasty se abre con normalidad en lugar de iniciar el partido de introducción de «still installing». Las copias que coinciden con una copia extraída de la consola no cambian.</li>
+</ul>
+<p>Todo lo demás sigue igual que en <a href="https://github.com/ChronoRixun/show26-pc/releases/tag/v0.1.7">0.1.7</a>, incluidas las limitaciones conocidas.</p>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community en Discord</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución (AnyKyty, GPL-2.0) y el de FFmpeg (LGPL-2.1-or-later) están en <code>show26-source-0.1.8.zip</code> y dentro de <code>show26-pc-0.1.8.zip</code>.</p>

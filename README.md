@@ -101,15 +101,35 @@ Every page exists in English (the site root) and in `es/`, `fr/`, `ru/` and
   history.
 - `start.html`: how to get started.
 
-Translations live in `i18n/<lang>.json`. `en.json` is the source, and every
+Site labels live in `i18n/<lang>.json`. `en.json` is the source, and every
 language file must have exactly the same keys and placeholders; the build stops
-on a missing key. Release notes themselves stay in English. Pages in other
-languages say so and point to the browser's translate feature.
+on a missing key. Spanish pages use translated release notes when available.
+Each untranslated release shows a short notice and the English notes. French,
+Russian and Korean pages show the English notes with one translation notice per page.
 
 The language list in the header is a set of plain links to the same page in
 each language. `site.js` remembers a manual choice. On the very first visit to
 the English home page only, it picks a language from the browser settings, and
 never redirects again after that.
+
+## Adding a translation
+
+1. With a populated cache, run `py -3.11 tools/build.py --check-translations`.
+   It lists missing Spanish translations by repository and tag, including the
+   archive, without fetching releases or writing the site.
+2. Copy the release's decoded `body_html` from `cache/<owner>__<repo>.json`
+   into `translations/es/<owner>__<repo>/<tag>.html`, for example
+   `translations/es/ChronoRixun__show24-pc/set-v0.1.5.html`.
+   Save the HTML fragment as UTF-8 with LF line endings. The build applies the
+   same HTML cleanup as for English.
+3. Translate the prose and headings. Use `Novedades`, `Correcciones`,
+   `Problemas conocidos` or `Limitaciones conocidas` for the corresponding
+   sections. Keep the markup, links, code, filenames, versions and SHA-256
+   tables intact. Use the launcher's Spanish labels and keep game, mode and
+   overlay names in English.
+4. Run the check again and build with `py -3.11 tools/build.py --offline`.
+   Review the card and known issues on the Spanish game page. To try another
+   translation folder, pass `--translations DIR` to either command.
 
 ## Design assets
 

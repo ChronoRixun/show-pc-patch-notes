@@ -73,7 +73,7 @@
   "filter_all": "전체",
   "filter_channel": "채널",
   "filter_status": "버전 {total}개 중 {shown}개 표시",
-  "notes_in_english": "릴리스 노트는 영어로 작성되어 있습니다. 브라우저의 번역 기능으로 이 페이지를 번역할 수 있습니다.",
+  "notes_in_english": "현재 패치 노트는 영어로 제공되며 한국어 번역을 진행 중입니다.",
   "index_title": "새 소식",
   "index_intro": "런처와 각 게임 포트의 모든 버전을 최신순으로 보여 줍니다.",
   "index_description": "The Show PC 패치 노트: Windows 런처와 MLB The Show 20, 23, 24, 26의 PC 포트.",
