@@ -1,0 +1,75 @@
+<p>MLB The Show 26 0.1.12 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que cambiaron desde 0.1.11. El entorno de ejecución y las herramientas suman unos 188 MB. Se reutilizan los componentes del servidor y de Python.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.12.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.12.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>e30b0ab3853f3224c0980620741ff6bc79f4d0abcfc211614d3b9965a75ffc05</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.12.zip</code></td>
+<td align="right">528,546,247</td>
+<td><code>3fe4440665a195b38484a9047f7d8bcd50e4889bc74bf650e9fc284741c5fb04</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.12.zip</code></td>
+<td align="right">186,769,737</td>
+<td><code>a944392588b96013ee935dfca9c1454e2961d24fbc554c7dee8b1eeb39567b8b</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.12.zip</code></td>
+<td align="right">833,073</td>
+<td><code>ebde12c8d1276ea97ca3e4b473d11afc12ebcbde5c923466f8ee096f8d96ddfd</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.12.zip</code></td>
+<td align="right">320,686,134</td>
+<td><code>cc5d214774dc234df53b5ee767491db57d3641f7e93070cbc7f0b466a7ea2acd</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>942f04c6d9935734c320e0b185856cb913d633495050aa7ef6a018f4224f9900</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Correcciones de 0.1.12</h2>
+<ul>
+<li><strong>Cierres inesperados a resoluciones de renderizado más bajas.</strong> Se corrigió un cierre inesperado que podía ocurrir a 720p o 900p durante los turnos al bate del tutorial de Road to the Show o al cargar las alineaciones. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831197425" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/9" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/9/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/9">#9</a>)</li>
+<li><strong>Al cerrar el juego.</strong> Se corrigió un error fatal que podía aparecer al salir. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831197788" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/10" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/10/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/10">#10</a>)</li>
+<li><strong>Tamaño de la ventana en pantallas de 1080p.</strong> El juego ahora se abre en una ventana que cabe en la pantalla. Pulsa F11 para alternar entre pantalla completa y ventana, o F2 para cambiar a una ventana sin bordes. El título de la ventana muestra los FPS. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831198070" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/11" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/11/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/11">#11</a>)</li>
+</ul>
+<p>La sección Controls del README explica cómo reasignar los botones del control y las teclas del teclado con <code>anyps5-input.ini</code>. El README también explica la preparación previa opcional de sombreadores. Si la preparación se detiene en las pantallas de configuración inicial de una partida nueva, avanza hasta dejarlas atrás una vez y vuelve a intentarlo.</p>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li><strong>Las tarjetas gráficas de 6 GB</strong> todavía pueden sufrir ralentizaciones en el campo, sobre todo cuando otras aplicaciones usan memoria gráfica. Prueba la resolución de renderizado de 720p y evalúa el rendimiento después de que el primer partido haya generado la caché de sombreadores.</li>
+<li><strong>Pausas en el primer uso y renderizado del cabello.</strong> La traducción de sombreadores en segundo plano y la opción alternativa de renderizado del cabello son experimentales y están desactivadas de forma predeterminada. La traducción en segundo plano puede ocultar brevemente partes de una escena. La opción del cabello puede causar una pausa la primera vez que se usa un sombreador nuevo.</li>
+<li><strong>¿El juego se cierra justo después de pulsar Jugar?</strong> Actualiza el controlador gráfico. En una RTX 5060 Ti, un controlador más reciente permitió volver a iniciar el juego.</li>
+<li>Los botones de la colección Inning Boss de XP Path siguen sin estar disponibles. Los sobres que ganas en XP Path se agregan a tu inventario aunque no aparezcan en el panel Rewards.</li>
+<li>El multijugador por internet y Marketplace no están disponibles.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">el Discord de The Show PC Community</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución y de FFmpeg está tanto en el ZIP del código fuente como en el ZIP completo.</p>

@@ -1,0 +1,72 @@
+<p>MLB The Show 26 0.1.13 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.13.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.13.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>44b0550fb71d235b525daf64596f6ec6daa3ce2c9ec17b7e719a5ceaf8166647</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.13.zip</code></td>
+<td align="right">528,545,170</td>
+<td><code>29dd14dc4267402f4bdeb5b8a63e4bab402a71beadbeeef588835061cb442b6c</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.13.zip</code></td>
+<td align="right">186,790,644</td>
+<td><code>71b08c456b04c60ca40a35fd9b79494607f64c84da810b19335e07e9195694c5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.12.zip</code></td>
+<td align="right">833,073</td>
+<td><code>ebde12c8d1276ea97ca3e4b473d11afc12ebcbde5c923466f8ee096f8d96ddfd</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.13.zip</code></td>
+<td align="right">320,664,151</td>
+<td><code>da5c7dcd3df487226dc450331d67b04338fdba5e4d687931dd8f0e36f9a8d119</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>19b2f32f2f30e7c200e7718f583894897de1b30ae5b9e893b849a59400d6be30</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Mejoras de rendimiento en 0.1.13</h2>
+<ul>
+<li><strong>Juego más fluido.</strong> Hay menos pausas largas cuando el juego vuelve a leer datos de la tarjeta gráfica. En nuestras pruebas con una RTX 5070, la frecuencia de fotogramas en el campo aumentó entre un 7 y un 10%, incluso al simular un límite de 6 GB de memoria gráfica. Para desactivar el cambio, usa <code>KYTY_READBACK_WRITE_FOLLOWERS=0</code> antes de iniciar el juego.</li>
+</ul>
+<p>La sección Controls del README explica cómo reasignar los botones del control y las teclas del teclado con <code>anyps5-input.ini</code>. El README también explica la preparación previa opcional de sombreadores. Si la preparación se detiene en las pantallas de configuración inicial de una partida nueva, avanza hasta dejarlas atrás una vez y vuelve a intentarlo.</p>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li><strong>Las tarjetas gráficas de 6 GB</strong> todavía pueden sufrir ralentizaciones en el campo, sobre todo cuando otras aplicaciones usan memoria gráfica. Prueba la resolución de renderizado de 720p y evalúa el rendimiento después de que el primer partido haya generado la caché de sombreadores.</li>
+<li><strong>Pausas en el primer uso y renderizado del cabello.</strong> La traducción de sombreadores en segundo plano y la opción alternativa de renderizado del cabello son experimentales y están desactivadas de forma predeterminada. La traducción en segundo plano puede ocultar brevemente partes de una escena. La opción del cabello puede causar una pausa la primera vez que se usa un sombreador nuevo.</li>
+<li>Los botones de la colección Inning Boss de XP Path siguen sin estar disponibles. Los sobres que ganas en XP Path se agregan a tu inventario aunque no aparezcan en el panel Rewards.</li>
+<li>El multijugador por internet y Marketplace no están disponibles.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">el Discord de The Show PC Community</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución y de FFmpeg está tanto en el ZIP del código fuente como en el ZIP completo.</p>

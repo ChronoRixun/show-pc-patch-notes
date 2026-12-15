@@ -1,0 +1,89 @@
+<p>MLB The Show 26 0.1.15-beta.3 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<p><strong>Esta es una beta.</strong> Solo está disponible en el canal Beta del lanzador. El canal Estable sigue en la versión 0.1.14.</p>
+<ul>
+<li><strong>Para obtenerla</strong>, abre Ajustes &gt; Actualizaciones &gt; MLB The Show 26 en el lanzador y elige Beta (o Igual que el lanzador si el propio lanzador está en el canal Beta). Después de actualizar, pulsa Jugar una vez para confirmar la actualización.</li>
+<li><strong>Para salir de la beta</strong>, abre Ajustes &gt; Actualizaciones &gt; MLB The Show 26 en el lanzador y elige Estable. Seguirás en esta beta hasta que se publique una versión más reciente en el canal Estable.</li>
+</ul>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del lanzador (en su canal Beta) y las instalaciones manuales</strong> usan <code>show26-pc-0.1.15-beta.3.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.15-beta.3.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,022</td>
+<td><code>a1824516be5cd9040474db17cedcb827198f3c04af394d91ef3bb432f8bbebe6</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.15-beta.3.zip</code></td>
+<td align="right">528,894,233</td>
+<td><code>0bc2533d60a222305b6d3d9d3c31c7c0ab9985e3c67712490f89a34a576509ce</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.15-beta.3.zip</code></td>
+<td align="right">187,076,724</td>
+<td><code>4b6866f9c86068ab350971b1083f232f4a08877c0f6d19b1bde71aac8b31a0e0</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.15-beta.3.zip</code></td>
+<td align="right">217,835</td>
+<td><code>953458c1e670c49e5144b3f50c12dcafada0c1de80ed25a4a0bcd3ec93ad3093</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.15-beta.3.zip</code></td>
+<td align="right">840,506</td>
+<td><code>2f917ae7363f76a5dbaf878f3cb1a63cad879c6df5a44edec95e7370087d830f</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.15-beta.3.zip</code></td>
+<td align="right">320,716,909</td>
+<td><code>4c550947f9c759227bb73de50f4b4e072dcd0f5e56697340e98125cb754e1962</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>5abbebb2aba3773ee3ce91986ad2dac95ea3867709345d80fe0ccc7495b3a5bc</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Novedades de esta beta</h2>
+<ul>
+<li>
+<p><strong>Mods.</strong> Con el <strong>lanzador 1.9.7 o posterior</strong>, abre la página Mods en la ficha de Show 26 para activar paquetes. Los paquetes pueden reemplazar o agregar archivos del juego, incluidos textos para traducciones, tablas de rosters Default y Live e imágenes de cartas. Diamond Dynasty conserva los rosters originales. Sin paquetes activados, el juego funciona exactamente igual que antes.</p>
+<p>Para crear un paquete, usa el formato <code>pack.json</code> del lanzador con <code>files</code> y <code>redirects</code>. Todos los paquetes de Show 26 deben incluir <code>"game": "show26"</code>. Las rutas son relativas a la carpeta del juego, por ejemplo, <code>PS5/UI/FRONTEND/FRONTEND.LANG_EN</code>.</p>
+<p>Usa el archivo <code>tools/lang26.py</code> incluido para exportar un archivo de texto a una tabla, reconstruirlo después de editarlo y crear un paquete. Las texturas ya deben estar en el formato de PS5 del propio juego. No se incluye ninguna herramienta para texturas. Comparte solo archivos que hayas creado tú, nunca los archivos del juego.</p>
+</li>
+<li>
+<p><strong>Corrección gráfica opcional.</strong> Cambia la forma en que el juego determina qué páginas de memoria necesita volver a leer de la tarjeta gráfica. Está desactivada a menos que la actives con <code>KYTY_FAULT_PARSER_BARRIERS=1</code>. Es posible que te pidamos que la pruebes si faltan elementos gráficos o si parpadean.</p>
+</li>
+</ul>
+<h2>También en esta beta</h2>
+<ul>
+<li>Si el juego vuelve a fallar mientras escribe un informe de error, ahora termina de escribir ese primer informe y se cierra en lugar de quedarse bloqueado.</li>
+<li>Si la tarjeta gráfica falla, el registro del juego ahora incluye una línea <code>[kyty-gpu-failure]</code> que indica qué falló y nos ayuda a identificar la causa de los fallos de la GPU. Es posible que esta beta no llegue al canal Estable. Para enviarnos el registro, usa Guardar registros para soporte en el lanzador 1.9.4 o posterior. Esta opción ahora incluye el registro del juego.</li>
+</ul>
+<p>La sección Controls del README explica cómo reasignar los botones del control y las teclas del teclado con <code>anyps5-input.ini</code>. El README también explica la preparación previa opcional de sombreadores. Si la preparación se detiene en las pantallas de configuración inicial de una partida nueva, avanza hasta dejarlas atrás una vez y vuelve a intentarlo.</p>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li><strong>Las tarjetas gráficas de 6 GB</strong> todavía pueden sufrir ralentizaciones en el campo, sobre todo cuando otras aplicaciones usan memoria gráfica. Prueba la resolución de renderizado de 720p y evalúa el rendimiento después de que el primer partido haya generado la caché de sombreadores.</li>
+<li><strong>Pausas en el primer uso y renderizado del cabello.</strong> La traducción de sombreadores en segundo plano y la opción alternativa de renderizado del cabello son experimentales y están desactivadas de forma predeterminada. La traducción en segundo plano puede ocultar brevemente partes de una escena. La opción del cabello puede causar una pausa la primera vez que se usa un sombreador nuevo.</li>
+<li>Los botones de la colección Inning Boss de XP Path siguen sin estar disponibles. Los sobres que ganas en XP Path se agregan a tu inventario aunque no aparezcan en el panel Rewards.</li>
+<li>El multijugador por internet y Marketplace no están disponibles.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">el Discord de The Show PC Community</a>.</p>
+<p>Las licencias y los créditos están en <code>README.md</code> y <code>licenses/</code>. El código fuente del entorno de ejecución y sus bibliotecas multimedia está en el ZIP del código fuente y en el ZIP completo.</p>
