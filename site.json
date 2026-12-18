@@ -43,7 +43,7 @@
       "page": "show21.html",
       "tile": "21",
       "color": "21",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "show22",
@@ -55,7 +55,7 @@
       "page": "show22.html",
       "tile": "22",
       "color": "22",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "show23",
