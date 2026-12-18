@@ -338,11 +338,27 @@ class ReleaseTranslationTests(unittest.TestCase):
 
 
 class SourceAvailabilityTests(unittest.TestCase):
+    def test_release_source_availability(self):
+        sources = {source["id"]: source for source in build.load_config(CONFIG)["sources"]}
+        self.assertIs(sources["show21"]["enabled"], True)
+        self.assertIs(sources["show22"]["enabled"], True)
+        self.assertIs(sources["show24ic"]["enabled"], False)
+
     def test_disabled_sources_do_not_render_until_enabled(self):
         config = build.load_config(CONFIG)
-        new_ids = {"show21", "show22", "show24ic"}
-        pending = [source for source in config["sources"] if source["id"] in new_ids]
-        self.assertEqual({source["id"] for source in pending}, new_ids)
+        source = {
+            "id": "synthetic",
+            "label": "Synthetic",
+            "full_name": "Synthetic Game",
+            "intro_key": "source_intro_game",
+            "repo": f'{config["OWNER"]}/synthetic',
+            "tag_pattern": r"^set-v\d",
+            "page": "synthetic.html",
+            "tile": "S",
+            "color": "24",
+            "enabled": False,
+        }
+        config["sources"].append(source)
         release = {
             "tag_name": "set-v0.1.0",
             "author": {"login": config["OWNER"]},
@@ -352,15 +368,12 @@ class SourceAvailabilityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             cache, out, config_path = root / "cache", root / "site", root / "site.json"
-            for source in pending:
-                self.assertIs(source.get("enabled"), False)
-                build.write_json(build.cache_file(cache, source["repo"]), [release])
+            build.write_json(build.cache_file(cache, source["repo"]), [release])
             args = ["--cache", str(cache), "--config", str(config_path)]
 
-            for active_id in (None, *(source["id"] for source in pending)):
-                with self.subTest(active_id=active_id):
-                    for source in pending:
-                        source["enabled"] = source["id"] == active_id
+            for enabled in (False, True):
+                with self.subTest(enabled=enabled):
+                    source["enabled"] = enabled
                     build.write_json(config_path, config)
                     self.assertEqual(run_build(out, extra=args), 0)
 
@@ -368,15 +381,13 @@ class SourceAvailabilityTests(unittest.TestCase):
                         base = out if lang == LANGS[0] else out / lang
                         home = (base / "index.html").read_text(encoding="utf-8")
                         nav = home.split('<nav class="nav"', 1)[1].split("</nav>", 1)[0]
-                        for source in pending:
-                            page = base / source["page"]
-                            anchor = f'id="{source["id"]}-0.1.0"'
-                            active = source["id"] == active_id
-                            self.assertEqual(page.is_file(), active, page)
-                            self.assertEqual(f'href="{source["page"]}"' in nav, active, page)
-                            self.assertEqual(anchor in home, active, page)
-                            if active:
-                                self.assertIn(anchor, page.read_text(encoding="utf-8"))
+                        page = base / source["page"]
+                        anchor = f'id="{source["id"]}-0.1.0"'
+                        self.assertEqual(page.is_file(), enabled, page)
+                        self.assertEqual(f'href="{source["page"]}"' in nav, enabled, page)
+                        self.assertEqual(anchor in home, enabled, page)
+                        if enabled:
+                            self.assertIn(anchor, page.read_text(encoding="utf-8"))
 
 
 class OfflineBuildTests(unittest.TestCase):
