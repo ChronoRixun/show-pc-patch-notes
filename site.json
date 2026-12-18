@@ -34,6 +34,30 @@
       "color": "20"
     },
     {
+      "id": "show21",
+      "label": "Show 21",
+      "full_name": "MLB The Show 21",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show21-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show21.html",
+      "tile": "21",
+      "color": "21",
+      "enabled": false
+    },
+    {
+      "id": "show22",
+      "label": "Show 22",
+      "full_name": "MLB The Show 22",
+      "intro_key": "source_intro_game",
+      "repo": "ChronoRixun/show22-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show22.html",
+      "tile": "22",
+      "color": "22",
+      "enabled": false
+    },
+    {
       "id": "show23",
       "label": "Show 23",
       "full_name": "MLB The Show 23",
@@ -54,6 +78,18 @@
       "page": "show24.html",
       "tile": "24",
       "color": "24"
+    },
+    {
+      "id": "show24ic",
+      "label": "International Classic",
+      "full_name": "MLB The Show 24 International Classic",
+      "intro_key": "source_intro_show24ic",
+      "repo": "ChronoRixun/show24IC-pc",
+      "tag_pattern": "^set-v\\d",
+      "page": "show24ic.html",
+      "tile": "IC",
+      "color": "24ic",
+      "enabled": false
     },
     {
       "id": "show26",

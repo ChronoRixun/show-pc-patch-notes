@@ -437,9 +437,13 @@ def write_json(path: Path, data) -> None:
                     encoding="utf-8", newline="\n")
 
 
+def enabled_sources(config: dict) -> list:
+    return [source for source in config["sources"] if source.get("enabled", True)]
+
+
 def fetch_all(config: dict, cache_dir: Path) -> None:
     token = github_token()
-    for source in config["sources"]:
+    for source in enabled_sources(config):
         raw = fetch_releases(source["repo"], token)
         write_json(cache_file(cache_dir, source["repo"]), [trim_release(r) for r in raw])
     now = _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0)
@@ -448,7 +452,7 @@ def fetch_all(config: dict, cache_dir: Path) -> None:
 
 def load_cache(config: dict, cache_dir: Path, report: list) -> tuple[dict, str | None]:
     data = {}
-    for source in config["sources"]:
+    for source in enabled_sources(config):
         path = cache_file(cache_dir, source["repo"])
         if path.exists():
             data[source["id"]] = json.loads(path.read_text(encoding="utf-8"))
@@ -1064,15 +1068,16 @@ def build(config: dict, data: dict, fetched_at: str | None, out: Path, design_di
     langs = config["languages"]
     tr = load_i18n(i18n_dir, langs)
 
+    active = enabled_sources(config)
     releases = {}
-    for src in config["sources"]:
+    for src in active:
         releases[src["id"]] = select_releases(src, data.get(src["id"], []), owner, report)
         for release in releases[src["id"]]:
             release.es_notes = spanish_notes(translations, src["repo"], release.tag)
 
-    sources = [s for s in config["sources"] if not s.get("archive_for")]
+    sources = [s for s in active if not s.get("archive_for")]
     archives = {}
-    for s in config["sources"]:
+    for s in active:
         if s.get("archive_for"):
             archives.setdefault(s["archive_for"], []).append(s)
 
@@ -1080,8 +1085,8 @@ def build(config: dict, data: dict, fetched_at: str | None, out: Path, design_di
     updated = (fetched_at or "")[:10] or (max(all_dates) if all_dates else "1970-01-01")
 
     ctx = Ctx(config, sources, archives, releases, scan_design(design_dir), updated, langs, tr)
-    ctx.source_by_id = {s["id"]: s for s in config["sources"]}
-    ctx.order = {s["id"]: i for i, s in enumerate(config["sources"])}
+    ctx.source_by_id = {s["id"]: s for s in active}
+    ctx.order = {s["id"]: i for i, s in enumerate(active)}
 
     prepare_out(out)
     pages = []
@@ -1106,7 +1111,7 @@ def build(config: dict, data: dict, fetched_at: str | None, out: Path, design_di
 
     return {
         "pages": pages,
-        "counts": {s["id"]: len(releases[s["id"]]) for s in config["sources"]},
+        "counts": {sid: len(items) for sid, items in releases.items()},
         "design": ctx.design,
     }
 
@@ -1142,7 +1147,7 @@ def main(argv=None) -> int:
         data, fetched_at = load_cache(config, cache_dir, report)
         if args.check_translations:
             missing = []
-            for src in config["sources"]:
+            for src in enabled_sources(config):
                 for release in select_releases(src, data[src["id"]], config["OWNER"], report):
                     if spanish_notes(args.translations, src["repo"], release.tag) is None:
                         missing.append(f"{src['repo']} {release.tag}")

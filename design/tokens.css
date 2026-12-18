@@ -33,17 +33,23 @@
   --color-warn-border: rgba(255, 201, 60, 0.38);
   --color-warn-text: #FFE3A1;
 
-  /* Per-source accents. Always pair with the code tile (LN/20/23/24/26)
+  /* Per-source accents. Always pair with the code tile (LN/20/21/22/23/24/IC/26)
      so colour is never the only cue. */
   --game-launcher: #FF5A4E;
   --game-20: #8BD45A;
+  --game-21: #79C9C9;
+  --game-22: #F27075;
   --game-23: #2FC6D6;
   --game-24: #6E95FF;
+  --game-24ic: #FBC301;
   --game-26: #B48CFF;
   --game-launcher-tint: rgba(255, 90, 78, 0.14);
   --game-20-tint: rgba(139, 212, 90, 0.14);
+  --game-21-tint: rgba(121, 201, 201, 0.14);
+  --game-22-tint: rgba(242, 112, 117, 0.14);
   --game-23-tint: rgba(47, 198, 214, 0.14);
   --game-24-tint: rgba(110, 149, 255, 0.14);
+  --game-24ic-tint: rgba(251, 195, 1, 0.14);
   --game-26-tint: rgba(180, 140, 255, 0.14);
   --game-ink: #0A1222;          /* text on a solid game colour */
 
@@ -152,13 +158,19 @@
   --color-warn-text: #5C3A00;
   --game-launcher: #D23A30;
   --game-20: #347A0F;
+  --game-21: #385C60;
+  --game-22: #BF2227;
   --game-23: #0A7684;
   --game-24: #2F5FD6;
+  --game-24ic: #805900;
   --game-26: #7444D0;
   --game-launcher-tint: rgba(210, 58, 48, 0.10);
   --game-20-tint: rgba(52, 122, 15, 0.10);
+  --game-21-tint: rgba(56, 92, 96, 0.10);
+  --game-22-tint: rgba(191, 34, 39, 0.10);
   --game-23-tint: rgba(10, 118, 132, 0.10);
   --game-24-tint: rgba(47, 95, 214, 0.10);
+  --game-24ic-tint: rgba(128, 89, 0, 0.10);
   --game-26-tint: rgba(116, 68, 208, 0.10);
   --game-ink: #FFFFFF;
   --channel-stable-bg: #0E1A2E;
@@ -191,13 +203,19 @@
     --color-warn-text: #5C3A00;
     --game-launcher: #D23A30;
     --game-20: #347A0F;
+    --game-21: #385C60;
+    --game-22: #BF2227;
     --game-23: #0A7684;
     --game-24: #2F5FD6;
+    --game-24ic: #805900;
     --game-26: #7444D0;
     --game-launcher-tint: rgba(210, 58, 48, 0.10);
     --game-20-tint: rgba(52, 122, 15, 0.10);
+    --game-21-tint: rgba(56, 92, 96, 0.10);
+    --game-22-tint: rgba(191, 34, 39, 0.10);
     --game-23-tint: rgba(10, 118, 132, 0.10);
     --game-24-tint: rgba(47, 95, 214, 0.10);
+    --game-24ic-tint: rgba(128, 89, 0, 0.10);
     --game-26-tint: rgba(116, 68, 208, 0.10);
     --game-ink: #FFFFFF;
     --channel-stable-bg: #0E1A2E;

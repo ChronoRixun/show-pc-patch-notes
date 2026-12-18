@@ -71,13 +71,16 @@ Use the accent sparingly: it marks the brand, not actions. Primary buttons are c
 | --- | --- | --- |
 | Launcher | `LN` | `--game-launcher` `#FF5A4E` / `#D23A30` |
 | MLB The Show 20 | `20` | `--game-20` `#8BD45A` / `#347A0F` |
+| MLB The Show 21 | `21` | `--game-21` `#79C9C9` / `#385C60` |
+| MLB The Show 22 | `22` | `--game-22` `#F27075` / `#BF2227` |
 | MLB The Show 23 | `23` | `--game-23` `#2FC6D6` / `#0A7684` |
 | MLB The Show 24 | `24` | `--game-24` `#6E95FF` / `#2F5FD6` |
+| International Classic | `IC` | `--game-24ic` `#FBC301` / `#805900` |
 | MLB The Show 26 | `26` | `--game-26` `#B48CFF` / `#7444D0` |
 
 Each has a `-tint` token for pressed chips. Text on a solid game colour uses `--game-ink`.
-Colour is never the only cue: the accent always sits next to the code tile (`LN`, `20`, `23`,
-`24`, `26`) and the plain-text name. In code, set `data-game="23"` on a wrapper and use `var(--g)` /
+The launcher cards supply the teal, red and gold hues for Show 21, Show 22 and International Classic.
+The accent sits next to the code tile and the plain-text name. In code, set `data-game="23"` on a wrapper and use `var(--g)` /
 `var(--g-tint)` (see `site.css`).
 
 ## Type
@@ -207,5 +210,5 @@ version index (version, date, small badge) and links to the other sources.
 
 - No league, players association, publisher, studio, console or team marks, wordmarks, uniforms,
   game art or screenshots, and no look-alikes of them.
-- No new accent colours beyond the five source accents, the stitch red and the warning yellow.
+- No new accent colours beyond the source accents above, the stitch red and the warning yellow.
 - Don't put the language selector or other controls on top of the banner art.

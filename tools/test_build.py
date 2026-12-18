@@ -337,6 +337,48 @@ class ReleaseTranslationTests(unittest.TestCase):
             self.assertIn(table.encode(), (self.out / lang / "show26.html").read_bytes())
 
 
+class SourceAvailabilityTests(unittest.TestCase):
+    def test_disabled_sources_do_not_render_until_enabled(self):
+        config = build.load_config(CONFIG)
+        new_ids = {"show21", "show22", "show24ic"}
+        pending = [source for source in config["sources"] if source["id"] in new_ids]
+        self.assertEqual({source["id"] for source in pending}, new_ids)
+        release = {
+            "tag_name": "set-v0.1.0",
+            "author": {"login": config["OWNER"]},
+            "published_at": "2026-12-17T12:00:00Z",
+            "body_html": "<p>Synthetic first release.</p>",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cache, out, config_path = root / "cache", root / "site", root / "site.json"
+            for source in pending:
+                self.assertIs(source.get("enabled"), False)
+                build.write_json(build.cache_file(cache, source["repo"]), [release])
+            args = ["--cache", str(cache), "--config", str(config_path)]
+
+            for active_id in (None, *(source["id"] for source in pending)):
+                with self.subTest(active_id=active_id):
+                    for source in pending:
+                        source["enabled"] = source["id"] == active_id
+                    build.write_json(config_path, config)
+                    self.assertEqual(run_build(out, extra=args), 0)
+
+                    for lang in LANGS:
+                        base = out if lang == LANGS[0] else out / lang
+                        home = (base / "index.html").read_text(encoding="utf-8")
+                        nav = home.split('<nav class="nav"', 1)[1].split("</nav>", 1)[0]
+                        for source in pending:
+                            page = base / source["page"]
+                            anchor = f'id="{source["id"]}-0.1.0"'
+                            active = source["id"] == active_id
+                            self.assertEqual(page.is_file(), active, page)
+                            self.assertEqual(f'href="{source["page"]}"' in nav, active, page)
+                            self.assertEqual(anchor in home, active, page)
+                            if active:
+                                self.assertIn(anchor, page.read_text(encoding="utf-8"))
+
+
 class OfflineBuildTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

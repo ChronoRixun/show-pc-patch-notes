@@ -67,8 +67,11 @@ a:hover { color: var(--color-link-hover); text-decoration: underline; }
 /* ---------- Game code tile + per-game colour ---------- */
 [data-game="launcher"] { --g: var(--game-launcher); --g-tint: var(--game-launcher-tint); }
 [data-game="20"] { --g: var(--game-20); --g-tint: var(--game-20-tint); }
+[data-game="21"] { --g: var(--game-21); --g-tint: var(--game-21-tint); }
+[data-game="22"] { --g: var(--game-22); --g-tint: var(--game-22-tint); }
 [data-game="23"] { --g: var(--game-23); --g-tint: var(--game-23-tint); }
 [data-game="24"] { --g: var(--game-24); --g-tint: var(--game-24-tint); }
+[data-game="24ic"] { --g: var(--game-24ic); --g-tint: var(--game-24ic-tint); }
 [data-game="26"] { --g: var(--game-26); --g-tint: var(--game-26-tint); }
 .code-tile { display: inline-grid; place-items: center; min-width: 30px; height: 24px; padding: 0 6px;
   border-radius: var(--radius-xs); background: var(--g); color: var(--game-ink);
