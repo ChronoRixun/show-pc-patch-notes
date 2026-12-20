@@ -342,7 +342,7 @@ class SourceAvailabilityTests(unittest.TestCase):
         sources = {source["id"]: source for source in build.load_config(CONFIG)["sources"]}
         self.assertIs(sources["show21"]["enabled"], True)
         self.assertIs(sources["show22"]["enabled"], True)
-        self.assertIs(sources["show24ic"]["enabled"], False)
+        self.assertIs(sources["show24ic"]["enabled"], True)
 
     def test_disabled_sources_do_not_render_until_enabled(self):
         config = build.load_config(CONFIG)

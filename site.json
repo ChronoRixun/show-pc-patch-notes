@@ -89,7 +89,7 @@
       "page": "show24ic.html",
       "tile": "IC",
       "color": "24ic",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "show26",

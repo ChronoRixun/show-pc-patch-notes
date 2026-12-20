@@ -439,6 +439,7 @@ summary { cursor: pointer; }
 .issues-body li::marker { color: var(--color-warn); }
 .issues-body p { margin: 6px 0 0; }
 .issues-body code { background: transparent; padding: 0; }
+[data-game="24ic"] .issues-body table { display: block; max-width: 100%; overflow-x: auto; }
 .issues-body :is(h3, h4, h5, h6) { color: inherit; }
 
 /* ---------- Game page ---------- */
@@ -461,6 +462,8 @@ a.stat:hover { border-color: var(--g, var(--color-border-strong)); text-decorati
 .game-layout { display: flex; flex-wrap: wrap; gap: var(--space-8); padding-top: var(--space-8); align-items: flex-start; }
 .game-main { flex: 999 1 560px; min-width: 0; }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-6); }
+/* International Classic: the file tables must scroll inside the card, not widen it. */
+.game-page[data-game="24ic"] .cards { grid-template-columns: minmax(0, 1fr); }
 .game-main > .lang-note { margin: 0 0 var(--space-5); }
 .side { flex: 1 1 280px; display: grid; gap: var(--space-5); }
 .side > .issues { margin-top: 0; }
