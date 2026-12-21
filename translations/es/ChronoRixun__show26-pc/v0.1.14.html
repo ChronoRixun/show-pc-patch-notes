@@ -1,9 +1,9 @@
 <p>MLB The Show 26 0.1.14 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
-<p>El lanzador ofrece esta actualización en el canal Estable. Después de actualizar, pulsa Jugar una vez para confirmar la actualización.</p>
+<p>El iniciador ofrece esta actualización en el canal Estable. Después de actualizar, pulsa Jugar una vez para confirmar la actualización.</p>
 <h2>Descargas</h2>
 <ul>
-<li><strong>El lanzador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita.</li>
-<li><strong>Las versiones 1.2.1–1.3.x del lanzador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.14.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El iniciador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del iniciador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.14.zip</code> con <code>show26-set.json</code>.</li>
 <li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.14.zip</code>.</li>
 </ul>
 <table>
@@ -66,7 +66,7 @@
 <ul>
 <li><strong>Pausas más cortas justo después del lanzamiento.</strong> Cuando el juego vuelve a leer algo que la tarjeta gráfica acaba de escribir, el entorno de ejecución ahora espera solo a que termine esa tarea en lugar de procesar primero todo lo pendiente. En nuestras pruebas, esto redujo aproximadamente a la mitad la espera que más contribuye a la breve pausa que se produce al soltar la pelota. Todavía puede haber alguna pausa. Para desactivar el cambio, usa <code>KYTY_READBACK_COPY_QUEUE_FIX=0</code>.</li>
 <li><strong>Se registran los fotogramas lentos.</strong> Por cada fotograma que tarda más de 100 ms, ahora se agrega al registro del juego una línea <code>[kyty-hitch]</code> que indica qué estaba esperando. Si informas de una pausa, adjunta el registro del juego. Usa <code>KYTY_HITCH_LOG=0</code> para desactivar esa línea.</li>
-<li><strong>Sombras ligeras en tarjetas gráficas de 6 GB.</strong> En tarjetas con 7 GB de memoria de video o menos, los dos mapas de sombras más grandes se dibujan a la mitad de su tamaño. Esto ahorra unos 200 MB de memoria gráfica y las sombras se ven un poco más suaves. Desactiva la función con <code>KYTY_SHADOW_SCALE=0</code> o actívala en tarjetas de mayor capacidad con <code>KYTY_SHADOW_SCALE=2</code>. El ajuste Sombras ligeras del lanzador (1.9.0+) controla esta función. Auto la activa en tarjetas de 7 GB o menos. El registro del juego muestra la opción elegida en una línea <code>[kyty-shadow]</code>.</li>
+<li><strong>Sombras ligeras en tarjetas gráficas de 6 GB.</strong> En tarjetas con 7 GB de memoria de video o menos, los dos mapas de sombras más grandes se dibujan a la mitad de su tamaño. Esto ahorra unos 200 MB de memoria gráfica y las sombras se ven un poco más suaves. Desactiva la función con <code>KYTY_SHADOW_SCALE=0</code> o actívala en tarjetas de mayor capacidad con <code>KYTY_SHADOW_SCALE=2</code>. El ajuste Sombras ligeras del iniciador (1.9.0+) controla esta función. Auto la activa en tarjetas de 7 GB o menos. El registro del juego muestra la opción elegida en una línea <code>[kyty-shadow]</code>.</li>
 <li><strong>Menos memoria gráfica en reserva en tarjetas de 6 GB.</strong> En estas tarjetas, el juego ahora reserva menos memoria gráfica sin usar para reutilizarla después, lo que deja más espacio para el propio juego.</li>
 <li><strong>Imagen más nítida a resoluciones de renderizado reducidas.</strong> A resoluciones de renderizado de 720p, 900p y 1080p, el juego ahora mejora la nitidez de la imagen reescalada con FSR 1. La imagen se ve claramente más nítida y en nuestras PC de prueba no medimos ninguna pérdida de fotogramas por segundo. La intensidad del ajuste de nitidez permite que el césped y la tierra conserven un aspecto suave. Para desactivarlo, usa <code>ANYPS5_UPSCALE=none</code> antes de iniciar el juego. Para cambiar la intensidad, configura <code>ANYPS5_FSR_SHARPNESS</code> (0.0 es la intensidad máxima y 0.5 es el valor predeterminado). El registro del juego muestra el modo activo en una línea <code>[present] upscale:</code>. El renderizado a resolución completa no cambia.</li>
 </ul>
