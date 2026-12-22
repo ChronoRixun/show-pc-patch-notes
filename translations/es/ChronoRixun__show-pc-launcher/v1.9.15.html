@@ -1,0 +1,51 @@
+<p>Las nueve betas de la 1.9.15 pasan al canal Estable: MLB The Show 24 International Classic, Verificar archivos vuelve a funcionar en MLB The Show 20, 21 y 22, y mensajes más claros cuando algo falla.</p>
+<h2>Novedades desde la 1.9.14</h2>
+<p><strong>MLB The Show 24 International Classic</strong></p>
+<ul>
+<li>Una nueva ficha para partidos de Exhibition sin conexión entre 16 selecciones nacionales. Configúralo desde tu propia carpeta descomprimida de MLB The Show 24 1.00; <strong>Usar la carpeta de Show 24</strong> elige la que ya usas. Tiene su propia instalación, sus ajustes y sus partidas guardadas.</li>
+<li>Guarda sus propias copias de los 160 archivos originales de Show 24 que necesita (unos 370 MB), así que también funciona cuando tu carpeta de Show 24 tiene mods. Si alguno de esos archivos falta o fue modificado, el panel <strong>Archivos originales</strong> lo indica y te permite elegir una carpeta con los originales.</li>
+<li>Tiene su propia página de <strong>Mods</strong>. Los paquetes deben indicar <code>"game": "show24intl"</code> en su <code>pack.json</code>; tus paquetes de Show 24 se quedan en Show 24.</li>
+<li>En la pantalla de título, el juego muestra un mensaje de error de red: elige <strong>OK</strong> para continuar. Es una demo de Exhibition y los demás modos están desactivados.</li>
+</ul>
+<p><strong>MLB The Show 20, 21 y 22</strong></p>
+<ul>
+<li><strong>Verificar archivos</strong> vuelve a funcionar. Siempre se detenía con "The server manifest does not cover olserver.py", aunque todos los archivos estuvieran bien.</li>
+<li><strong>MLB The Show 21 y 22:</strong> Configurar acepta carpetas del juego cuyo <code>param.sfo</code> fue reescrito por la herramienta que las extrajo. Si viste un mensaje que decía que <code>sce_sys/param.sfo</code> tenía 1,456 B en lugar de 2,028 B, elige <strong>Configurar</strong> otra vez con la misma carpeta.</li>
+</ul>
+<p><strong>MLB The Show 26</strong></p>
+<ul>
+<li><strong>Sombras ligeras</strong> en <strong>Auto</strong> ahora se activa en tarjetas gráficas con hasta 8 GB de memoria de video (antes, 7 GB). Usa menos memoria de video y las sombras cercanas a los objetos se ven un poco más suaves. Si elegiste <strong>Sí</strong> o <strong>No</strong>, nada cambia.</li>
+<li>Jugar ahora muestra un aviso cuando el juego informa de archivos que faltan, no se pueden leer o tienen un tamaño incorrecto.</li>
+<li>Los nuevos botones <strong>Actualizar cartas</strong> y <strong>Verificar archivos de cartas</strong> solo aparecen con Show 26 0.1.17-beta.1 o posterior. La versión Estable, 0.1.16, todavía no los tiene.</li>
+</ul>
+<p><strong>Soporte y versiones de prueba</strong></p>
+<ul>
+<li><strong>Soporte</strong> muestra el estado de configuración, el canal de actualización y las versiones instaladas de cada juego. <strong>Copiar diagnóstico</strong> mantiene los mismos grupos.</li>
+<li>Cuando te pidamos probar una corrección para MLB The Show 20 a 24 o International Classic, puedes instalar su paquete firmado con <strong>Usar un archivo descargado…</strong> en <strong>Ajustes &gt; Actualizaciones</strong>, y volver atrás con <strong>Restaurar el motor y el servidor anteriores</strong>.</li>
+</ul>
+<p><strong>Steam Deck, Linux y Proton (experimental)</strong></p>
+<ul>
+<li>Se aceptan carpetas del juego, de la instalación y del iniciador en unidades de Linux (Z:) para MLB The Show 20 a 24, y Jugar espera hasta 5 minutos al servidor local. Hemos iniciado MLB The Show 24 hasta la pantalla de título con Proton; no hemos probado partidos completos. MLB The Show 26 es solo para Windows.</li>
+</ul>
+<p><strong>Correcciones</strong></p>
+<ul>
+<li>Después de <strong>Actualizar archivos del juego</strong>, Ajustes ya no sigue diciendo que la actualización está descargada y pendiente.</li>
+<li>El aviso de actualización muestra el mensaje completo cuando eliges un ZIP equivocado.</li>
+<li>Si una comprobación de plantillas detiene Jugar, el registro del iniciador indica el archivo o la carpeta.</li>
+<li>La interfaz en español ahora usa siempre <strong>Iniciador</strong>.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<ul>
+<li><strong>Desde la 1.9.14 o una anterior (hasta la 0.2.0).</strong> El iniciador ofrece la 1.9.15 por sí mismo: usa <strong>Actualizar</strong> en la barra superior de la ventana. Tus ajustes, instalaciones, partidas guardadas y progreso se conservan.</li>
+<li><strong>Desde una beta de la 1.9.15.</strong> Actualiza como siempre. La 1.9.15 tiene las mismas funciones que la beta.9.</li>
+<li><strong>Jugadores nuevos.</strong> Descarga <code>show-pc-1.9.15-win64-native-portable.zip</code>, extrae el ZIP completo en una carpeta corta como <code>C:\show-pc</code> y ejecuta <code>show-pc.exe</code>.</li>
+</ul>
+<p>Se incluyen el motor y el servidor 0.2.10 de MLB The Show 23, igual que en la 1.9.14. <strong>Ajustes &gt; Actualizaciones</strong> ofrece versiones más nuevas. Los demás juegos se actualizan desde sus propias publicaciones.</p>
+<p>Preguntas: <a href="https://discord.gg/uJ729Q9TYJ">The Show PC Community en Discord</a>.</p>
+<p>Sin afiliación ni respaldo de Sony Interactive Entertainment, San Diego Studio o MLB. Necesitas tus propias copias de los juegos.</p>
+<h2>Código fuente</h2>
+<ul>
+<li>El iniciador v1.9.15 procede de este repositorio.</li>
+<li>Juegos: <a href="https://github.com/ChronoRixun/show20-pc/releases">MLB The Show 20</a>, <a href="https://github.com/ChronoRixun/show21-pc/releases">21</a>, <a href="https://github.com/ChronoRixun/show22-pc/releases">22</a>, <a href="https://github.com/ChronoRixun/show23-pc/releases">23</a> (<a href="https://github.com/ChronoRixun/show23-pc/tree/v0.2.10">etiqueta de código fuente v0.2.10 incluida</a>), <a href="https://github.com/ChronoRixun/show24-pc/releases">24</a>, <a href="https://github.com/ChronoRixun/show24IC-pc/releases">24 International Classic</a> y <a href="https://github.com/ChronoRixun/show26-pc/releases">26</a>.</li>
+<li><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 y GNU libiconv 1.19.1, LGPL-2.1-or-later), que usan MLB The Show 20, 21, 22 e International Classic.</li>
+</ul>
