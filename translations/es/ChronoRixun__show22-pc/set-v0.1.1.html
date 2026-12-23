@@ -1,0 +1,61 @@
+<p>El motor de <strong>MLB The Show 22</strong> (PS4, CUSA29733, versión 1.00) para el <a href="https://github.com/ChronoRixun/show-pc-launcher">Iniciador show-pc</a> (1.9.14 o posterior). El Iniciador descarga esta versión por su cuenta.</p>
+<p><strong>Novedades de la 0.1.1</strong></p>
+<ul>
+<li><strong>Corrección preventiva de un fallo gráfico.</strong> En Show 24 encontramos texturas descritas con un tamaño imposible. El motor las calculaba mal y la tarjeta gráfica podía dejar de responder. Ahora las omite. Show 22 usa el mismo código del motor, así que recibe la misma corrección. En Show 22 no hemos visto este fallo.</li>
+<li><strong>El sudor en la piel de los jugadores ahora se dibuja completo.</strong> En las tarjetas NVIDIA faltaba antes una parte. En MLB The Show 24, el mismo error hacía aparecer por un momento triángulos finos alrededor de los jugadores en los primeros planos. En Show 22 no los hemos visto, pero la causa también estaba ahí.</li>
+<li><strong>Lo que escribes ya no queda en el registro del juego.</strong> Hasta ahora, el registro en tu PC guardaba el texto que escribías en el cuadro de texto del juego. Ahora solo anota cuántos caracteres eran.</li>
+<li><strong>FSR 4 en tarjetas gráficas más lentas.</strong> El menú de ajustes avisa ahora si FSR 4 es muy pesado para tu tarjeta: tarjetas GTX, tarjetas con menos de 7,5 GB de memoria y otras sin soporte rápido para FSR 4. Si tenías FSR 4 guardado en una de ellas, cambia una sola vez a FSR 3.1 y te lo indica. Puedes volver a elegir FSR 4. No lo hemos probado con Show 22 en una tarjeta así.</li>
+<li><strong>Tarjetas GTX 10.</strong> El juego ya no debería detenerse en las tarjetas GTX 10 por culpa de shaders que esas tarjetas no pueden ejecutar tal cual. Revisamos todos los shaders de píxeles del juego, pero solo pudimos probarlo en una tarjeta más nueva, así que cuéntanos cómo te va.</li>
+<li>El botón "Apply and restart the game" solo aparece cuando se puede reiniciar.</li>
+<li>Para quienes lo compilan por su cuenta: en Windows, <code>BB_JOBS</code> ahora limita cuántas tareas de compilación se ejecutan a la vez. Sin límite, un PC con 16 GB de memoria puede quedarse sin ella.</li>
+<li>El paquete del motor incluye ahora el texto de la licencia de <code>utf8_range</code> (MIT), una pequeña biblioteca que ya estaba en la 0.1.0. Nos habíamos olvidado de incluirlo.</li>
+</ul>
+<p>No hay más cambios. Sigue siendo una demo técnica sin conexión: partidos de Exhibition, con mando o como CPU contra CPU. Diamond Dynasty está en preparación y no viene en esta versión.</p>
+<p>Probado con un partido CPU contra CPU de dos entradas (unos 37 minutos) y un partido de 11 minutos por el camino que usan las tarjetas GTX 10, en Windows 11 con una RTX 5070, sin fallos.</p>
+<p><strong>Problemas conocidos</strong> (como en la 0.1.0)</p>
+<ul>
+<li>Al abrirse, el menú principal muestra "NETWORK ERROR: The Online features of MLB The Show are disabled". Pulsa OK; esta versión funciona solo sin conexión.</li>
+<li>La primera vez se compilan los shaders, así que las primeras cargas tardan más.</li>
+<li>Por ahora solo se han probado las tarjetas NVIDIA RTX 5070 y RTX 5060 Ti.</li>
+</ul>
+<p>No se incluye ningún archivo del juego. Necesitas tu propia copia (CUSA29733, versión base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.1.zip</td>
+<td align="right">22,445,937</td>
+<td><code>fdf240241d90217af01a4e7cb0eb5712a7ecf62182e42b14528fcaa3e46ccedc</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>46e32c847ea791147731f53f5b3c29b6ac56e78f74a367fa561ffa0e2d9ff8c2</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>65de310b8a19ca1c38e9718388704c04b3967440c9dccb339d3eed2029290faa</code></td>
+</tr>
+</tbody>
+</table>
+<p>Las partes del servidor y del perfil son los mismos archivos que en la 0.1.0. bb-probe.exe dentro del paquete del motor: 17,742,336 bytes, SHA-256 <code>350709e6622bd3dae90e61b4d78552632b76ed08abe4974342333f4c10601d38</code>.</p>
+<p>Código fuente: <code>engine/</code> en este repositorio contiene los cambios del motor como parches sobre la etiqueta <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe es la compilación sin información de depuración (llvm-strip --strip-debug) del motor en la etiqueta <code>set-v0.1.1</code> de este repositorio; los demás archivos son tal como se compilaron.</p>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 and GNU libiconv 1.19.1, LGPL-2.1-or-later)</p>
+<p>Las demás bibliotecas incluidas tienen licencias permisivas; sus textos de licencia están en <code>licenses/</code> dentro del paquete del motor.</p>

@@ -1,0 +1,62 @@
+<p>El motor de <strong>MLB The Show 21</strong> para el <a href="https://github.com/ChronoRixun/show-pc-launcher">Iniciador show-pc</a> (1.9.14 o posterior). El Iniciador descarga esta versión por su cuenta.</p>
+<p><strong>Novedades de la 0.1.1</strong></p>
+<ul>
+<li><strong>Corrección preventiva de un fallo gráfico.</strong> En Show 24 encontramos texturas descritas con un tamaño imposible. El motor las calculaba mal y la tarjeta gráfica podía dejar de responder. Ahora las omite. Show 21 usa el mismo código del motor, así que recibe la misma corrección. En Show 21 no hemos visto este fallo.</li>
+<li><strong>El sudor en la piel de los jugadores ahora se dibuja completo.</strong> En las tarjetas NVIDIA faltaba antes una parte. En MLB The Show 24, el mismo error hacía aparecer por un momento triángulos finos alrededor de los jugadores en los primeros planos. En Show 21 no los hemos visto, pero la causa también estaba ahí.</li>
+<li><strong>Lo que escribes ya no queda en el registro del juego.</strong> Hasta ahora, el registro en tu PC guardaba el texto que escribías en el cuadro de texto del juego. Ahora solo anota cuántos caracteres eran.</li>
+<li><strong>FSR 4 en tarjetas gráficas más lentas.</strong> El menú de ajustes avisa ahora si FSR 4 es muy pesado para tu tarjeta: tarjetas GTX, tarjetas con menos de 7,5 GB de memoria y otras sin soporte rápido para FSR 4. Si tenías FSR 4 guardado en una de ellas, cambia una sola vez a FSR 3.1 y te lo indica. Puedes volver a elegir FSR 4.</li>
+<li><strong>Corrección preventiva para las tarjetas GTX 10.</strong> Les falta una función que algunos efectos necesitan, y en Show 23 eso podía detener el juego. En nuestra tarjeta, obligada a usar el mismo camino que una GTX 10, el juego funcionó unos 8 minutos en el Dodger Stadium sin fallos. Otros estadios y una GTX 10 real están sin probar. Si tienes una, cuéntanos cómo va.</li>
+<li>El botón "Apply and restart the game" solo aparece cuando se puede reiniciar.</li>
+<li>Para quienes lo compilan por su cuenta: en Windows, <code>BB_JOBS</code> ahora limita cuántas tareas de compilación se ejecutan a la vez. Sin límite, un PC con 16 GB de memoria puede quedarse sin ella.</li>
+<li>El paquete del motor incluye ahora el texto de la licencia de <code>utf8_range</code> (MIT), una pequeña biblioteca que ya estaba en la 0.1.0. Nos habíamos olvidado de incluirlo.</li>
+</ul>
+<p>No hay más cambios. Sigue siendo una demo técnica sin conexión: partidos de Exhibition, con mando o como CPU contra CPU. Diamond Dynasty está en preparación y no viene en esta versión.</p>
+<p>Probado con unos 36 minutos de un partido CPU contra CPU en Windows 11 con una RTX 5070, sin fallos.</p>
+<p><strong>Problemas conocidos</strong> (como en la 0.1.0)</p>
+<ul>
+<li>Mientras bateas, la velocidad baja a unos 27 FPS en nuestro PC de pruebas (RTX 5070). Estamos trabajando en ello.</li>
+<li>En los primeros planos, los guantes, los zapatos y el equipo del receptor pueden verse manchados o como un espejo.</li>
+<li>Al abrirse, el menú principal muestra "Server could not be accessed". Pulsa OK; es normal sin conexión.</li>
+<li>Los primeros partidos tras la instalación van más lentos mientras se compilan los shaders, y algunas escenas largas pueden bajar un momento de 30 FPS.</li>
+</ul>
+<p>No se incluye ningún archivo del juego. Necesitas tu propia copia (CUSA25016, versión base 01.00).</p>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.1.zip</td>
+<td align="right">22,444,875</td>
+<td><code>9067b61cba8dd26cfec45940f4b15ddf92d42e6c6e5511c5d0c5d0db23476332</code></td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>ca3135003d9562e82d9e7810208c689e9a60f49d72a6cd836f503c78c51a0284</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>f9dda1f380551c9491a4c9f299ba062c9ba0e584dcc2551f6de62b643235b7df</code></td>
+</tr>
+</tbody>
+</table>
+<p>Las partes del servidor y del perfil son los mismos archivos que en la 0.1.0. bb-probe.exe dentro del paquete del motor: 17,738,752 bytes, SHA-256 <code>7200d0dd874317a52c9dfe90402cee5e553b213bbf416f83a53b2405be7a734b</code>.</p>
+<p>Código fuente: <code>engine/</code> en este repositorio contiene los cambios del motor como parches sobre la etiqueta <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe es la compilación sin información de depuración (llvm-strip --strip-debug) del motor en la etiqueta <code>set-v0.1.1</code> de este repositorio; los demás archivos son tal como se compilaron.</p>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 y GNU libiconv 1.19.1, LGPL-2.1-or-later)</p>
+<p>Las demás bibliotecas incluidas tienen licencias permisivas; sus textos de licencia están en <code>licenses/</code> dentro del paquete del motor.</p>
