@@ -1,0 +1,92 @@
+<p>MLB The Show 26 0.1.18-beta.4 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<p><strong>Esta es una beta.</strong> Solo está disponible en el canal Beta del iniciador. La versión Estable es la 0.1.16.</p>
+<ul>
+<li><strong>Para obtenerla:</strong> en el iniciador, abre Ajustes &gt; Actualizaciones &gt; MLB The Show 26 y elige Beta (o Igual que el iniciador, si el propio iniciador está en el canal Beta). Después de actualizar, pulsa Jugar una vez para confirmar la actualización.</li>
+<li><strong>Para salir de la beta:</strong> si eliges Estable, conservas la 0.1.18-beta.4 hasta que haya una versión Estable más reciente. Para volver a la versión que tenías antes, usa <strong>Restaurar el paquete anterior</strong> en Ajustes &gt; Actualizaciones mientras esté disponible.</li>
+</ul>
+<h2>Nuevo: una pausa más corta antes de los lanzamientos (experimental)</h2>
+<p>En cada lanzamiento, el juego vuelve a calcular la iluminación del estadio. En PC, todo ese trabajo caía en un solo fotograma y la imagen se quedaba parada a menudo alrededor de medio segundo. La nueva opción lo reparte entre muchos fotogramas.</p>
+<ul>
+<li><strong>Está desactivada de forma predeterminada.</strong> Para probarla, abre <strong>Ajustes &gt; Juego</strong> en el iniciador, pon <strong>Pausa más corta antes de los lanzamientos (experimental)</strong> en Sí y pulsa Jugar. Necesitas el iniciador 1.9.16-beta.2 o posterior, que está en el canal Beta del propio iniciador: en <strong>Ajustes &gt; Actualizaciones</strong>, pon el iniciador en Beta. Con la opción desactivada, no cambia nada.</li>
+<li>En nuestra RTX 5070 en 4K nativo, hicimos partidos de prueba de 15 minutos con la opción y sin ella. Los fotogramas de más de una décima de segundo sumaron 8 segundos en lugar de unos 56. La media de fotogramas por segundo no cambió.</li>
+<li>En nuestra tarjeta de 8 GB (RTX 5060 Ti, 1080p): la pausa típica en cada lanzamiento bajó de 440 a 51 milisegundos. En 15 minutos, los fotogramas de más de una décima de segundo sumaron 4 segundos en lugar de 43.</li>
+<li>También probamos nueve entradas con ella en la tarjeta de 8 GB, un partido de noche, uno bajo el domo de Tampa Bay, uno de Road to the Show y uno de Diamond Dynasty contra la máquina.</li>
+</ul>
+<p><strong>Lo que sigue igual y lo que no hemos probado:</strong></p>
+<ul>
+<li>Ahora ese trabajo se reparte en los segundos posteriores al cambio de vista al bateador. En ese tiempo, los FPS pueden ser algo más bajos que sin la opción; en nuestra tarjeta de 8 GB fueron 39 en lugar de 48 durante alrededor de un segundo.</li>
+<li>En el cambio de equipo entre medias entradas queda una pausa de alrededor de medio segundo.</li>
+<li>En Road to the Show puede quedar una pausa breve en el primer lanzamiento después de que el juego avance hasta tu siguiente turno.</li>
+<li>La iluminación del estadio puede cambiar con unos minutos de retraso en el tiempo del partido.</li>
+<li>No la hemos probado en tarjetas gráficas AMD o Intel, en repeticiones, en jonrones, con lluvia, en estadios con techo retráctil ni con sol bajo y un borde de sombra marcado en el plato.</li>
+</ul>
+<p>Si algo se ve mal, desactiva la opción y dinos por Discord en qué estadio y a qué hora del día ocurrió.</p>
+<p>Gracias a 987G y sam110411 (Fastball), que encontraron el camino.</p>
+<p>No hay otros cambios desde la 0.1.18-beta.3.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El iniciador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita. Desde la 0.1.18-beta.3 son aproximadamente 188 MB, porque la parte del paquete con las bibliotecas es nueva.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del iniciador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.18-beta.4.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.18-beta.4.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>395db5b849c951729fc0887eca7848a2036f689e4aa6fe2cda884b3115bae043</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.4.zip</code></td>
+<td align="right">529,712,745</td>
+<td><code>0e54252c2fd7f39cdcccc8b78d7a90f32143a5d7e66479d1ff284336b1fc10e1</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.4.zip</code></td>
+<td align="right">187,403,388</td>
+<td><code>75ccaf9efe8aac1b6df7be34701b764a052e10e10f82a6e61c2f7639db0ecc49</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>5c20fa0bf2a3be20f6b26351fd61488258cb8bc0d74b100709a484a92f0940a2</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.4.zip</code></td>
+<td align="right">321,125,996</td>
+<td><code>c0455a640ad6c6ffd7b8f1474072bad344fadcc4f0374f308a8b83f23def3a89</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.4.zip</code></td>
+<td align="right">880,865</td>
+<td><code>7f8aad77036ba4616177d6ccb7c300e57a1ce5337007c364dd7d1cf348b22490</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li>Las limitaciones conocidas de la 0.1.18-beta.3 siguen vigentes.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ">The Show PC Community Discord</a>.</p>
