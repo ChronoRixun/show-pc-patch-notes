@@ -1,0 +1,56 @@
+<p>El motor de <strong>MLB The Show 22</strong> (PS4, CUSA29733, versión 1.00) para el <a href="https://github.com/ChronoRixun/show-pc-launcher">Iniciador show-pc</a> (1.9.14 o posterior). El Iniciador descarga esta versión por su cuenta.</p>
+<p><strong>Novedades de la 0.1.2</strong></p>
+<ul>
+<li><strong>Corrección de un fallo de la tarjeta gráfica al cargar un partido.</strong> Encontramos y corregimos un error que podía hacer que la tarjeta gráfica dejara de responder mientras carga un partido, en tarjetas como las de la serie RTX 50. Esas tarjetas guardan un tipo de imagen de profundidad en un formato más ancho, y el motor la copiaba en un espacio pensado para el más estrecho. Lo vimos una vez en nuestras pruebas, mientras se cargaba un partido de las 7 p. m. en una RTX 5070.</li>
+</ul>
+<p>No cambia nada más; tus ajustes y partidas guardadas se mantienen. Sigue siendo una demo técnica sin conexión: partidos de Exhibition, con mando o como CPU contra CPU. Diamond Dynasty está en preparación y no viene en esta versión.</p>
+<p>Probado en Windows 11 con una RTX 5060 Ti: cuatro partidos CPU contra CPU de una entrada, 0.1.2 y 0.1.1 por turnos en el mismo PC, y un partido de tres entradas de unos 33 minutos con la 0.1.2, sin fallos. La tasa de fotogramas es la misma que en la 0.1.1.</p>
+<p><strong>Problemas conocidos</strong></p>
+<ul>
+<li>En casos raros, el juego podría quedarse bloqueado en la pantalla de carga al iniciar. Ciérralo y vuelve a abrirlo.</li>
+<li>Si otro programa tiene bloqueados tus jugadores guardados mientras el juego se inicia, el juego podría reemplazarlos por otros nuevos predeterminados, sin avisar. La corrección llega con la próxima versión. Hasta entonces, conviene tener una copia de tus partidas guardadas.</li>
+<li>Al abrirse, el menú principal muestra "NETWORK ERROR: The Online features of MLB The Show are disabled". Pulsa OK; esta versión funciona solo sin conexión.</li>
+<li>La primera vez se compilan los shaders, así que las primeras cargas tardan más.</li>
+<li>Por ahora solo se han probado las tarjetas NVIDIA RTX 5070 y RTX 5060 Ti.</li>
+</ul>
+<p>No se incluye ningún archivo del juego. Necesitas tu propia copia (CUSA29733, versión base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.2.zip</td>
+<td align="right">22,449,300</td>
+<td><code>1a836c92e60f8ca9cc8e2fc38889304c4b569587c5d29956271ea6e95fce35dd</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>a3e4ea102e301d487af6b75e22a29571f804a85bf2ed14d2611135083561f281</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>09f355220010f86d4f08ffa5c045cdb39a57e26d080b2c0deef347921385d844</code></td>
+</tr>
+</tbody>
+</table>
+<p>Las partes del servidor y del perfil son los mismos archivos que en la 0.1.0. bb-probe.exe dentro del paquete del motor: 17,746,432 bytes, SHA-256 <code>b929d1d8d38882e0850ac5b44dc28273bf19d5b653661abe98f7a57652a17d16</code>.</p>
+<p>Código fuente: <code>engine/</code> en este repositorio contiene los cambios del motor como parches sobre la etiqueta <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe es la compilación sin información de depuración (llvm-strip --strip-debug) del motor en la etiqueta <code>set-v0.1.2</code> de este repositorio; los demás archivos son tal como se compilaron.</p>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 and GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Las demás bibliotecas incluidas tienen licencias permisivas; sus textos de licencia están en <code>licenses/</code> dentro del paquete del motor.</p>
