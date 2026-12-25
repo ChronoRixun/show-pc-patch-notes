@@ -1,0 +1,74 @@
+<p>La primera <strong>beta</strong> de la 0.1.6, el motor y el servidor local de <strong>MLB The Show 20</strong> en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>. Para probarla, abre las actualizaciones del juego en el iniciador: <strong>MLB The Show 20 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Pon MLB The Show 20 en <strong>Beta</strong> (o pon el canal de actualizaciones del iniciador en Beta), elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.1.6-beta.1</strong> y <strong>Actualizar archivos del juego</strong>. El conjunto estable sigue siendo la 0.1.5. Este conjunto requiere la versión 1.5.0 del iniciador o una posterior. <strong>Empezar de nuevo</strong> en Diamond Dynasty requiere la versión 1.9.16-beta.3 del iniciador o una posterior (canal Beta); las versiones anteriores no lo muestran. Tus partidas guardadas y tu progreso en Diamond Dynasty se conservan.</p>
+<p><strong>Volver atrás:</strong> <strong>Restaurar el motor y el servidor anteriores</strong> solo funciona hasta que pulses Jugar en esta beta por primera vez. Después, el iniciador lo bloquea para proteger tu progreso.</p>
+<h2>Novedades desde la 0.1.5</h2>
+<p><strong>Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Tu propio uniforme.</strong> En Play vs CPU, tu equipo creado ahora lleva su propio uniforme en lugar del de Boston. Si el motor no puede leer tu uniforme, usa el de Boston como antes y lo anota en una línea del registro del juego.</li>
+<li><strong>Exchanges, número de copias.</strong> El campo de cantidad se abre con «1» en lugar de un nombre, así que solo escribes el número de copias que quieres canjear. Un botón que seguía pulsado al abrirse el campo ya no escribe en él.</li>
+<li><strong>Exchanges por partes.</strong> Puedes entregar menos cartas de las que pide un canje. Tu progreso se guarda y puedes terminarlo más tarde. Nunca se toman copias de más.</li>
+<li><strong>Menú principal.</strong> Los paneles del menú principal ahora muestran Road to the Show y una fila de Conquest en lugar de fichas vacías.</li>
+<li><strong>Reinicios del servidor.</strong> Si el servidor local se reinicia mientras juegas, Diamond Dynasty sigue cuando vuelve, sin reiniciar el juego.</li>
+<li><strong>Partidas guardadas más seguras.</strong> Tu progreso en Diamond Dynasty se escribe de forma más segura, así que un cierre inesperado o un corte de luz mientras se guarda ya no deja un archivo dañado. Una devolución de Stubs que hay que repetir ya no se pierde.</li>
+<li><strong>Empezar de nuevo.</strong> El iniciador puede reiniciar tu progreso en Diamond Dynasty. Tu progreso anterior se aparta, no se borra.</li>
+<li><strong>Recompensas.</strong> Si no se encuentra una carta o un sobre de recompensa, el servidor ahora lo anota en su registro y lo guarda, en lugar de pagar Stubs sin avisar. En nuestra comprobación, ninguna recompensa alcanzable en la 1.00, la 1.00 con las imágenes de 1.08 o la 1.08 acaba así.</li>
+</ul>
+<p><strong>Motor</strong></p>
+<ul>
+<li><strong>Texturas.</strong> Los tamaños de textura muy grandes ahora se calculan bien y los imposibles se rechazan, en lugar de desbordarse. Es la misma corrección que en MLB The Show 24.</li>
+<li><strong>Copias en la tarjeta gráfica.</strong> Una copia que se saldría del final de su búfer se omite, con una línea en el registro del juego, en lugar de sobrescribir otra memoria. Es la misma comprobación que en MLB The Show 22 y 24.</li>
+<li><strong>Tarjetas GTX de la serie 10.</strong> Tres sombreadores más reciben ahora la misma reescritura que en la 0.1.5, de una forma más segura encontrada para MLB The Show 23. Están en una parte del juego a la que nuestras pruebas nunca llegaron, así que aún no sabemos qué modo los usa.</li>
+<li>El archivo del motor ya no contiene los nombres de las carpetas del PC en el que se compiló.</li>
+</ul>
+<h2>Sin probar</h2>
+<ul>
+<li>Tu propio uniforme fuera de Play vs CPU (Conquest, Showdown) y con otros equipos creados (colores oscuros, uniformes de visitante, letras y números).</li>
+<li>Salir de un canje hecho a medias y volver para terminarlo. Entregar una parte sí se probó.</li>
+<li>Un partido completo de nueve entradas con la corrección de texturas. Con los archivos finales, un partido de Play vs CPU funcionó 32 minutos sin cerrarse, hasta la 5.ª entrada (205 lanzamientos).</li>
+<li>Una tarjeta GTX de la serie 10 real. El motor pasó nuestra comprobación de sombreadores para estas tarjetas (no queda ninguno que no puedan ejecutar), pero aún no lo hemos ejecutado en una.</li>
+<li>Un partido jugado después de <strong>Empezar de nuevo</strong>. La función en sí se probó con el iniciador 1.9.16-beta.5 y un archivo de progreso real: el progreso anterior se apartó sin cambios y empezó uno nuevo.</li>
+</ul>
+<h2>Problemas conocidos</h2>
+<ul>
+<li>Si al iniciar el juego no se puede leer ninguna de las dos copias de tu perfil, por ejemplo porque una copia de seguridad o un antivirus está usando ambos archivos, el juego reinicia el perfil sin avisar: el tiempo de juego por modo y tus estadísticas (turnos al bate, hits, entradas lanzadas, etc.) vuelven a cero. Si solo una copia está bloqueada, no se pierde nada. Tus cartas, Stubs y progreso de programas de Diamond Dynasty se conservan. Estamos trabajando en una corrección.</li>
+<li>Si el servidor local se detiene y no vuelve mientras juegas, Diamond Dynasty muestra un error de red hasta que reinicies el juego.</li>
+<li>En la versión 1.00 sin las imágenes de 1.08, todos los sobres de Headliners muestran la misma portada del disco, la de un sobre antiguo «Topps Standard».</li>
+<li>En Conquest, Run It Back no tiene portada ni vista previa del mapa en el selector porque los archivos del juego no incluyen esas imágenes.</li>
+<li>Para nueve cartas de recompensa cuya edición de 2020 no está en el archivo, se usa la carta del mismo jugador de tus archivos del juego (marcada como sustituta). Son Patrick Corbin y Tyler Glasnow (April), Hector Neris, Alex Wood y Carlos Correa (May), Chipper Jones y Shane Victorino (3rd Inning), la carta Rookie de Andre Dawson y Hanley Ramírez (2nd Inning).</li>
+<li>En Topps Now, los Moments de septiembre muestran «All Rewards Earned» en el panel de recompensas antes de jugarlos. La recompensa es el sobre del conjunto que permite elegir tres cartas.</li>
+<li>El mapa de Conquest no tiene imagen de fondo.</li>
+<li>Los perfiles nuevos ven los tutoriales del juego la primera vez que abren Conquest y Showdown.</li>
+<li>En Showdown, Run It Back usa la imagen de otra campaña en el selector.</li>
+<li>En Play vs CPU, el DH no batea y el lanzador ocupa el noveno turno al bate. Ohtani batea cuando juega en los jardines.</li>
+<li>En la alineación previa al partido, las cartas de lanzadores aparecen como Random Pitcher, incluso si se trata de un jugador de doble función que está en el campo.</li>
+<li>El equipo de los receptores y algunos guantes pueden verse manchados.</li>
+<li>La actualización 1.08 solo se usa para las imágenes. El juego ejecuta la versión 1.00.</li>
+<li>Los Player Programs de Kaline, Hernandez y Dawson muestran una imagen genérica (el juego no tiene imágenes para ellos). Sin las imágenes de 1.08, ocurre lo mismo con Granderson, Gibson y Posada.</li>
+</ul>
+<p>No se incluyen archivos del juego. Respeta las condiciones de Internet Archive y showzone.gg. El código fuente está en <code>server/</code> y <code>engine/</code> en este repositorio.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.6-beta.1.zip</td>
+<td align="right">21,823,236</td>
+<td><code>69d520caadf0eb6cf2a915f106e7199e39d06d789e414d33015028353bfcd970</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.6-beta.1.zip</td>
+<td align="right">13,862,305</td>
+<td><code>82b65397ee1dee81411bad8941a94fe2fbc24209ec031768f6850d6bf8a2c082</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 y GNU libiconv 1.19.1, LGPL-2.1-or-later; los mismos archivos de biblioteca que en la 0.1.5)</p>
