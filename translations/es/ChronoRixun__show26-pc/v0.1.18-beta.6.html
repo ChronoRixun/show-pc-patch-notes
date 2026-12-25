@@ -1,0 +1,99 @@
+<p>MLB The Show 26 0.1.18-beta.6 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<p><strong>Esta es una beta.</strong> Solo está disponible en el canal Beta del iniciador. La versión Estable es la 0.1.16.</p>
+<ul>
+<li><strong>Para obtenerla con el iniciador 1.9.16-beta.5 o posterior:</strong> abre MLB The Show 26 &gt; Ajustes &gt; Actualizaciones.</li>
+<li><strong>Para obtenerla con un iniciador anterior:</strong> abre Ajustes &gt; Actualizaciones y ve a MLB The Show 26.</li>
+<li>Allí elige Beta, o «Igual que el iniciador» si el propio iniciador está en el canal Beta. Después de actualizar, juega como siempre. El iniciador confirma la actualización por sí solo en cuanto estés jugando.</li>
+<li><strong>Para salir de la beta:</strong> si eliges Estable, conservas la 0.1.18-beta.6 hasta que haya una versión Estable más reciente. Para volver a la versión que tenías antes, usa <strong>Restaurar el paquete anterior</strong> en el mismo lugar mientras esté disponible.</li>
+</ul>
+<p>Esta es una actualización pequeña sobre el inicio del juego, tus partidas guardadas y los FPS.</p>
+<p><strong>El primer inicio después de actualizar tarda más,</strong> porque los gráficos se preparan de nuevo para la versión nueva. Después es tan rápido como antes.</p>
+<h2>Corregido: el juego podía dejar de iniciarse</h2>
+<p>Si en cada inicio aparecía el mensaje <strong>«Shader preparation incomplete. Verify the game files and retry.»</strong>, había un archivo pequeño dañado: la lista de sombreadores que el programa ha ido guardando en tu PC. Puede pasar, por ejemplo, si el PC se queda sin corriente mientras se guarda ese archivo. Verificar los archivos del juego no ayudaba, porque estaban bien.</p>
+<ul>
+<li>Ahora el juego se inicia de todos modos. La lista dañada se aparta y se crea una nueva mientras juegas.</li>
+<li>Además, la lista se guarda ahora de una forma más segura, así que es menos probable que un corte de corriente la dañe.</li>
+<li>Lo probamos con listas vacías, cortadas, sobrescritas y dañadas de otras formas.</li>
+<li>Tus partidas guardadas, cartas y ajustes nunca se vieron afectados.</li>
+</ul>
+<h2>Corregido: una partida ilegible podía ocultar todas las demás</h2>
+<p>Si Windows no podía leer un solo elemento de la carpeta de partidas guardadas, el juego se comportaba como si no hubiera ninguna y creaba otras nuevas en cada inicio. Las partidas seguían ahí.</p>
+<ul>
+<li>Ahora las demás partidas siguen apareciendo. La que Windows no puede leer queda fuera de la lista y el juego no la toca. Si te falta una partida, envíanos tu registro antes de borrar nada.</li>
+<li>Si no se puede leer el archivo con tus ajustes, el juego crea ajustes nuevos y los sigue usando, aunque los antiguos se puedan leer de nuevo.</li>
+<li>Si Windows solo puede leer una parte de la carpeta, el juego muestra ahora esa parte en lugar de nada.</li>
+<li><strong>Aún sin resolver:</strong> si una partida deja de poder escribirse mientras el juego la guarda, por ejemplo por un fallo de la unidad, el propio juego puede borrarla. Estamos trabajando en una protección. Hasta entonces, lo más seguro es tener una copia de tus partidas en otra unidad.</li>
+</ul>
+<h2>Corregido: un archivo temporal sobrante podía cerrar el juego al iniciarse</h2>
+<p>Si no se podía vaciar la carpeta temporal del juego, este se cerraba durante el inicio. Ahora el archivo sobrante se aparta o el juego usa otra carpeta temporal.</p>
+<p>En ambos casos, el registro indica ahora el archivo y el error exacto de Windows. También anota cada partida que el juego borra o cambia de nombre, para poder ayudar más rápido cuando falta algo.</p>
+<h2>Corregido: el juego se quedaba en 30 FPS al pasar la ventana a otro monitor</h2>
+<p>Si movías la ventana del juego a un monitor de menos de 120 Hz, el juego podía bajar a 30 FPS y quedarse así, incluso después de devolverla. Ahora vuelve a 60. Lo probamos en un PC con un monitor de 180 Hz y otro de 60 Hz.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El iniciador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita. Desde la 0.1.18-beta.5 son aproximadamente 188 MB.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del iniciador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.18-beta.6.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.18-beta.6.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>27e8fd88a19a7823332c9894bca80fba0c808b706baa45110e9f4aab9925c264</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.6.zip</code></td>
+<td align="right">529,848,689</td>
+<td><code>fc16e33180e4f835670c988f3c1415bd2863766258a7aac0ea289efe14402c92</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.6.zip</code></td>
+<td align="right">187,515,668</td>
+<td><code>d330370aa6c16ab6f4aa62fbeb7198ef7cc40d2c6c68d22277cf65b9bf6a449b</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>cd6fbe7d426095d8768c0516091dd6d0402ba4908b0e4437b7ad8cdb96885a2c</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.6.zip</code></td>
+<td align="right">321,148,229</td>
+<td><code>1a67a1ea1a4c78186a6dc25b94e0c10b526eea3b9bde439b2c075e599508f862</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.6.zip</code></td>
+<td align="right">882,284</td>
+<td><code>bd6d0530c1a9f07ec876580f47ffc565cbe4d298a65654519e5b0cdfae843c29</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li>En Road to the Show puede quedar una pausa más larga cuando el juego salta a tu siguiente turno al bate, también con <strong>Pausa más corta antes de los lanzamientos (experimental)</strong> activada.</li>
+<li>Las limitaciones conocidas de la 0.1.18-beta.5 siguen vigentes.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ">The Show PC Community Discord</a>.</p>
