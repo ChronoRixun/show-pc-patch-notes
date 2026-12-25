@@ -1,0 +1,93 @@
+<p><strong>Actualización beta para MLB The Show 24.</strong> Necesitas The Show PC Launcher <strong>1.8.0</strong> o posterior y tu propia copia del <strong>juego base 1.00</strong>.</p>
+<p>Esta es la siguiente beta después de la 0.1.8-beta.10. La nueva versión estable 0.1.8 tiene las mismas correcciones del juego que la beta.10, pero sin juego en línea. Si juegas en línea, quédate en el canal <strong>Beta</strong>.</p>
+<h2>Novedades</h2>
+<p><strong>Pausas cortas antes de un lanzamiento: una corrección que puedes activar</strong></p>
+<ul>
+<li>El juego actualiza la luz del estadio una y otra vez a medida que se mueve el sol. Cuando llega un nuevo bateador, hace el resto de ese trabajo de una sola vez, justo antes del lanzamiento. Esa es la pausa corta que quizá conozcas. Con la corrección, ese trabajo se reparte entre muchos fotogramas.</li>
+<li>Está desactivada por defecto. Para probarla, abre el menú dentro del juego (<strong>Insert</strong>, o pulsa los dos sticks), ve a <strong>Testing</strong> y marca <strong>Fix the short freeze before a pitch (restart needed)</strong>. Después reinicia el juego.</li>
+<li>Lo que medimos en partidos cortos en un portátil con una RTX 5050, en tres estadios: sin la corrección, 78 de 503 tramos de cinco segundos tuvieron una pausa de más de 0,3 segundos. Con ella, ninguno de 497.</li>
+<li>Lo que cuesta: unos 3 a 6 FPS en los dos primeros segundos después de que la cámara cambia al plato. Y a veces se ve cómo cambia la luz: después del primer lanzamiento a un nuevo bateador, las sombras cerca del plato pueden moverse un poco, una vez. Sin la corrección también ocurre, pero escondido en el cambio de cámara.</li>
+<li>Los FPS a lo largo de un partido no cambiaron en nuestra comparación: siete partidos cortos en ese portátil, con la beta.10 y con esta versión, con la corrección activada y desactivada.</li>
+<li>No se usa en los partidos contra otros jugadores, aunque esté marcada.</li>
+<li>También jugamos un partido completo de nueve entradas con la corrección en ese portátil. 2 de 602 tramos de cinco segundos tuvieron una pausa de más de 0,3 segundos. En el mismo partido con la 0.1.8-beta.10 fueron 113 de 526. Ninguna de las dos venía de la luz del estadio: en una, el motor preparaba gráficos que necesitaba por primera vez; la otra llegó justo después del último lanzamiento, de camino a los resultados; la beta.10 también la tiene.</li>
+<li>Un partido corto al atardecer en Baltimore y otro de noche, con los focos encendidos, en Nueva York no tuvieron ninguna pausa de más de 0,3 segundos.</li>
+<li>Al atardecer, la luz en los edificios puede verse naranja o amarilla. Sin la corrección hemos visto las dos, con ella hasta ahora solo la amarilla. Fueron cuatro partidos cortos de cada tipo, así que puede ser casualidad.</li>
+<li>Aún sin comprobar: lluvia, Road to the Show y tarjetas gráficas AMD o Intel. Si la luz se ve mal, avísanos con una captura de pantalla y tus registros.</li>
+</ul>
+<p><strong>Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Los intercambios conservan lo que ya entregaste.</strong> Ahora puedes entregar unas pocas cartas cada vez. La barra muestra cuánto llevas, también si sales de la página y vuelves. Después de una entrega pequeña el juego no muestra ningún mensaje, solo avanza la barra. "Exchange complete" aparece cuando la barra está llena.</li>
+<li><strong>Tu última carta puede pasarse del objetivo.</strong> Una entrega solo se rechaza si alcanzaría el objetivo incluso sin su carta más valiosa.</li>
+<li><strong>La recompensa de Ranked con puntuación 600 ya se puede abrir.</strong> Ahora es un Gold Player Pack. Si ya tienes un Equipment Pack que no se abría, ahora también se abre como un Gold Player Pack.</li>
+</ul>
+<p><strong>Archivos de registro</strong></p>
+<ul>
+<li>Durante un partido en línea, el juego escribía la misma línea decenas de miles de veces en su registro de errores. Ahora la escribe una sola vez.</li>
+</ul>
+<h2>Antes de actualizar</h2>
+<ul>
+<li><strong>Para jugar en línea:</strong> los dos jugadores necesitan exactamente esta versión. No es compatible con la 0.1.8-beta.10 ni con versiones anteriores.</li>
+<li><strong>Volver atrás:</strong> después de jugar con esta versión, el Iniciador no vuelve a una anterior. Tu progreso se conserva.</li>
+</ul>
+<h2>Problemas conocidos</h2>
+<ul>
+<li><strong>Las pausas cortas antes de un lanzamiento</strong> siguen ahí mientras la corrección esté desactivada, y en los partidos contra otros jugadores.</li>
+<li><strong>Los PC con 16 GB de memoria</strong> pueden llegar muy cerca del límite en partidos largos. Cierra otros programas, como el navegador, antes de jugar.</li>
+<li><strong>Después de un partido en línea entre dos equipos con el mismo nombre,</strong> la página de resumen no muestra las carreras por entrada ni los errores. El marcador final es correcto.</li>
+</ul>
+<p><strong>Cómo actualizar</strong></p>
+<ul>
+<li>En el Iniciador 1.9.16-beta.5 o posterior, abre <strong>MLB The Show 24 &gt; Ajustes &gt; Actualizaciones</strong>. En versiones anteriores, abre <strong>Ajustes &gt; Actualizaciones</strong> y ve a MLB The Show 24.</li>
+<li>Elige el canal <strong>Beta</strong>, pulsa <strong>Buscar actualizaciones</strong> y luego <strong>Descargar</strong>.</li>
+<li>Cuando termine la descarga, pulsa <strong>Actualizar archivos del juego</strong> en la página de Show 24.</li>
+</ul>
+<h2>Archivos</h2>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">933 bytes</td>
+<td><code>c445bc3acd77cd70a26b84fa5d0767b228b5b20f047606a5ac68ac420f21d52d</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.9-beta.1.zip</code></td>
+<td align="right">21.885.128 bytes</td>
+<td><code>b4d872ce770f9bea8d3eedd882c692618fc98cc88f613a86a6a5e6c66feefb48</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.9-beta.1.zip</code></td>
+<td align="right">19.871.538 bytes</td>
+<td><code>f0804e07bd2452725aaa391343192d7f181fdc34463732f728457cae27f4e8f0</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td align="right">169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td align="right">362 bytes</td>
+<td><code>227249b54944ad8b4000fc52cf8bb26f297e561b7a47710f500dec6bbbb18614</code></td>
+</tr>
+</tbody>
+</table>
+<p>La parte del perfil es el mismo archivo que en la 0.1.8-beta.10.</p>
+<h2>Cambios técnicos</h2>
+<ul>
+<li>Luz del estadio: el juego ya actualiza su luz paso a paso después de cada jugada. Pero cuando llegaba el siguiente bateador, exigía la luz terminada de inmediato y hacía todos los pasos restantes en un solo fotograma. Con la corrección, el bateador recibe la luz que ya está lista y la siguiente actualización avanza paso a paso. La luz tiene entonces más o menos un lanzamiento de retraso. Si el retraso fuera de más de un cuarto de hora en el tiempo del juego, todo ocurre en un solo fotograma, como antes. Que el juego no necesita exigirlo lo descubrieron <strong>987G</strong> y <strong>sam110411</strong> en la versión de Show 26 para Switch (<a href="https://github.com/sam110411/fastball">Fastball</a>). ¡Gracias!</li>
+<li><code>light_spread=1</code> en <code>bbport.ini</code> es el ajuste guardado.</li>
+<li><code>sceNetGetSockInfo</code>, que no está implementada, ahora se registra una vez por inicio.</li>
+</ul>
+<h2>Licencias y código fuente</h2>
+<ul>
+<li><strong>Motor del juego.</strong> Licencia GNU General Public License, versión 2 o posterior. Consulta <code>LICENSE</code> dentro del ZIP. Código fuente: commit <code>8881e57a57cd6fc531e4cc5fb8e4b340f929d921</code> en <code>pvp-beta</code>. <a href="https://github.com/ChronoRixun/show24-pc">Repositorio</a></li>
+<li><strong>Servidor local.</strong> Licencia MIT. Consulta <code>LICENSE.txt</code> dentro del ZIP. Código fuente: commit <code>358b637b5444e67fd57175d6bb0dea0d29840d70</code> en <code>show24-beta</code>, carpeta <code>server/</code>. Las dependencias incluidas tienen sus propias licencias. <a href="https://github.com/ChronoRixun/show24-pc">Repositorio</a></li>
+</ul>
+<p>Proyecto independiente. Necesitas tu propia copia legal de MLB The Show 24.</p>
