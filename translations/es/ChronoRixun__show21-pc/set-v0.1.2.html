@@ -1,0 +1,57 @@
+<p>El motor de <strong>MLB The Show 21</strong> para el <a href="https://github.com/ChronoRixun/show-pc-launcher">Iniciador show-pc</a> (1.9.14 o posterior). El Iniciador descarga esta versión por su cuenta: en la 1.9.15, en Ajustes &gt; Actualizaciones; en la 1.9.16-beta.5, en la página del juego, en Ajustes &gt; Actualizaciones.</p>
+<p><strong>Novedades de la 0.1.2</strong></p>
+<ul>
+<li><strong>Corrección de un error que podía hacer que la tarjeta gráfica dejara de responder.</strong> Algunas tarjetas gráficas no admiten uno de los formatos que el juego usa para la profundidad de la imagen; entre ellas, nuestras RTX 50. En esas tarjetas, el motor copiaba el doble de datos de los que cabían en el espacio reservado por el juego. Lo encontramos en MLB The Show 22. El mismo código está en Show 21, así que recibe la misma corrección. En nuestras propias pruebas sin conexión, Show 21 nunca llegó a ese punto; tómalo como una precaución.</li>
+</ul>
+<p>No hay más cambios. Tus ajustes y partidas guardadas se mantienen. Sigue siendo una demo técnica sin conexión: partidos de Exhibition, con mando o como CPU contra CPU. Diamond Dynasty está en preparación y no viene en esta versión.</p>
+<p>Probado en Windows 11 con una RTX 5070: 8 cargas de partido seguidas y 36 minutos de un partido CPU contra CPU, sin fallos.</p>
+<p><strong>Problemas conocidos</strong> (los dos últimos son nuevos en esta lista, no en el juego)</p>
+<ul>
+<li>Mientras bateas, la velocidad baja a unos 27 FPS en nuestro PC de pruebas (RTX 5070). Estamos trabajando en ello.</li>
+<li>En los primeros planos, los guantes, los zapatos y el equipo del receptor pueden verse manchados o como un espejo.</li>
+<li>Al abrirse, el menú principal muestra "Server could not be accessed". Pulsa OK; es normal sin conexión.</li>
+<li>Los primeros partidos tras la instalación van más lentos mientras se compilan los shaders, y algunas escenas largas pueden bajar un momento de 30 FPS.</li>
+<li>En casos raros, el juego podría quedarse bloqueado en la pantalla de carga al iniciar. Ciérralo y vuelve a abrirlo.</li>
+<li>Si otro programa, por ejemplo un antivirus o una copia de seguridad, bloquea el archivo de tu jugador mientras se inicia el juego, el juego sustituye tu jugador de Road to the Show por uno nuevo predeterminado, sin avisar. Lo encontramos en nuestra propia prueba. Ocurre igual en la 0.1.0 y la 0.1.1, y estamos trabajando en una solución. Hasta entonces, es más seguro no hacer copias de seguridad mientras se inicia el juego.</li>
+</ul>
+<p>No se incluye ningún archivo del juego. Necesitas tu propia copia (CUSA25016, versión base 01.00).</p>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.2.zip</td>
+<td align="right">22,448,334</td>
+<td>d6275ed29ea5b604f59465e00d3583ea123d407bc56c963f8f8d6d9ba68c7a21</td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td>768a87b59bb17fa1a4166d251edeed526067070b2684bc721ec556766a4c19fc</td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td>8b732719357c5d61602c8731a7ae3e6ae61ae81fde71b50f075c4c4362c1c9ed</td>
+</tr>
+</tbody>
+</table>
+<p>Las partes del servidor y del perfil son los mismos archivos que en la 0.1.0. bb-probe.exe dentro del paquete del motor: 17,751,040 bytes, SHA-256 <code>f619059c9135daf62499b93e693e2ff8afeae0e51ecdbe68250d50a1a72d5183</code>.</p>
+<p>Código fuente: <code>engine/</code> en este repositorio contiene los cambios del motor como parches sobre la etiqueta <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe es la compilación sin información de depuración (llvm-strip --strip-debug) del motor en la etiqueta <code>set-v0.1.2</code> de este repositorio; los demás archivos son tal como se compilaron.</p>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 y GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Las demás bibliotecas incluidas tienen licencias permisivas; sus textos de licencia están en <code>licenses/</code> dentro del paquete del motor.</p>
