@@ -18,3 +18,44 @@
 <p><strong>Probado:</strong> actualizado desde la 0.1.2 con los iniciadores 1.9.15 y 1.9.16-beta.7: se conservaron todas las partidas y los ajustes. Volver a la 0.1.2 después de jugar también funciona. Probado en una NVIDIA GeForce RTX 5070.</p>
 <p><strong>Aún no probado:</strong> carreras de Franchise y Road to the Show con una partida bloqueada; cerrar durante un guardado en mitad de un partido; apagar Windows mientras el juego guarda; un partido completo de nueve entradas con esta versión.</p>
 <p><strong>Volver a la versión estable:</strong> abre <strong>MLB The Show 22 &gt; Ajustes &gt; Actualizaciones</strong> (en el iniciador 1.9.15: <strong>Ajustes &gt; Actualizaciones</strong> del propio iniciador). Pon MLB The Show 22 en <strong>Estable</strong> y elige <strong>Restaurar el motor y el servidor anteriores</strong>. Así vuelve la versión que tenías antes de la beta. Después, el iniciador sigue mostrando <strong>Actualizar archivos del juego</strong>. No lo pulses: volvería a instalar la beta. Tus partidas funcionan con la 0.1.2 como antes. Si instalaste el juego directamente con la beta, no hay una versión anterior a la que volver.</p>
+<p>No se incluye ningún archivo del juego. Necesitas tu propia copia (CUSA29733, versión base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th align="right">Tamaño</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.3-beta.1.zip</td>
+<td align="right">22,466,842</td>
+<td><code>a6dff0cdc7f015f0494e657c2e84ab625051fcb834059fd6195906ae53194790</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">828</td>
+<td><code>0395992b9ce45a8cdbabc91601550e3a08d80f7bd91325d30fb243efca8afe13</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">355</td>
+<td><code>5c0d2b6b1c6bea6e98a36e4474230294fa7be6c19ad4e7f3353c2b71b048abba</code></td>
+</tr>
+</tbody>
+</table>
+<p>Las partes del servidor y del perfil son los mismos archivos que en la 0.1.0. bb-probe.exe dentro del paquete del motor: 17,781,760 bytes, SHA-256 <code>c314ce246831c6091a6b2bdec4c8d0fc4a1c008686989884dc60441628ed8a5f</code>.</p>
+<p>Código fuente: <code>engine/</code> en este repositorio contiene los cambios del motor como parches sobre la etiqueta <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe es la compilación sin información de depuración (llvm-strip --strip-debug) del motor en la etiqueta <code>set-v0.1.3-beta.1</code> de este repositorio; los demás archivos son tal como se compilaron.</p>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 and GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Las demás bibliotecas incluidas tienen licencias permisivas; sus textos de licencia están en <code>licenses/</code> dentro del paquete del motor.</p>
