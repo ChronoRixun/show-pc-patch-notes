@@ -319,6 +319,7 @@ class ReleaseTranslationTests(unittest.TestCase):
 
         # Compare the actual translations with their English bodies when a cache is present.
         # A fresh checkout only has the fixture, so also exercise the rendering path below.
+        pages = tables = 0
         for source in build.load_config(CONFIG)["sources"]:
             cache = build.cache_file(ROOT / "cache", source["repo"])
             if not cache.exists():
@@ -326,7 +327,13 @@ class ReleaseTranslationTests(unittest.TestCase):
             for raw in json.loads(cache.read_text(encoding="utf-8")):
                 path = ROOT / "translations/es" / cache.stem / (raw["tag_name"] + ".html")
                 if path.is_file():
-                    self.assertEqual(hash_rows(raw["body_html"] or ""), hash_rows(path.read_text(encoding="utf-8")), path)
+                    rows = hash_rows(raw["body_html"] or "")
+                    self.assertEqual(rows, hash_rows(path.read_text(encoding="utf-8")), path)
+                    pages += 1
+                    tables += bool(rows)
+        print(f"\nDownload tables compared: {tables} on {pages} translated pages", file=sys.stderr)
+        if (ROOT / "cache").exists():
+            self.assertGreater(tables, 0)
 
         cache = self.root / "cache"
         shutil.copytree(FIXTURE_CACHE, cache)

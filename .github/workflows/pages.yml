@@ -28,13 +28,14 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Test
-        run: python -m unittest discover -s tools -p "test_*.py"
-
       - name: Build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/build.py --out site
+
+      # After the build: it loads the release data that the translations are compared with.
+      - name: Test
+        run: python -m unittest discover -s tools -p "test_*.py"
 
       - uses: actions/upload-pages-artifact@v3
         with:
