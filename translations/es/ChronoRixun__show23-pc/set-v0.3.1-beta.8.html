@@ -1,0 +1,33 @@
+<p>Actualización beta 0.3.1-beta.8 de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">iniciador show-pc</a> (1.9.11 o más reciente).</p>
+<h2>Novedades</h2>
+<p>Esta actualización es importante para tus partidas guardadas: en versiones anteriores podías perder tus ajustes y tu jugador de Road to the Show si Windows no podía leer esos archivos por un momento, por ejemplo porque otro programa los tenía bloqueados. Esta versión lo evita. No cambia nada en la forma de jugar.</p>
+<ul>
+<li><strong>Tus ajustes y tu jugador están más seguros.</strong> Si el juego no podía leer tus ajustes, escribía encima los predeterminados o creaba otros nuevos junto a los tuyos y seguía usando esos. Si no podía leer a tu jugador, Road to the Show ofrecía empezar una carrera, y al elegir <strong>Start</strong> allí ponía a un jugador nuevo en el lugar del tuyo. Ahora recibe un error, no escribe nada y vuelve a usar los tuyos la próxima vez que lo inicies.</li>
+<li><strong>Todas las partidas guardadas se tratan con más cuidado.</strong> Una partida que no se puede leer ya no se toma por una que falta, y no se escribe nada encima. Mientras no se pueda leer, el juego puede seguir ofreciendo <strong>Start New</strong>, como si no hubiera ninguna. En ese caso no elijas <strong>Start New</strong>.</li>
+<li><strong>Si una partida guardada no se puede leer, el juego no la toca hasta que lo reinicies.</strong> Cierra el programa que la está usando y vuelve a iniciar el juego. Hasta entonces no se guardan los cambios en ella, por ejemplo ajustes nuevos.</li>
+<li><strong>Una caché de sombreadores dañada ya no estorba.</strong> Los archivos que dañó, por ejemplo, un corte de luz se omiten y se crean de nuevo. Eso puede causar algún tirón una sola vez. Una caché intacta se conserva, así que no hace falta volver a crear los sombreadores después de esta actualización.</li>
+<li><strong>Una carpeta de mods que no se puede leer</strong> ya no oculta los archivos del propio juego.</li>
+<li><strong>El registro dice más.</strong> Ahora anota las partidas que no se pueden leer y las que borra el juego. Si algo va mal con tus partidas guardadas, envíanos tus registros.</li>
+</ul>
+<p>Esta actualización no puede recuperar ajustes ni partidas que ya se perdieron, y no repara partidas dañadas. Sigue siendo buena idea tener una copia de tus partidas guardadas.</p>
+<h2>Probado</h2>
+<p>En un PC con una RTX 5070 y exactamente estos archivos: cinco inicios hasta los primeros lanzamientos de un partido guardado de March to October, sin fallos. La actualización desde 0.3.1-beta.7 y directamente desde la estable 0.3.0 conservó las partidas guardadas, el progreso y los ajustes. En un PC con una RTX 5060 Ti de 8 GB, la computadora jugó con estos archivos un partido de exhibición completo de nueve entradas, sin fallos, y después todas las partidas guardadas estaban bien.<br>
+Con copias, bloqueamos los ajustes, una Franchise, una campaña de March to October y una carrera de Road to the Show con su jugador, de modo que el juego no pudiera leerlos. La campaña y el jugador también los bloqueamos contra escritura, y ambos mientras se estaban guardando. No se sobrescribió ni se borró el contenido de ninguna partida guardada, y después todo volvió a funcionar. No hemos probado esta versión con una tarjeta gráfica AMD o Intel.</p>
+<h2>Problemas conocidos</h2>
+<ul>
+<li>Si otro programa bloquea durante más de un segundo, aproximadamente, cualquier archivo de la carpeta de una partida guardada, toda la partida cuenta como ilegible hasta el próximo inicio.</li>
+<li>Si una partida no se puede leer o escribir, muchas veces todavía no verás ningún aviso. El registro anota las partidas que no se pueden leer.</li>
+<li>Si cierras la ventana o detienes el juego en el iniciador mientras se está guardando, en casos raros podrías perder esa partida guardada. Sal mejor con <strong>Esc</strong> y <strong>Salir</strong>, o en el mando con <strong>L3 + R3</strong> y <strong>Salir del juego</strong>: así el juego espera hasta cinco segundos a que termine de guardar.</li>
+<li>Algunos archivos pequeños fuera de las partidas guardadas todavía no están protegidos, como la lista de los modos que ya abriste. Si Windows no puede leerlos, es posible que el juego los empiece de nuevo.</li>
+<li>Si March to October no puede escribir su partida, el juego pregunta <strong>Save Progress &amp; Exit</strong> o <strong>Delete Files</strong>. No elijas <strong>Delete Files</strong>. Cierra el otro programa y vuelve a elegir <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines no puede abrirse, por ejemplo sin la actualización 1.21 o con un mod que reemplaza los menús del juego, el motivo aparece bajo el título "NETWORK ERROR" del propio juego. No tiene nada que ver con tu red.</li>
+<li>Si la descarga de las imágenes de las cartas especiales se interrumpe, el iniciador muestra "Falló la conexión". Tus cartas siguen ahí. Pulsa <strong>Descargar cartas especiales</strong> más tarde para obtener las imágenes que faltan.</li>
+<li>Dos episodios de cada historia no tienen video propio. Se marcan como vistos en cuanto los abres.</li>
+<li>Todavía no hemos jugado un partido en línea entre dos PC con esta versión.</li>
+<li>El jugador que acepta el desafío ve un resumen en blanco después del partido si alguien abandona. El resultado se guarda correctamente.</li>
+<li>Los desafíos de Diamond Dynasty no tienen un botón <strong>Decline</strong> (rechazar). Pulsa <strong>Círculo</strong> para salir.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<p>En el iniciador, en el canal <strong>Beta</strong>, abre las actualizaciones del juego: <strong>MLB The Show 23 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.3.1-beta.8</strong> y <strong>Actualizar archivos del juego</strong>. Las partidas guardadas, el progreso de Diamond Dynasty, los ajustes y las cartas importadas se conservan.</p>
+<p>Para añadir la actualización 1.21, para Storylines y las imágenes originales de los Showdowns, vuelve a abrir <strong>Configurar</strong> en el iniciador y elige tu <strong>Actualización 1.21</strong>.</p>
+<p>Necesitas tu propia copia del juego. Este proyecto no está afiliado a Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo.</p>
