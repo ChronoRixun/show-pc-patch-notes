@@ -1,0 +1,39 @@
+<p>Actualización beta 0.3.1-beta.9 de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">iniciador show-pc</a> (1.9.11 o más reciente).</p>
+<h2>Novedades</h2>
+<p>Esta actualización vuelve a tratar de tus partidas guardadas. No cambia nada en la forma de jugar.</p>
+<p><strong>Una lista de partidas llena podía costarte otra partida.</strong> El juego guarda hasta 10 partidas de Franchise. Si ya tenías 10 y guardabas a mano, una de ellas se reemplazaba sin preguntar, y podía ser otra Franchise. También pasaba en versiones anteriores. Ahora se abre una lista: elige la partida que quieres reemplazar y confirma, o cancela, y no se guarda nada. La lista también se abre con otros tipos de partidas guardadas cuando al juego no le queda ningún espacio libre. Por ahora, los textos de esta lista están en inglés.</p>
+<p>También es nuevo:</p>
+<ul>
+<li><strong>Si una partida está bloqueada por un momento, se vuelve a intentar.</strong> Si otro programa, como una copia de seguridad o un antivirus, tenía abierta la partida justo cuando el juego la escribía, ese guardado se omitía sin ningún aviso.</li>
+<li><strong>Un guardado que falla llega a su fin.</strong> Se intenta hasta diez segundos, luego el intento termina y el registro indica la causa. Antes el juego podía seguir intentándolo sin fin, y esa partida no se podía usar hasta el próximo inicio.</li>
+<li><strong>Una partida que no se pudo leer no se borra en esa sesión.</strong> Si quieres borrarla tú, vuelve a iniciar el juego primero.</li>
+<li><strong>Al salir desde el menú, el juego espera más a que termine de guardar,</strong> hasta 12 segundos.</li>
+<li><strong>Diamond Dynasty: tu copia de seguridad se conserva.</strong> Si tu archivo de progreso faltaba o se había cambiado por otro y una versión anterior había creado un equipo nuevo, el siguiente inicio podía reemplazar con él tu copia buena. Ahora la copia se conserva al lado, con su fecha.</li>
+</ul>
+<p>Esta actualización no puede recuperar una partida que ya se reemplazó. Si tenías 10 partidas de Franchise y alguna no es la que esperabas, avísanos.</p>
+<h2>Conviene saber</h2>
+<p>Sal de March to October con <strong>Exit</strong>, luego <strong>Save &amp; Exit</strong>, y confirma. Si cierras la ventana varias veces en medio de un partido, el juego lo cuenta: primero pregunta si saliste del modo de forma anormal y más tarde advierte que ya no ganarás XP adicional en esa campaña. Es una regla del propio juego, en todas las versiones.</p>
+<h2>Probado</h2>
+<p>En un PC con una RTX 5070, con copias: con 10 partidas de Franchise cancelamos la lista (las diez quedaron igual) y elegimos una (se reemplazó exactamente esa, las otras nueve quedaron igual). Con 9 partidas el juego creó una nueva, como antes. Guardamos una campaña de March to October con <strong>Save &amp; Exit</strong> y la volvimos a cargar. Sin fallos. El iniciador (1.9.15 y 1.9.16-beta.7) actualizó la 0.3.1-beta.8 a estos archivos y conservó todas las partidas guardadas, el progreso y los ajustes; la 1.9.15 hizo lo mismo desde la estable 0.3.0.<br>
+Solo probamos la lista nueva con partidas de Franchise. Los guardados bloqueados o fallidos los probamos en nuestros propios programas de prueba, no en el juego. Todavía no hemos jugado un partido completo con esta versión, ni la hemos probado con una tarjeta gráfica AMD o Intel.</p>
+<h2>Problemas conocidos</h2>
+<ul>
+<li><strong>Antes de continuar una campaña de March to October de la versión estable:</strong> desactiva <strong>Jugar en línea</strong> en la página del juego en el iniciador (<strong>MLB The Show 23 &gt; Juego en línea &gt; Jugar en línea</strong>) antes de abrir esa campaña por primera vez en esta Beta. Si no, el juego dice que la campaña "can not be authenticated by this console" (esta consola no puede autenticarla) y, en sus propias palabras, "will not be eligible for Bonus XP at Reward Gates" (no podrá recibir XP adicional en las puertas de recompensa). No se puede deshacer, pero la campaña en sí está bien. Con Jugar en línea desactivado no puedes jugar contra otros desde los menús del juego.</li>
+<li><strong>Si empezaste tu campaña de March to October en una Beta,</strong> deja Jugar en línea activado y no abras la campaña sin red ni en el modo sin conexión del iniciador. Por la misma regla, lo más probable es que entonces perdiera su XP adicional; no lo hemos probado.</li>
+<li>Si se va la luz, el PC se bloquea o el disco está lleno justo mientras se escribe una partida, también se puede perder la partida anterior. Estamos trabajando en ello. Hasta entonces, guarda una copia de las partidas que te importen.</li>
+<li>Si otro programa bloquea durante más de un segundo, aproximadamente, cualquier archivo de la carpeta de una partida guardada, toda la partida cuenta como ilegible hasta el próximo inicio.</li>
+<li>Si una partida no se puede leer o escribir, muchas veces todavía no verás ningún aviso. El registro anota las partidas que no se pueden leer.</li>
+<li>Si cierras la ventana o detienes el juego en el iniciador mientras se está guardando, en casos raros podrías perder esa partida guardada. Sal mejor con <strong>Esc</strong> y <strong>Salir</strong>, o en el mando con <strong>L3 + R3</strong> y <strong>Salir del juego</strong>: así el juego espera hasta 12 segundos a que termine de guardar.</li>
+<li>Algunos archivos pequeños fuera de las partidas guardadas todavía no están protegidos, como la lista de los modos que ya abriste. Si Windows no puede leerlos, es posible que el juego los empiece de nuevo.</li>
+<li>Si March to October no puede escribir su partida, el juego pregunta <strong>Save Progress &amp; Exit</strong> o <strong>Delete Files</strong>. No elijas <strong>Delete Files</strong>. Cierra el otro programa y vuelve a elegir <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines no puede abrirse, por ejemplo sin la actualización 1.21 o con un mod que reemplaza los menús del juego, el motivo aparece bajo el título "NETWORK ERROR" del propio juego. No tiene nada que ver con tu red.</li>
+<li>Si la descarga de las imágenes de las cartas especiales se interrumpe, el iniciador muestra "Falló la conexión". Tus cartas siguen ahí. Pulsa <strong>Descargar cartas especiales</strong> más tarde para obtener las imágenes que faltan.</li>
+<li>Dos episodios de cada historia no tienen video propio. Se marcan como vistos en cuanto los abres.</li>
+<li>Todavía no hemos jugado un partido en línea entre dos PC con esta versión.</li>
+<li>El jugador que acepta el desafío ve un resumen en blanco después del partido si alguien abandona. El resultado se guarda correctamente.</li>
+<li>Los desafíos de Diamond Dynasty no tienen un botón <strong>Decline</strong> (rechazar). Pulsa <strong>Círculo</strong> para salir.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<p>En el iniciador, en el canal <strong>Beta</strong>, abre las actualizaciones del juego: <strong>MLB The Show 23 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.3.1-beta.9</strong> y <strong>Actualizar archivos del juego</strong>. Las partidas guardadas, el progreso de Diamond Dynasty, los ajustes y las cartas importadas se conservan.</p>
+<p>Para añadir la actualización 1.21, para Storylines y las imágenes originales de los Showdowns, vuelve a abrir <strong>Configurar</strong> en el iniciador y elige tu <strong>Actualización 1.21</strong>.</p>
+<p>Necesitas tu propia copia del juego. Este proyecto no está afiliado a Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo.</p>
