@@ -310,7 +310,13 @@ class ReleaseTranslationTests(unittest.TestCase):
         self.assertIn("ChronoRixun/show23-pc-launcher v0.2.0", output.getvalue())
         self.assertNotIn("ChronoRixun/show26-pc v0.1.2", output.getvalue())
 
-    def test_hash_tables_are_byte_identical(self):
+    def test_hash_tables_are_identical(self):
+        # Every table row with a SHA-256 has to be there, in the same order, with the same hash and the same numbers (version, size).
+        # Headings and other tables may be translated.
+        def hash_rows(page):
+            rows = re.findall(r"<tr\b.*?</tr>", "".join(re.findall(r"<table\b.*?</table>", page, re.S)), re.S)
+            return [re.findall(r"[0-9a-f]{64}|\d+", re.sub(r"<[^>]+>", " ", row)) for row in rows if re.search(r"\b[0-9a-f]{64}\b", row)]
+
         # Compare the actual translations with their English bodies when a cache is present.
         # A fresh checkout only has the fixture, so also exercise the rendering path below.
         for source in build.load_config(CONFIG)["sources"]:
@@ -320,9 +326,7 @@ class ReleaseTranslationTests(unittest.TestCase):
             for raw in json.loads(cache.read_text(encoding="utf-8")):
                 path = ROOT / "translations/es" / cache.stem / (raw["tag_name"] + ".html")
                 if path.is_file():
-                    tables = re.compile(rb"<table\b.*?</table>", re.S)
-                    self.assertEqual(tables.findall((raw["body_html"] or "").encode()),
-                                     tables.findall(path.read_bytes()), path)
+                    self.assertEqual(hash_rows(raw["body_html"] or ""), hash_rows(path.read_text(encoding="utf-8")), path)
 
         cache = self.root / "cache"
         shutil.copytree(FIXTURE_CACHE, cache)
