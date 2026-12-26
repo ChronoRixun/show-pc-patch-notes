@@ -1,0 +1,100 @@
+<p>MLB The Show 26 0.1.18-beta.7 para Windows ejecuta tu propia copia de PS5 (<code>PPSA30630</code>, actualización <code>01.018.000</code>). La descarga no contiene ningún archivo del juego.</p>
+<p><strong>Esta es una beta.</strong> Solo está disponible en el canal Beta del iniciador. La versión Estable es la 0.1.16.</p>
+<p><strong>Primero actualiza el iniciador a la versión 1.9.16-beta.7.</strong> Actualiza el iniciador antes de iniciar esta beta por primera vez. Los iniciadores anteriores no conocen las copias adicionales de tus partidas que guarda esta beta. En el iniciador, abre <strong>Ajustes</strong>, ve a <strong>Actualizaciones</strong> y pon <strong>Canal de actualización</strong> en <strong>Beta</strong>. Después elige <strong>Actualizar</strong> y, cuando termine la descarga, <strong>Reiniciar ahora</strong>. Los juegos que estén en <strong>Igual que el iniciador</strong> también ofrecerán entonces sus betas. Si no lo quieres para un juego, abre los <strong>Ajustes</strong> de ese juego, ve a <strong>Actualizaciones</strong> y elige <strong>Estable</strong>.</p>
+<ul>
+<li><strong>Para obtenerla:</strong> abre MLB The Show 26 &gt; Ajustes &gt; Actualizaciones y elige Beta, o «Igual que el iniciador» si el propio iniciador está en el canal Beta. Después de actualizar, juega como siempre.</li>
+<li><strong>Para salir de la beta:</strong> si eliges Estable, conservas la 0.1.18-beta.7 hasta que haya una versión Estable más reciente. Para volver a la versión que tenías antes, usa <strong>Restaurar el paquete anterior</strong> en el mismo lugar mientras esté disponible.</li>
+</ul>
+<p><strong>El primer inicio después de actualizar tarda más,</strong> porque los gráficos se preparan de nuevo para la versión nueva. Después es tan rápido como antes.</p>
+<p>Esta es una actualización pequeña sobre una sola cosa: tus partidas guardadas.</p>
+<h2>Nuevo: un guardado fallido ya no te cuesta la carrera</h2>
+<p>Cuando el juego guarda encima de una partida antigua, primero borra partes de la antigua y solo después escribe la nueva. Si algo sale mal a mitad de camino, por ejemplo porque la unidad falla u otro programa está usando el archivo, el juego borra también el resto y muestra <strong>«Cannot load the saved data because it is corrupted.»</strong> Hasta ahora, la partida se perdía en ese momento.</p>
+<ul>
+<li><strong>Se conserva la versión anterior.</strong> Antes de que el juego cambie una partida, se aparta una copia de la última versión completa. Si el guardado falla o se interrumpe, esa versión vuelve la próxima vez que inicies el juego. Pierdes el progreso desde ese guardado, no la carrera entera.</li>
+<li><strong>Una partida que otro programa está usando se queda como está.</strong> El juego no puede cambiarla ni borrarla hasta que quede libre. Después puedes volver a guardar sin más.</li>
+<li><strong>Una partida que no se puede leer no aparece en la lista del juego,</strong> para que nada se escriba encima. Sigue estando ahí.</li>
+<li><strong>Las partidas que borras tú siguen borradas.</strong> La última versión de las tres más recientes se aparta, por si fue un error.</li>
+</ul>
+<p>Lo hemos probado con una carrera de Road to the Show: 20 veces se bloqueó el guardado o se cerró el juego a la fuerza mientras guardaba. No se perdió ninguna carrera. También lo probamos con una Franquicia: una vez bloqueada y una vez cerrando el juego a la fuerza, y también volvió. Las demás partidas están protegidas igual, pero todavía no las hemos probado. Diamond Dynasty no está incluido: su progreso se guarda en un archivo aparte que esta beta no protege.</p>
+<h2>Nuevo: el juego te dice la verdad</h2>
+<p>En estos dos casos el propio juego dice algo falso o no dice nada. Ahora aparece un cuadro nuestro sobre la imagen. Pulsa el botón de confirmar para cerrarlo.</p>
+<ul>
+<li><strong>«Tu carrera no se guardó»</strong> (o «Tu franquicia…»)<strong>:</strong> otro programa está usando el archivo. El juego dice que la partida está dañada. No lo está. Tu última partida guardada se conserva; vuelve a guardar en un momento.</li>
+<li><strong>«Falta una partida guardada»:</strong> otro programa está usando una de tus partidas y el juego abre la siguiente, que puede ser más antigua. Vuelve al menú principal e inténtalo de nuevo en un momento.</li>
+</ul>
+<p>Los cuadros aparecen en español si la región de tu Windows es un país de habla hispana; si no, en inglés.</p>
+<p><strong>El iniciador todavía no te muestra cuándo se ha recuperado una partida.</strong> Eso llegará en una versión posterior. Hasta entonces:</p>
+<ul>
+<li><strong>Las versiones conservadas</strong> están en la carpeta del iniciador, en <code>show-pc\data\games\show26\run\_sd\kept</code>. No cambies nada ahí.</li>
+<li><strong>Lo que ha pasado</strong> está en el registro del juego. En el iniciador, elige Support &gt; Save logs y busca en <code>a-game.log</code> las líneas que empiezan por <code>[saves]</code>, por ejemplo «restored».</li>
+</ul>
+<p><strong>Lo que no puede hacer:</strong> no recupera partidas perdidas antes de esta versión y no ayuda si falla la unidad entera. No hemos probado un corte de luz real. Una copia de tus partidas en otra unidad sigue siendo lo más seguro.</p>
+<h2>Corregido: una actualización podía quedar sin confirmar al jugar en línea</h2>
+<p>Después de una actualización, el iniciador espera una señal de que el juego funciona. En línea, un mensaje sobre el Live Roster podía ocultar esa señal hasta que entrabas en un modo. Ahora basta con el menú principal.</p>
+<h2>Descargas</h2>
+<ul>
+<li><strong>El iniciador 1.4.0 o posterior</strong> usa <code>set.json</code> y solo descarga los componentes que necesita. Desde la 0.1.18-beta.6 son aproximadamente 188 MB.</li>
+<li><strong>Las versiones 1.2.1–1.3.x del iniciador y las instalaciones manuales</strong> usan <code>show26-pc-0.1.18-beta.7.zip</code> con <code>show26-set.json</code>.</li>
+<li><strong>El código fuente</strong> está disponible en <code>show26-source-0.1.18-beta.7.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>cf39be5a1f6cbd329291db9efa38cedc3b5789def4d0b53113e1a311b4d70682</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.7.zip</code></td>
+<td align="right">530,011,395</td>
+<td><code>65299c9d99b4589a8f399bfe0519c094c0835107b5c1ad0250661b0362df246c</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.7.zip</code></td>
+<td align="right">187,615,305</td>
+<td><code>d2b499dd25d0720085d69b87b5b4a6f38af1cfbc4a8f6871d4f930eee8bb68f5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>91a8a5983462efbfb2848c5c23dae5b4c61e0b5f611d93a7e252953680310369</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.7.zip</code></td>
+<td align="right">321,211,065</td>
+<td><code>4c1a296732ed0449cfb08d545852e4f7cc6b6979d5079a1be2717758c5717ba5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.7.zip</code></td>
+<td align="right">882,518</td>
+<td><code>fb931dcb00412779c4b3caf2cc64fea47888e32f1ed62ad268183b2643fe3647</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limitaciones conocidas</h2>
+<ul>
+<li>Las limitaciones conocidas de la 0.1.18-beta.6 siguen vigentes.</li>
+</ul>
+<p>Ayuda y noticias en <a href="https://discord.gg/uJ729Q9TYJ">The Show PC Community Discord</a>.</p>
