@@ -222,10 +222,10 @@ class I18nTests(unittest.TestCase):
     def test_start_page_uses_launcher_labels(self):
         # Labels as the launcher's own UI shows them (show-pc-launcher i18n.js).
         tables = build.load_i18n(I18N, LANGS)
-        expected = {"es": ("Configurar", "Ajustes > Actualizaciones"),
-                    "fr": ("Configurer", "Paramètres > Mises à jour"),
-                    "ru": ("«Настроить»", "«Настройки > Обновления»"),
-                    "ko": ("(Set up)", "(Settings > Updates)")}
+        expected = {"es": ("Configurar", "Gestionar actualizaciones"),
+                    "fr": ("Configurer", "Gérer les mises à jour"),
+                    "ru": ("«Настроить»", "Управление обновлениями"),
+                    "ko": ("(Set up)", "Manage updates")}
         for lang, (setup, updates) in expected.items():
             self.assertIn(setup, tables[lang].raw("start_step2_body"), lang)
             self.assertIn(updates, tables[lang].raw("start_step4_body"), lang)
