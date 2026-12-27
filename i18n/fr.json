@@ -99,7 +99,7 @@
   "start_step3_title": "Utilisez votre propre copie",
   "start_step3_body": "Il vous faut votre propre copie du jeu. Ce projet ne fournit jamais de fichiers de jeu.",
   "start_step4_title": "Recevez les mises à jour",
-  "start_step4_body": "Les mises à jour arrivent dans le lanceur, sous Paramètres > Mises à jour. Chaque jeu a son propre canal : Stable ou Bêta.",
+  "start_step4_body": "Les mises à jour se trouvent sur la page de chaque jeu dans le lanceur : choisissez Gérer les mises à jour. Chaque jeu a son propre canal : Stable ou Bêta.",
   "start_step5_title": "Questions et bugs",
   "start_step5_body": "Pour vos questions et vos signalements de bugs, rendez-vous sur le {discord}.",
   "start_channels_note": "Sur ce site, Bêta désigne les versions publiées sur GitHub en préversion (pre-release). Toutes les autres sont stables.",

@@ -99,7 +99,7 @@
   "start_step3_title": "본인 소유의 게임이 필요합니다",
   "start_step3_body": "게임은 직접 가지고 있어야 합니다. 이 프로젝트는 게임 파일을 절대 제공하지 않습니다.",
   "start_step4_title": "업데이트 받기",
-  "start_step4_body": "업데이트는 런처의 설정 > 업데이트(Settings > Updates)에서 받을 수 있습니다. 게임마다 안정(Stable) 또는 베타(Beta) 채널을 따로 고를 수 있습니다.",
+  "start_step4_body": "업데이트는 런처의 각 게임 페이지에 있는 Manage updates에서 받을 수 있습니다. 게임마다 안정(Stable) 또는 베타(Beta) 채널을 따로 고를 수 있습니다.",
   "start_step5_title": "질문과 버그 신고",
   "start_step5_body": "질문이나 버그 신고는 {discord}에 남겨 주세요.",
   "start_channels_note": "이 사이트에서 '베타'는 GitHub에 프리릴리스(pre-release)로 게시된 버전을 뜻합니다. 나머지는 모두 안정 버전입니다.",

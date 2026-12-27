@@ -99,7 +99,7 @@
   "start_step3_title": "Use your own copy",
   "start_step3_body": "You need your own copy of the game. This project never provides game files.",
   "start_step4_title": "Get updates",
-  "start_step4_body": "Updates arrive in the launcher under Settings > Updates. Each game has its own channel: Stable or Beta.",
+  "start_step4_body": "Updates are on each game's page in the launcher: choose Manage updates. Each game has its own channel: Stable or Beta.",
   "start_step5_title": "Questions and bug reports",
   "start_step5_body": "Questions and bug reports go to the {discord}.",
   "start_channels_note": "On this site, Beta marks releases published as pre-releases on GitHub. All other releases are Stable.",

@@ -99,7 +99,7 @@
   "start_step3_title": "Usa tu propia copia",
   "start_step3_body": "Necesitas tu propia copia del juego. Este proyecto nunca proporciona archivos de juegos.",
   "start_step4_title": "Recibe las actualizaciones",
-  "start_step4_body": "Las actualizaciones llegan al iniciador, en Ajustes > Actualizaciones. Cada juego tiene su propio canal: Estable o Beta.",
+  "start_step4_body": "Las actualizaciones están en la página de cada juego en el iniciador: elige Gestionar actualizaciones. Cada juego tiene su propio canal: Estable o Beta.",
   "start_step5_title": "Preguntas y errores",
   "start_step5_body": "Para preguntas e informes de errores, visita el {discord}.",
   "start_channels_note": "En este sitio, Beta indica las versiones publicadas en GitHub como versión preliminar (pre-release). Las demás son estables.",
