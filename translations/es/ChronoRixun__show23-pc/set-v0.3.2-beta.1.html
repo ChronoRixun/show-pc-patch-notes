@@ -1,0 +1,41 @@
+<p>Actualización beta 0.3.2-beta.1 de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">iniciador show-pc</a> (1.9.11 o más reciente).</p>
+<h2>Novedades</h2>
+<p>Una actualización pequeña: el mismo motor del juego que la nueva versión estable 0.3.1, con <strong>Jugar en línea</strong> como hasta ahora. Si estás en el canal Beta, instálala, por favor.</p>
+<ul>
+<li><strong>March to October: activar y desactivar Jugar en línea.</strong> Si solo tienes campañas empezadas con el mismo ajuste de <strong>Jugar en línea</strong>, el juego ya no declara una campaña sin derecho al XP adicional cuando lo cambias. Lo mismo vale para jugar sin red y para las campañas que traes de la versión estable.</li>
+<li><strong>Una partida que solo estuvo bloqueada un momento al cargar se puede volver a guardar.</strong> En la 0.3.1-beta.8 y la beta.9, en un caso raro, el juego podía cargar tu partida completa, pero después ya no guardarla hasta que lo reiniciabas, sin avisarte.</li>
+</ul>
+<h2>Probado</h2>
+<p>En dos PC, con una RTX 5070 y una RTX 5060 Ti, siempre con copias de las partidas:</p>
+<ul>
+<li>Campañas de March to October empezadas en la versión estable y en una Beta, con <strong>Jugar en línea</strong> activado y desactivado, cinco inicios en un PC: todas se abrieron sin el mensaje sobre el XP adicional y se pudieron guardar.</li>
+<li>Una campaña que otro programa tenía bloqueada mientras se cargaba, en los dos PC: cuando se quitó el bloqueo, el juego la cargó y la guardó correctamente.</li>
+<li>Un partido completo de nueve entradas, computadora contra computadora, con este motor, pero sin juego en línea: sin fallos, y todas las demás partidas guardadas quedaron iguales.</li>
+<li>El iniciador (1.9.15 y 1.9.16-beta.8) actualizó la 0.3.1-beta.9 y la estable 0.3.0 a estos archivos y conservó todas las partidas guardadas, una campaña de March to October, el progreso de Diamond Dynasty, las imágenes de las cartas, los ajustes y un mod. Desde la beta.9, Jugar en línea siguió activado.</li>
+<li>Diamond Dynasty con un equipo ya creado, con exactamente estos archivos: el equipo, los Stubs, la plantilla y las cartas quedaron iguales.</li>
+</ul>
+<p>Todavía no hemos jugado un partido en línea con esta versión. Algunas de las mejoras para guardados bloqueados o fallidos solo pudimos probarlas en nuestros propios programas de prueba.</p>
+<h2>Problemas conocidos</h2>
+<ul>
+<li><strong>March to October con una campaña de la versión estable y otra de una Beta:</strong> cada una sigue teniendo derecho al XP adicional solo con el ajuste de <strong>Jugar en línea</strong> con el que se empezó. No pudimos resolverlo de forma segura.</li>
+<li><strong>Las puertas de recompensa de March to October todavía no pagan nada en Diamond Dynasty.</strong> El juego comunica lo que ganaste allí, pero nuestro servidor local aún no lo suma. No es nuevo, y estamos trabajando en ello.</li>
+<li>Una campaña que ya muestra el mensaje "can not be authenticated by this console" (esta consola no puede autenticarla) lo conserva. La campaña en sí está bien.</li>
+<li>Si copias tus partidas guardadas de esta versión a una instalación con una Beta anterior, desactiva allí <strong>Jugar en línea</strong> antes de abrir una campaña de March to October.</li>
+<li>Si falta un archivo de un mod, no se usa ninguno de tus mods. Vuelve a instalar ese mod o desactívalo.</li>
+<li>Si se va la luz, el PC se bloquea o el disco está lleno justo mientras se escribe una partida, también se puede perder la partida anterior. Estamos trabajando en ello. Hasta entonces, guarda una copia de las partidas que te importen.</li>
+<li>Si otro programa bloquea durante más de un segundo, aproximadamente, cualquier archivo de la carpeta de una partida guardada, toda la partida cuenta como ilegible hasta el próximo inicio.</li>
+<li>Si una partida no se puede leer o escribir, muchas veces todavía no verás ningún aviso. El registro anota las partidas que no se pueden leer.</li>
+<li>Si cierras la ventana o detienes el juego en el iniciador mientras se está guardando, en casos raros podrías perder esa partida guardada. Sal mejor con <strong>Esc</strong> y <strong>Salir</strong>, o en el mando con <strong>L3 + R3</strong> y <strong>Salir del juego</strong>: así el juego espera hasta 12 segundos a que termine de guardar.</li>
+<li>Algunos archivos pequeños fuera de las partidas guardadas todavía no están protegidos, como la lista de los modos que ya abriste. Si Windows no puede leerlos, es posible que el juego los empiece de nuevo.</li>
+<li>Si March to October no puede escribir su partida, el juego pregunta <strong>Save Progress &amp; Exit</strong> o <strong>Delete Files</strong>. No elijas <strong>Delete Files</strong>. Cierra el otro programa y vuelve a elegir <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines no puede abrirse, por ejemplo sin la actualización 1.21 o con un mod que reemplaza los menús del juego, el motivo aparece bajo el título "NETWORK ERROR" del propio juego. No tiene nada que ver con tu red.</li>
+<li>Si la descarga de las imágenes de las cartas especiales se interrumpe, el iniciador muestra "Falló la conexión". Tus cartas siguen ahí. Pulsa <strong>Descargar cartas especiales</strong> más tarde para obtener las imágenes que faltan.</li>
+<li>Dos episodios de cada historia no tienen video propio. Se marcan como vistos en cuanto los abres.</li>
+<li>El jugador que acepta el desafío ve un resumen en blanco después del partido si alguien abandona. El resultado se guarda correctamente.</li>
+<li>Los desafíos de Diamond Dynasty no tienen un botón <strong>Decline</strong> (rechazar). Pulsa <strong>Círculo</strong> para salir.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<p>En el iniciador, en el canal <strong>Beta</strong>, abre las actualizaciones del juego: <strong>MLB The Show 23 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.3.2-beta.1</strong> y <strong>Actualizar archivos del juego</strong>. Las partidas guardadas, el progreso de Diamond Dynasty, los ajustes y las cartas importadas se conservan.</p>
+<p>Si vienes de la versión estable, <strong>Jugar en línea</strong> queda activado después de la actualización. Puedes desactivarlo en la página del juego en el iniciador.</p>
+<p>Para añadir la actualización 1.21, para Storylines y las imágenes originales de los Showdowns, vuelve a abrir <strong>Configurar</strong> en el iniciador y elige tu <strong>Actualización 1.21</strong>.</p>
+<p>Necesitas tu propia copia del juego. Este proyecto no está afiliado a Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo.</p>
