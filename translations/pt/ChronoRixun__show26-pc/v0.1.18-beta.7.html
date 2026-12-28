@@ -1,0 +1,100 @@
+<p>MLB The Show 26 0.1.18-beta.7 para Windows roda sua própria cópia de PS5 (<code>PPSA30630</code>, atualização <code>01.018.000</code>). O download não contém nenhum arquivo do jogo.</p>
+<p><strong>Esta é uma versão beta.</strong> Ela só está disponível no canal Beta do launcher. No canal Stable, é a 0.1.16.</p>
+<p><strong>Por favor, atualize primeiro o launcher para a 1.9.16-beta.7.</strong> Atualize o launcher antes de iniciar esta beta pela primeira vez. Versões anteriores do launcher não reconhecem as cópias extras dos seus saves que esta beta mantém. No launcher, abra <strong>Settings</strong>, vá até <strong>Updates</strong> e defina <strong>Update channel</strong> como <strong>Beta</strong>. Depois escolha <strong>Update</strong> e, quando o download terminar, <strong>Restart now</strong>. Os jogos configurados com <strong>Same as the launcher</strong> também vão oferecer suas betas. Se você não quiser isso para algum jogo, abra <strong>Settings</strong> desse jogo, vá até <strong>Updates</strong> e escolha <strong>Stable</strong>.</p>
+<ul>
+<li><strong>Como obter a versão beta:</strong> abra MLB The Show 26 &gt; Settings &gt; Updates e escolha Beta ou “Same as the launcher” se o próprio launcher estiver no canal Beta. Depois de atualizar, é só jogar como de costume.</li>
+<li><strong>Como sair da versão beta:</strong> se você escolher Stable, continua na 0.1.18-beta.7 até sair uma versão mais recente no canal Stable. Para voltar à versão que você tinha antes, use <strong>Restore previous package</strong> no mesmo lugar enquanto a opção estiver disponível.</li>
+</ul>
+<p><strong>A primeira vez que você abre o jogo depois da atualização demora mais,</strong> porque os gráficos são preparados de novo para a nova versão. Depois disso, o jogo abre tão rápido quanto antes.</p>
+<p>Esta pequena atualização é só sobre os seus saves.</p>
+<h2>Novidade. Uma falha ao salvar já não custa sua carreira</h2>
+<p>Quando o jogo grava por cima de um save antigo, primeiro apaga partes do save antigo e só depois grava o novo. Se algo der errado no meio, por exemplo por uma falha na unidade ou porque outro programa está usando o arquivo, o jogo apaga o resto também e diz <strong>“Cannot load the saved data because it is corrupted.”</strong> Até agora, o save sumia depois disso.</p>
+<ul>
+<li><strong>A versão anterior fica guardada.</strong> Antes de o jogo alterar um save, uma cópia da última versão completa fica separada. Se a gravação falhar ou for interrompida, essa versão volta na próxima vez que você abrir o jogo. Você perde o progresso desde aquele save, sem perder a carreira inteira.</li>
+<li><strong>Um save que outro programa está usando fica como está.</strong> O jogo não pode alterar nem apagar esse save até ele ficar livre de novo. Aí é só salvar outra vez.</li>
+<li><strong>Um save que não pode ser lido fica fora da lista do jogo,</strong> para que nada seja gravado por cima dele. Ele ainda está lá.</li>
+<li><strong>Os saves que você mesmo apaga continuam apagados.</strong> O jogo guarda a versão mais recente dos três últimos que você apagou, caso tenha sido por engano.</li>
+</ul>
+<p>Testamos com uma carreira de Road to the Show. Em 20 tentativas, a gravação foi bloqueada ou o jogo foi fechado à força enquanto salvava. Nenhuma carreira foi perdida. Também testamos com uma Franchise. Uma vez bloqueamos a gravação e outra vez fechamos o jogo à força. Ela voltou também. Os outros saves têm a mesma proteção, mas ainda não testamos esses casos. Diamond Dynasty fica de fora. O progresso é guardado em um arquivo separado que esta beta não protege.</p>
+<h2>Novidade. O jogo avisa o que aconteceu de verdade</h2>
+<p>Nestes dois casos, o próprio jogo dá uma informação errada ou não diz nada. Agora aparece uma caixa de mensagem nossa sobre a imagem. Pressione o botão de confirmação para fechar.</p>
+<ul>
+<li><strong>“Your career was not saved”</strong> (ou “Your franchise …”)<strong>:</strong> outro programa está usando o arquivo. O jogo diz que seu save está corrompido, mas ele está em ordem. Seu último save fica guardado. Tente salvar de novo daqui a pouco.</li>
+<li><strong>“A save is missing here”:</strong> outro programa está usando um dos seus saves. Por isso, o jogo abre o próximo, que pode ser mais antigo. Volte ao menu principal e tente de novo daqui a pouco.</li>
+</ul>
+<p>As caixas aparecem em inglês ou em espanhol se o Windows estiver configurado para uma região de língua espanhola.</p>
+<p><strong>O launcher ainda não mostra quando um save foi recuperado.</strong> Isso vem em uma versão futura. Até lá:</p>
+<ul>
+<li><strong>As versões guardadas</strong> ficam na pasta do launcher, em <code>show-pc\data\games\show26\run\_sd\kept</code>. Por favor, não altere nada ali.</li>
+<li><strong>O que aconteceu</strong> está no log do jogo. No launcher, escolha Support &gt; Save logs for support e procure em <code>a-game.log</code> as linhas que começam com <code>[saves]</code>, como “restored”.</li>
+</ul>
+<p><strong>Limites dessa proteção.</strong> Ela não recupera saves perdidos antes desta versão e não ajuda se a unidade inteira falhar. Ainda não testamos uma queda de energia de verdade. A melhor proteção continua sendo uma cópia dos seus saves em outra unidade.</p>
+<h2>Correção de uma atualização que podia ficar sem confirmação no jogo online</h2>
+<p>Depois de uma atualização, o launcher espera um sinal de que o jogo está rodando. No jogo online, uma mensagem sobre Live Roster podia esconder esse sinal até você entrar em um modo. Agora basta chegar ao menu principal.</p>
+<h2>Downloads</h2>
+<ul>
+<li><strong>O launcher 1.4.0 ou posterior</strong> usa <code>set.json</code> e baixa só os componentes necessários. A partir da 0.1.18-beta.6, são cerca de 188 MB.</li>
+<li><strong>O launcher 1.2.1–1.3.x e as instalações manuais</strong> usam <code>show26-pc-0.1.18-beta.7.zip</code> com <code>show26-set.json</code>.</li>
+<li><strong>Código-fonte</strong> está disponível em <code>show26-source-0.1.18-beta.7.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>cf39be5a1f6cbd329291db9efa38cedc3b5789def4d0b53113e1a311b4d70682</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.7.zip</code></td>
+<td align="right">530,011,395</td>
+<td><code>65299c9d99b4589a8f399bfe0519c094c0835107b5c1ad0250661b0362df246c</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.7.zip</code></td>
+<td align="right">187,615,305</td>
+<td><code>d2b499dd25d0720085d69b87b5b4a6f38af1cfbc4a8f6871d4f930eee8bb68f5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>91a8a5983462efbfb2848c5c23dae5b4c61e0b5f611d93a7e252953680310369</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.7.zip</code></td>
+<td align="right">321,211,065</td>
+<td><code>4c1a296732ed0449cfb08d545852e4f7cc6b6979d5079a1be2717758c5717ba5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.7.zip</code></td>
+<td align="right">882,518</td>
+<td><code>fb931dcb00412779c4b3caf2cc64fea47888e32f1ed62ad268183b2643fe3647</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limitações conhecidas</h2>
+<ul>
+<li>As limitações conhecidas da versão 0.1.18-beta.6 ainda se aplicam.</li>
+</ul>
+<p>Ajuda e novidades no <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord da comunidade The Show PC</a></p>

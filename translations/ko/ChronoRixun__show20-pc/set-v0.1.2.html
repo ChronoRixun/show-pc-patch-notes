@@ -1,0 +1,42 @@
+<p><strong>MLB The Show 20</strong> 엔진과 로컬 서버입니다. <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>에서 사용합니다. 0.1.1 이후 로컬 서버만 변경되었습니다. 이미 0.1.1이 설치된 런처는 새 서버만 다운로드합니다(약 14 MB). 이 세트는 런처 1.5.0 이상이 필요합니다. 먼저 런처를 업데이트하세요. 런처 시작 시 또는 Settings &gt; Updates에서 업데이트할 수 있습니다. 이전 런처에서 이 세트를 확인하면 오류가 표시됩니다.</p>
+<p><strong>새 기능</strong></p>
+<ul>
+<li><strong>Live 능력치(선택 다운로드).</strong> 특별 카드와 별도로 다운로드하면 Internet Archive에 보관된 showzone.gg 페이지를 바탕으로 Live Series 카드 약 460장의 능력치를 2020 시즌 종료 시점의 값으로 업데이트합니다. 약 25분 걸리며 완료 전까지는 게임 파일의 능력치가 유지됩니다. 다음 런처 업데이트(1.6.3)부터 받을 수 있습니다. 그전까지는 런처에서 특별 카드만 다운로드합니다.</li>
+<li><strong>다운로드 개선.</strong> 두 다운로드 모두 한 번에 최대 2페이지씩 가져옵니다. 취소하거나 튕기거나 연결이 끊겨도 정확히 중단된 곳부터 이어서 받습니다. 아카이브에 더 이상 없는 페이지는 건너뛰고 계속 진행합니다. 특별 카드는 이제 30분 대신 약 20분 걸립니다.</li>
+<li>Live 카드의 능력치에 따라 OVR이 바뀌므로 등급 제한이 있는 팩의 카드 구성도 조금 달라집니다(예를 들어 Opening Day Live Diamond).</li>
+<li><strong>수정:</strong> 설치 후 아직 플레이하지 않았더라도 특별 카드 다운로드 시 해당 게임 버전에서 쓸 수 있는 카드를 알려 줍니다.</li>
+</ul>
+<p><strong>알려진 문제</strong></p>
+<ul>
+<li>포수 장비와 일부 글러브가 얼룩덜룩해 보일 수 있습니다.</li>
+<li>초기 설정 시 1.08 업데이트를 기록하지만 아직 적용하지 않습니다. 게임은 01.00으로 실행됩니다.</li>
+<li>01.00에서는 Player Programs에 공통 프로그램 이미지가 표시됩니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다. Internet Archive와 showzone.gg의 이용 약관을 지켜 주세요. 소스는 이 저장소의 <code>server/</code> 및 <code>engine/</code>에 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.0.zip (unchanged)</td>
+<td align="right">61,023,629</td>
+<td><code>957c24ebd510719e86cd15d21a3c83ed097689e53e6005c1ffa68cabf5d9727f</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.2.zip</td>
+<td align="right">13,836,964</td>
+<td><code>870734e05d096ffc206ed618a1a9c0180f7c8cfc5d3fbc7f1cffaf34091e020c</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>외부 소스:</strong> 이번 릴리스의 엔진 패키지에는 GPL, LGPL, BSD 및 Apache 라이선스가 적용되는 MSYS2 패키지의 DLL이 포함됩니다. 이 DLL을 빌드할 때 사용한 소스 패키지는 <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-msys2-20261217">sources-msys2-20261217</a> 릴리스에 있습니다.</p>

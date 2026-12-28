@@ -1,0 +1,83 @@
+<p>MLB The Show 26 0.1.14 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p>Le lanceur propose cette mise à jour sur le canal Stable. Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</p>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.14.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.14.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>239aabac163e55e056c7b8a00344300880d6669e5b085b8c59924fe4b777903d</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.14.zip</code></td>
+<td align="right">528,673,014</td>
+<td><code>3184cbbddd2069fcffec2b50b57cecb3221f1d0340095b85f2aae77dc52c6f56</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.14.zip</code></td>
+<td align="right">186,869,947</td>
+<td><code>c599540c14b0a8c3bd4839486abbf04027a5463e999605dad44c6bd1c058bf11</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.14.zip</code></td>
+<td align="right">836,188</td>
+<td><code>0927c86109504c32c5bf2c8ded32ac3e80b38856fbd7441bc3187d915f0e0aa6</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.14.zip</code></td>
+<td align="right">320,709,568</td>
+<td><code>c18d178398e470e4a6d722bd1e53432176ded01a26c03fe62f21105d2a5556fe</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>4883ac5b48d8fe4c0f247d53d50ce0925ab4dda28bca303f891ec0b7f4066ed3</code></td>
+</tr>
+<tr>
+<td><code>show26-licence-notices-0.1.14.zip</code></td>
+<td align="right">39,157</td>
+<td><code>78602793564365da4745a6d4545a05ab531aaa297105b0d3f2752e251fb1838e</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Nouveautés depuis la version 0.1.13</h2>
+<ul>
+<li><strong>Blocages plus courts juste après le lancer.</strong> Quand le jeu relit des données que la carte graphique vient d’écrire, le moteur attend désormais uniquement la fin de cette opération au lieu de tout terminer d’abord. Lors de nos tests, cela a réduit de moitié environ la principale attente à l’origine du bref blocage au moment où la balle quitte la main. Un blocage peut subsister. Pour désactiver ce changement, définissez <code>KYTY_READBACK_COPY_QUEUE_FIX=0</code>.</li>
+<li><strong>Les images lentes sont consignées.</strong> Pour chaque image qui prend plus de 100 ms, le journal du jeu contient désormais une ligne <code>[kyty-hitch]</code> qui indique la cause de l’attente. Si vous signalez un blocage, joignez le journal du jeu. Définissez <code>KYTY_HITCH_LOG=0</code> pour désactiver cette ligne.</li>
+<li><strong>Ombres allégées sur les cartes graphiques de 6 Go.</strong> Sur les cartes avec 7 Go de mémoire vidéo ou moins, les deux plus grandes cartes d’ombres sont calculées à la moitié de leur taille. Cela économise environ 200 Mo de mémoire vidéo et les ombres sont légèrement plus douces. Désactivez cette fonction avec <code>KYTY_SHADOW_SCALE=0</code> ou activez-la sur les cartes plus grandes avec <code>KYTY_SHADOW_SCALE=2</code>. Le réglage « Ombres allégées (économise la mémoire vidéo) » du lanceur (1.9.0+) contrôle cette fonction. Auto l’active pour les cartes de 7 Go ou moins. Le journal du jeu indique le choix sur une ligne <code>[kyty-shadow]</code>.</li>
+<li><strong>Moins de mémoire vidéo en réserve sur les cartes de 6 Go.</strong> Sur ces cartes, le jeu garde désormais moins de mémoire vidéo inutilisée en réserve pour la réutiliser. Il reste donc plus de place pour le jeu lui-même.</li>
+<li><strong>Image plus nette à basse résolution de rendu.</strong> En 720p, 900p et 1080p, le jeu utilise désormais FSR 1 pour améliorer la netteté de l’image agrandie. Elle est nettement plus précise et nous n’avons mesuré aucune baisse du nombre d’images par seconde sur nos PC de test. Le réglage préserve l’aspect lisse de l’herbe et de la terre. Pour le désactiver, définissez <code>ANYPS5_UPSCALE=none</code> avant de lancer le jeu. Pour régler son intensité, définissez <code>ANYPS5_FSR_SHARPNESS</code> (0.0 = maximum, 0.5 par défaut). Le journal du jeu indique le mode actif sur une ligne <code>[present] upscale:</code>. Le rendu à pleine résolution reste identique.</li>
+</ul>
+<p>La section Controls du README explique comment réaffecter les boutons de la manette et les touches du clavier avec <code>anyps5-input.ini</code>. Le README explique aussi comment préparer les shaders à l’avance si vous le souhaitez. Si la préparation s’arrête aux premiers écrans de configuration d’une nouvelle sauvegarde, passez ces écrans une fois dans le jeu, puis réessayez.</p>
+<h2>Limites connues</h2>
+<ul>
+<li><strong>Les cartes graphiques de 6 Go</strong> peuvent encore ralentir sur le terrain, surtout si d’autres applications utilisent la mémoire vidéo. Essayez la résolution de rendu 720p et évaluez les performances après le premier match, une fois le cache graphique créé.</li>
+<li><strong>Saccades à la première utilisation et rendu des cheveux.</strong> La traduction des shaders en arrière-plan et l’autre option de rendu des cheveux sont expérimentales et désactivées par défaut. La traduction en arrière-plan peut masquer brièvement certaines parties d’une scène. L’option pour les cheveux peut provoquer une pause à la première utilisation d’un nouveau shader.</li>
+<li>Les boutons de collection Inning Boss du parcours XP sont toujours indisponibles. Les packs gagnés sur le parcours XP vont dans votre inventaire même si le panneau Rewards ne les affiche pas.</li>
+<li>Le multijoueur sur Internet et le Marketplace sont indisponibles.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>
+<p>Les licences et les crédits figurent dans <code>README.md</code> et <code>licenses/</code>. Le code source du moteur et celui de FFmpeg se trouvent dans le ZIP du code source et dans le ZIP complet.</p>
+<p><strong>Mentions de licence (ajoutées le 2026-12-18).</strong> <code>show26-licence-notices-0.1.14.zip</code> ajoute huit fichiers de mentions qui auraient dû figurer dans les paquets de la version 0.1.14 : le récapitulatif des composants tiers, les mentions originales OpenSSL et SSLeay pour LibreSSL, la mention Independent JPEG Group, les textes de licence de Vulkan-Headers et les mentions GPLv2 et des pilotes de polices de FreeType. Ces mentions concernent les mêmes composants déjà fournis avec la version 0.1.14. Rien ne change dans le jeu. Pour les conserver avec votre installation, extrayez le ZIP dans le dossier qui contient <code>licenses</code>.</p>

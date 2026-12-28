@@ -1,0 +1,82 @@
+<p>MLB The Show 26 0.1.18-beta.3 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. La version Stable est la 0.1.16.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Bêta (ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta). Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+<li><strong>Pour quitter la bêta :</strong> si vous choisissez Stable, vous gardez la version 0.1.18-beta.3 jusqu’à la sortie d’une version Stable plus récente. Pour retrouver votre version précédente, utilisez <strong>Restaurer le paquet précédent</strong> dans Paramètres &gt; Mises à jour tant que l’option est proposée.</li>
+</ul>
+<h2>Correction d’un plantage au chargement d’un stade</h2>
+<p>Sur notre PC de test avec une carte graphique de 8 Go, le pilote graphique se réinitialisait parfois au chargement d’un stade et le jeu se fermait. Cette bêta corrige l’erreur que nous avons trouvée. Le jeu pouvait libérer la mémoire vidéo un instant trop tôt, alors qu’il en avait encore besoin.</p>
+<ul>
+<li>Sur ce PC, le jeu a planté ainsi six fois en une matinée de tests. Avec cette version, les 47 lancements de test ont tous chargé le stade sans plantage.</li>
+<li>Nous avons vu ce plantage uniquement sur ce PC. Les cartes graphiques de 8 Go de mémoire ou moins sont les plus susceptibles de le rencontrer.</li>
+<li>Si votre jeu se ferme encore au chargement d’un stade, envoyez-nous vos journaux sur Discord. Il peut y avoir d’autres causes.</li>
+<li>Au chargement d’un stade, le jeu a désormais besoin de moins de mémoire vidéo au maximum. Nous n’avons pas encore pu le tester sur une vraie carte de 6 Go.</li>
+<li>Rien d’autre n’a changé depuis la version 0.1.18-beta.2.</li>
+</ul>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires. Si vous venez de la version 0.1.18-beta.2, cela représente environ 188 Mo, car la partie graphique du paquet est nouvelle.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.18-beta.3.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.18-beta.3.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>8e26231d87d08ed0ea7631128778c1d8d24a9dd7437e5360c4884c4c3a9936d9</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.3.zip</code></td>
+<td align="right">529,705,114</td>
+<td><code>087fd14cf64fbef78c7e165ca65a2deadca3df4ea577b4751637eaa4daf8b84b</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.3.zip</code></td>
+<td align="right">187,401,283</td>
+<td><code>8ad4f7bfcefdca83c079a18f9b3715c28932aa77067f276f3af1a53f1f054bfd</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>8f66fa73ead77e3e46d35594a85a15ec3684f7017857ed2abfdeaa90d22f9739</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.3.zip</code></td>
+<td align="right">321,120,635</td>
+<td><code>bd1639302fe7d947845a6ebd9b1af79b08dddef48d654fb9db9fd4d374c0f652</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.3.zip</code></td>
+<td align="right">880,689</td>
+<td><code>2da6033ca916ebf50145f7b33e719f8f15b33596b4e287bb9843f081e8046b22</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limites connues</h2>
+<ul>
+<li>Les limites connues de la version 0.1.18-beta.2 s’appliquent toujours, sauf celle concernant ce plantage.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>

@@ -1,0 +1,53 @@
+<p><strong>International Classic 0.1.4</strong> corrige un écran blanc et un plantage au démarrage avec certains dossiers Show 24 modifiés par des mods. Cette version corrige aussi une erreur dans le code graphique qui pouvait empêcher la carte graphique de répondre.</p>
+<h3>Nouveautés</h3>
+<ul>
+<li><strong>Fichiers de menu modifiés par des mods.</strong> Si un fichier de menu de votre dossier Show 24 était plus court ou plus long que l’original, ou manquait, International Classic 0.1.3 pouvait rester sur un écran blanc ou planter. Une traduction peut provoquer ce problème. La version 0.1.4 utilise toujours les fichiers de menu d’origine qu’elle conserve dans sa propre installation. Vous pouvez donc garder vos mods dans le dossier.</li>
+<li><strong>Graphismes.</strong> Dans de rares cas, le moteur pouvait mal évaluer la taille d’une texture endommagée ou restante et écrire au-delà de la mémoire réservée. La carte graphique pouvait alors cesser de répondre. Le moteur ignore désormais ces textures. Les plantages graphiques peuvent aussi avoir d’autres causes. Continuez à nous les signaler.</li>
+<li><strong>Fermeture plus propre.</strong> Si un fichier nécessaire au jeu est incorrect, International Classic affiche désormais le message et se ferme. Avant, le jeu plantait aussi en se fermant et laissait un fichier de plantage.</li>
+</ul>
+<p>Rien d’autre ne change. Les équipes, les joueurs, les uniformes et les menus sont identiques à ceux de la version 0.1.3.</p>
+<h3>Comment mettre à jour</h3>
+<p>Dans le lanceur, ouvrez <strong>International Classic</strong> et passez à la version 0.1.4. Le premier démarrage recrée les fichiers de l’édition et prend donc un peu plus de temps. Les fichiers d’origine déjà copiés par le lanceur sont réutilisés et vos sauvegardes restent telles quelles. Pour utiliser un dossier Show 24 avec des mods, il faut <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 ou une version ultérieure. Aucun fichier du jeu n’est inclus.</p>
+<h3>Limites connues</h3>
+<p>Cette démo non officielle est destinée à Exhibition hors ligne. À l’écran titre, fermez l’erreur réseau avec <strong>OK</strong>. C’est normal. Les autres modes peuvent encore apparaître dans les menus. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty et le jeu en ligne restent désactivés. Après une belle action, une carte de joueur peut rester à l’écran plusieurs minutes. De fins triangles peuvent aussi apparaître brièvement autour des joueurs. Ces deux problèmes existaient déjà avant la version 0.1.4 et nous travaillons à les corriger. La Colombie affiche le logo des Rockies dans l’animation de présentation du match et la moitié réservée à l’autre équipe peut manquer. Nous travaillons à une correction.</p>
+<p>Les autres modifications de votre dossier Show 24, comme les visages, les stades ou les sons, apparaissent encore dans International Classic. S’il manque des fichiers d’origine, le panneau <strong>Fichiers d’origine</strong> du lanceur vous indique quoi faire. Avec un lanceur antérieur à la version 1.9.15-beta.7, un fichier de menu modifié arrête le jeu avec un message d’erreur général qui ne précise pas le fichier.</p>
+<p>Les panneaux des stades et les commentaires peuvent encore utiliser les noms de la MLB. Certains équipements gardent les couleurs des clubs. Les numéros à l’arrière des casques peuvent être difficiles à lire. Un même portrait générique peut apparaître plusieurs fois. Les joueurs two-way jouent uniquement comme lanceurs. Des réglages comme la durée des manches peuvent se réinitialiser au redémarrage.</p>
+<h3>Fichiers et code source</h3>
+<p>Le <a href="https://github.com/ChronoRixun/show24IC-pc/tree/c3297dc0790141f953c0c302776d7979e664f692">code source de l’édition</a> comprend les modifications apportées au <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">moteur de base</a>. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">Code source du serveur</a>. Les <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">sources tierces et les informations de compilation</a> sont disponibles séparément.</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>5c776fdabd25215a8d6fea9b03303891bf18715a71d7a8dd400d48507f274abd</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>f073514120441f5212c4a2d3a68ef88112920bf8030aaad568c53013d96f1115</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.4.zip</td>
+<td align="right">21,882,913</td>
+<td><code>d82ec075e92c0efaa54046ab4e1d2ddb3e6e10f3aabc58e60a4fb38b6a38d793</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.4.zip</td>
+<td align="right">14,015,213</td>
+<td><code>85b41915253821dd81449081c76a5c6d5fdd293f4c86bbf0b7f16c960c254202</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>Le fichier exécutable du moteur inclus dans le paquet fait 17 660 928 octets. Son SHA-256 est <code>2f1c3733c2e9b84e33d0a9db7e0c2f7bc1f9744f0fda13b43a6576da602b34c9</code>.</p>

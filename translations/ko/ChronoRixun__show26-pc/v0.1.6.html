@@ -1,0 +1,39 @@
+<p>Windows용 MLB The Show 26 0.1.6 <strong>Beta</strong>입니다. 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행하며 Diamond Dynasty용 로컬 서버가 포함됩니다. 게임 파일은 전혀 포함되지 않습니다.</p>
+<p>Beta 버전입니다. Stable 채널은 0.1.5로 유지됩니다. show-pc 런처의 Settings &gt; Updates에서 Show 26의 채널로 <strong>Beta</strong>를 선택하세요.</p>
+<p><strong>다운로드:</strong> <code>show26-pc-0.1.6.zip</code>, 528,016,042바이트<br>
+SHA-256 <code>f9154819d0c2d7b923c3b66c336e40637a6dc580d7260aa4d7fd40e442c929b5</code></p>
+<p><strong>0.1.6의 새로운 기능</strong></p>
+<ul>
+<li><strong>커스텀 유니폼이 제대로 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> 직접 만든 팀의 유니폼이 더 이상 번져 보이지 않습니다. 이전 버전에서 빈 상태로 저장된 유니폼은 다음 실행 때 다시 만들고 기존 복사본은 같은 폴더에 <code>.blank-bak</code> 이름으로 보관합니다. 이 기능을 끄려면 <code>BB_SHOW_UNIFORM_READBACK=0</code> 값을 설정하세요.</li>
+<li><strong>업데이트해도 카드가 유지됩니다.</strong> 0.1.5에서 업데이트하면 카드 목록과 이미지를 가져오므로 다시 다운로드할 필요가 없습니다. 테스트 PC에서는 29분 걸리던 작업이 23초 만에 끝났습니다.</li>
+<li><strong>처음 Diamond Dynasty에 들어갈 때 더 빨라졌습니다.</strong> 로컬 서버가 카드 이미지를 게임 캐시에 바로 넣어 첫 Live Roster 대기 시간이 약 3분에서 약 20초로 줄었습니다.</li>
+<li><strong>Diamond Dynasty 화면이 정식 게임에 더 가까워졌습니다.</strong>
+<ul>
+<li>보유한 게임 파일의 이미지를 사용해 Themed Programs 타일과 Team Affinity 패널을 컬러로 표시합니다.</li>
+<li>WBC 배트 스킨, Spooky 해금 아이템, Field of Dreams 구장과 Pipeline 팩에 이미지가 표시됩니다.</li>
+<li>프로그램 진행표에 XP 아이콘 대신 프로그램 별과 Team Affinity 기호가 표시됩니다.</li>
+<li>Diamond Quest에 실제 확률과 기권 및 이벤트 보너스가 표시되고 퍼크에 엉뚱한 배지가 붙지 않습니다.</li>
+<li>Collections에 처음 들어갈 때부터 그룹이 표시되고 Finest와 G.O.A.T.에 표지 이미지가 나옵니다.</li>
+<li>Play vs CPU 로딩 화면에 양 팀의 로고, 선발투수와 라인업이 표시됩니다.</li>
+</ul>
+</li>
+<li><strong>수정 사항</strong>
+<ul>
+<li>배트 스킨 Choice Pack을 열 때 게임이 멈추던 문제를 수정했습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>팩에 들어 있는 유니폼 아이템에 이미지가 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>게임에서 "Player" 대신 원하는 플레이어 이름을 표시할 수 있습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Play를 누르기 전에 <code>BB_USER_NAME</code> 값을 설정하세요. 문자, 숫자, <code>-</code> 또는 <code>_</code>를 사용해 3~16자로 입력하고 첫 글자는 문자로 시작하세요. 향후 릴리스에서는 런처가 이름을 전달합니다.</li>
+<li>Forever Moonshot 보상에 실제 팩 이미지와 이름이 표시됩니다.</li>
+<li>로컬 서버에서 많은 카드를 불러오는 중이면 Play가 30초 만에 중단되지 않고 계속 기다립니다.</li>
+</ul>
+</li>
+</ul>
+<p><strong>알려진 제한 사항</strong></p>
+<ul>
+<li>Diamond Dynasty 홈 화면에는 아직 정식 게임의 회전식 팩 목록이 없습니다.</li>
+<li>Diamond Quest는 아직 테스트가 충분하지 않습니다. 구장 경기 완료와 Leave Safely는 테스트 항목에 포함되지만 실제 게임에서 끝까지 진행해 보지는 않았습니다.</li>
+<li>아직 일대일 대전과 Marketplace는 지원하지 않습니다.</li>
+<li>게임 자체 박스 스코어에 구단명이 잘못 표시될 수 있습니다. 점수와 보상은 정확합니다.</li>
+<li>PC 1대에서 테스트했습니다. RTX 5070(드라이버 621.40), Ryzen 7 5700X, Windows 11 환경입니다. 다른 그래픽 카드에서의 결과도 알려 주세요.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>ZIP에는 런타임에 해당하는 전체 소스 코드(AnyKyty, GPL-2.0)와 FFmpeg 소스(LGPL-2.1-or-later)가 포함됩니다. 라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다.</p>

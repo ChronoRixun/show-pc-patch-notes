@@ -131,8 +131,8 @@
   "online_step3_title": "Seu nome online",
   "online_step3_body": "Os outros jogadores veem esse nome, que também aparece como seu nome de jogador em Settings (configurações). Comece com uma letra (A–Z) e use de 3 a 16 caracteres entre letras, números, hífens e underlines.",
   "online_step4_title": "O que precisa ser igual para os dois jogadores",
-  "online_step4_body": "Os dois precisam da mesma versão dos arquivos do jogo (o mesmo pacote Beta de Show 24), dos mesmos mods de elenco e da mesma configuração de importação de rostos (Mods → Import faces). Os dois devem ativar ou desativar a opção. Os mods são para uso pessoal.",
+  "online_step4_body": "Os dois precisam da mesma versão dos arquivos do jogo (o mesmo pacote Beta de Show 24), dos mesmos mods de elenco e da mesma configuração de importação de rostos (Mods → Import faces). A opção deve estar igual para os dois: ativada ou desativada. Os mods são para uso pessoal.",
   "online_step5_title": "Se algo der errado",
-  "online_step5_body": "Na página Support do launcher, escolha Save logs for support para salvar os registros e selecione o jogo. O launcher cria um ZIP sem seu nome de usuário do Windows. Publique o arquivo no canal de ajuda do jogo no Discord: {discord}.",
+  "online_step5_body": "Na página Support do launcher, escolha Save logs for support para salvar os logs e selecione o jogo. O launcher cria um ZIP sem seu nome de usuário do Windows. Publique o arquivo no canal de ajuda do jogo no Discord: {discord}.",
   "online_more_note": "Outros jogos poderão ganhar suporte a partidas online. Acompanhe as notas de atualização."
 }

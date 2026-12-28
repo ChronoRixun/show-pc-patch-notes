@@ -1,0 +1,58 @@
+<p><strong>MLB The Show 22 no PC: demonstração técnica 0.1.0.</strong> O motor do <strong>MLB The Show 22</strong> (PS4, CUSA29733, versão 1.00) no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a>. Neste primeiro conjunto você pode jogar partidas de <strong>Exhibition offline</strong>. <strong>Diamond Dynasty é o próximo passo</strong>. Você precisa do launcher 1.9.14 ou posterior e de uma cópia extraída do seu próprio disco do jogo (versão base 1.00).</p>
+<p><strong>O que funciona</strong></p>
+<ul>
+<li>O jogo abre pelo bloco do Show 22 no launcher e roda offline. Você pode ver os vídeos de abertura, a tela de título e o menu principal, entrar em <strong>Play Now → Exhibition</strong> e jogar partidas completas com qualquer time até o placar final.</li>
+<li>Testamos partidas completas de Exhibition em CPU vs CPU, com o cache de shaders vazio e cheio, em dois PCs. Um com AMD Ryzen 7 5700X + NVIDIA GeForce RTX 5070 12 GB e outro com Intel Core i7-14700F + NVIDIA GeForce RTX 5060 Ti 8 GB. Mediana de 51–60 FPS em 1280x720.</li>
+</ul>
+<p><strong>Como configurar</strong></p>
+<ul>
+<li>Use a opção de configuração por pasta do launcher e escolha a pasta do jogo 1.00 já extraído (a que contém <code>eboot.bin</code>, <code>PS4/</code>, <code>sce_module/</code> e <code>sce_sys/</code>).</li>
+<li>O menu principal abre com a mensagem "NETWORK ERROR: The Online features of MLB The Show are disabled". Pressione <strong>OK</strong>. Este conjunto só funciona offline.</li>
+<li>Ao criar um perfil, o jogo primeiro pede que você escolha um time favorito, um estilo de jogo e uma dificuldade. Depois abre a partida de tutorial do próprio jogo ("Options Explorer"). Pressione <strong>Options</strong> ali para sair do explorador e começar a partida.</li>
+<li>O conjunto inclui o servidor local do <a href="https://github.com/ChronoRixun/show20-pc">show20-pc</a> (os scripts compartilhados do servidor de Diamond Dynasty). O Show 22 ainda não usa esse servidor.</li>
+</ul>
+<p><strong>Problemas conhecidos</strong></p>
+<ul>
+<li>Diamond Dynasty, o jogo online e as atualizações do jogo posteriores à 1.00 não estão disponíveis.</li>
+<li>Na primeira execução, o jogo compila os shaders, então os primeiros carregamentos demoram mais.</li>
+<li>Até agora, só testamos as placas NVIDIA RTX 5070 e RTX 5060 Ti. Na placa de 8 GB, o Windows registrou uma vez que o driver de vídeo demorou demais para responder e se recuperou durante o carregamento de uma escalação. O jogo continuou rodando.</li>
+</ul>
+<p>O download não inclui arquivos do jogo. Código-fonte: <code>engine/</code> neste repositório (base do motor fixada em <code>engine/BASE</code> mais os patches 0001–0020).<br>
+bb-probe.exe (17.698.304 bytes, SHA-256 <code>e3c700c2edbe6196a67063c35125804758f02d66f730be8b7ebdf23e0fe8c95a</code>) é a versão compilada do motor sem as informações de depuração da tag set-v0.1.0 de ChronoRixun/show22-pc. Os outros arquivos estão como foram compilados.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.0.zip</td>
+<td align="right">21,782,128</td>
+<td><code>76c4f032ab568db62543faf382f84ecb5e3afb65921212a5ceb61efe0199bed5</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>4a687f0141594817fd88dbb91367655a97ffe8ac76e2d69f143632aba051ea62</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>f98fb7c3c30f9b4506a175e4d5b2ab3fd17e634c520ebb5d3237424e8f83360f</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)</p>

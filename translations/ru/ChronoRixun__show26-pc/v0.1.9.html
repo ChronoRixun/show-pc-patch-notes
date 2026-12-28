@@ -1,0 +1,77 @@
+<p>MLB The Show 26 0.1.9 для Windows. Запускает вашу копию игры для PS5 (<code>PPSA30630</code>, обновление <code>01.018.000</code>). В загрузке нет игровых файлов.</p>
+<p><strong>Загрузки</strong></p>
+<ul>
+<li><strong>Лаунчер 1.4.0 или новее:</strong> использует <code>set.json</code> и скачивает только то, что изменилось с 0.1.8: движок, сервер и инструменты, около 187 MB. Python используется повторно.</li>
+<li><strong>Для лаунчера 1.2.1–1.3.x и ручной установки:</strong> используйте <code>show26-pc-0.1.9.zip</code> (вместе с <code>show26-set.json</code>).</li>
+<li><strong>Исходный код:</strong> <code>show26-source-0.1.9.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Байт</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>444d258daf310f55f608e99333631f9b0d84760fab779cb1576dd8c498672510</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.9.zip</code></td>
+<td align="right">186,339,151</td>
+<td><code>b4fdfbe4da5a755f9b7290220d10a225927eb13068aae2254c2c4c9a96915c21</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.9.zip</code></td>
+<td align="right">213,908</td>
+<td><code>b070a3cbfebbad98ed84a8914e1157839343f6aba18527207f7326631caec14a</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.9.zip</code></td>
+<td align="right">826,214</td>
+<td><code>e83f8a07ddecd675dfbbd8279674a91eddc619b9a41b4dc8f46fa968ce3032ec</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.9.zip</code></td>
+<td align="right">320,631,691</td>
+<td><code>2504b66462b7b8056872d3b8cf114dff359d25e6fcd1f5000c0e3801083422fc</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.9.zip</code></td>
+<td align="right">528,053,084</td>
+<td><code>577f467c6fc252d19b567d09a07aca8ee292de1bc321fb205bef2be9f7294697</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>579236025853245e47cae242c32a699f85fead7f6d564ae230df4f45cdc1d6b1</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Что нового в 0.1.9</strong></p>
+<ul>
+<li><strong>Карусель на главном экране Diamond Dynasty.</strong> Бесплатные предложения Shop видны на красных плитках «Free in Shop» с изображениями наборов. При выборе плитки открывается страница наборов Shop, где бесплатные предложения идут первыми.</li>
+<li><strong>Награды после матча.</strong> После матчей Play vs CPU и Mini Seasons на панели Rewards теперь видны фактически заработанные XP и Stubs вместо «No Rewards».</li>
+<li><strong>Названия в Mini Seasons.</strong> На табло и в статистике матча видны правильные названия клубов соперников в Mini Seasons, дома и в гостях.</li>
+<li><strong>Разрешение рендеринга для младших видеокарт.</strong> Если игра на поле намного медленнее, чем в меню (в диспетчере задач выделенная память GPU почти заполнена, а использование общей памяти GPU растёт), игре не хватает видеопамяти. Выберите меньшее разрешение рендеринга: <code>--render-1080p</code> или новые экспериментальные <code>--render-height 900</code> или <code>--render-height 720</code>. Укажите его и при настройке, и при запуске через «Играть». Лаунчер с настройкой «Разрешение рендеринга» сделает это за вас. В тестах при 720p пиковое использование видеопамяти снизилось примерно с 5.3 до 4.7 GiB, а игра на поле стала быстрее. Оцените результат во втором матче, когда в первом уже создан кэш шейдеров. Сообщите нам о результатах на картах с 6 GB.</li>
+<li><strong>Рекомендации по памяти.</strong> В README указан предварительный минимум 8 GB видеопамяти и 16 GB оперативной памяти.</li>
+</ul>
+<p><strong>Известные ограничения</strong></p>
+<ul>
+<li>На панели Rewards пока не виден набор, полученный за уровень XP. Он всё равно добавляется в инвентарь.</li>
+<li>В отдельной сводке матча DD у некоторых клубов вместо логотипа может быть заглушка.</li>
+<li>При выборе плитки карусели на главной открывается страница наборов Shop без перехода к конкретному предложению.</li>
+<li>Разрешения рендеринга 900p и 720p экспериментальные. На настоящей карте с 6 GB их ещё не проверяли.</li>
+<li>Diamond Quest проверен не полностью. Завершение матча на стадионе и Leave Safely покрыты тестами, но в самой игре их ещё не проходили.</li>
+<li>Игры один на один и Marketplace пока нет.</li>
+</ul>
+<p>Помощь и новости в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord сообщества The Show PC</a>.</p>
+<p>Лицензии и сведения об авторах есть в <code>README.md</code> и <code>licenses/</code>. Исходный код движка (AnyKyty, GPL-2.0) и FFmpeg (LGPL-2.1-or-later) есть в <code>show26-source-0.1.9.zip</code> и внутри <code>show26-pc-0.1.9.zip</code>.</p>

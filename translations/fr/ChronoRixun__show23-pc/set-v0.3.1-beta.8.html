@@ -1,0 +1,41 @@
+<p>Mise à jour bêta 0.3.1-beta.8 pour MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.11 et versions ultérieures).</p>
+<h2>Nouveautés</h2>
+<p>Cette mise à jour est importante pour vos sauvegardes. Dans les versions précédentes, vous pouviez perdre vos paramètres et votre joueur de Road to the Show si Windows ne pouvait pas lire ces sauvegardes pendant un instant, par exemple si un autre programme les avait verrouillées. Cette version empêche cela. La façon de jouer reste la même.</p>
+<ul>
+<li><strong>Vos paramètres et votre joueur sont mieux protégés.</strong> Si le jeu ne pouvait pas lire vos paramètres, il les remplaçait par les valeurs par défaut ou en créait de nouveaux à côté et continuait à les utiliser. S’il ne pouvait pas lire votre joueur, Road to the Show proposait de commencer une carrière. Choisir <strong>Start</strong> remplaçait alors votre joueur par un nouveau. Désormais, le jeu reçoit une erreur, n’écrit rien et réutilise votre joueur au prochain démarrage.</li>
+<li><strong>Toutes les sauvegardes sont traitées avec plus de soin.</strong> Le jeu ne confond plus une sauvegarde illisible avec une sauvegarde absente et n’écrit rien par-dessus. Tant qu’il ne peut pas la lire, il peut encore proposer <strong>Start New</strong> comme s’il n’y avait pas de sauvegarde. Dans ce cas, ne choisissez pas <strong>Start New</strong>.</li>
+<li><strong>Si le jeu ne peut pas lire une sauvegarde, il la laisse intacte jusqu’au redémarrage.</strong> Fermez le programme qui l’utilise, puis relancez le jeu. D’ici là, les modifications de cette sauvegarde, comme de nouveaux paramètres, ne sont pas enregistrées.</li>
+<li><strong>Un cache de shaders endommagé ne bloque plus le jeu.</strong> Les fichiers endommagés, par exemple par une coupure de courant, sont ignorés puis recréés. Cela peut provoquer une saccade une fois. Un cache intact est conservé, donc les shaders n’ont pas besoin d’être recréés après cette mise à jour.</li>
+<li><strong>Un dossier de mods illisible</strong> ne masque plus les fichiers du jeu lui-même.</li>
+<li><strong>Le journal donne plus de détails.</strong> Il indique désormais les sauvegardes illisibles et celles que le jeu supprime. Si vous avez un problème avec vos sauvegardes, merci de nous envoyer vos journaux.</li>
+</ul>
+<p>Cette mise à jour ne peut pas récupérer les paramètres ou sauvegardes déjà perdus et ne répare pas les sauvegardes endommagées. Garder une copie de vos sauvegardes reste une bonne idée.</p>
+<h2>Tests effectués</h2>
+<p>Sur un PC avec une RTX 5070, avec exactement ces fichiers, nous avons lancé cinq fois une partie sauvegardée de March to October jusqu’aux premiers lancers, sans plantage. La mise à jour depuis la version 0.3.1-beta.7 et directement depuis la version Stable 0.3.0 a conservé les sauvegardes, la progression et les paramètres. Sur un PC avec une RTX 5060 Ti 8 Go, l’ordinateur a joué un match Exhibition complet de neuf manches avec ces fichiers, sans plantage. Toutes les sauvegardes étaient intactes ensuite.<br>
+Sur des copies, nous avons verrouillé les paramètres, une Franchise, une campagne March to October et une carrière Road to the Show avec son joueur pour empêcher le jeu de les lire. Nous avons aussi bloqué l’écriture de la campagne et du joueur, et verrouillé les deux en pleine sauvegarde. Aucun contenu de sauvegarde n’a été écrasé ni supprimé et tout a refonctionné ensuite. Nous n’avons pas essayé cette version sur une carte graphique AMD ou Intel.</p>
+<h2>Problèmes connus</h2>
+<ul>
+<li>Si un autre programme verrouille un fichier du dossier d’une sauvegarde pendant plus d’une seconde environ, toute la sauvegarde est considérée comme illisible jusqu’au prochain démarrage.</li>
+<li>Si une sauvegarde ne peut pas être lue ou écrite, vous ne verrez souvent aucun message pour l’instant. Le journal signale les sauvegardes illisibles.</li>
+<li>Fermer la fenêtre ou arrêter le jeu dans le lanceur en pleine sauvegarde peut, dans de rares cas, vous faire perdre cette sauvegarde. Quittez avec <strong>Esc</strong> et <strong>Quit</strong> ou, à la manette, avec <strong>L3 + R3</strong> et <strong>Quit game</strong>. Le jeu attend alors jusqu’à cinq secondes que la sauvegarde se termine.</li>
+<li>Quelques petits fichiers en dehors des sauvegardes ne sont pas encore couverts, comme la liste des modes que vous avez déjà ouverts. Si Windows ne peut pas les lire, le jeu peut les recommencer à zéro.</li>
+<li>Si March to October ne peut pas écrire sa sauvegarde, le jeu vous propose <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Ne choisissez pas <strong>Delete Files</strong>. Fermez l’autre programme, puis choisissez à nouveau <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines ne s’ouvre pas, par exemple sans la mise à jour 1.21 ou avec un mod qui remplace les menus du jeu, la raison s’affiche sous le titre « NETWORK ERROR » du jeu. Cela n’a rien à voir avec votre réseau.</li>
+<li>Si le téléchargement des images des cartes spéciales s’interrompt, le lanceur indique « La connexion a échoué ». Vos cartes sont toujours là. Appuyez à nouveau sur <strong>Télécharger les cartes spéciales</strong> plus tard pour récupérer les images manquantes.</li>
+<li>Deux épisodes de chaque histoire n’ont pas de vidéo à eux. Ils sont cochés dès que vous les ouvrez.</li>
+<li>Nous n’avons pas encore joué de match en ligne entre deux PC avec cette version.</li>
+<li>Le joueur qui accepte le défi voit un résumé de fin de match vide après un abandon. Le résultat est correctement sauvegardé.</li>
+<li>Les défis de Diamond Dynasty n’ont pas de bouton <strong>Decline</strong>. Revenez en arrière avec <strong>Circle</strong> pour quitter le défi.</li>
+</ul>
+<h2>Mise à jour</h2>
+<p>Dans le lanceur show-pc sur le canal <strong>Bêta</strong>, ouvrez les mises à jour du jeu dans <strong>MLB The Show 23 &gt; Paramètres &gt; Mises à jour</strong> à partir de la version 1.9.16-beta.5 du lanceur, ou dans <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.3.1-beta.8</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</p>
+<p>Pour ajouter la mise à jour 1.21, pour Storylines et les illustrations d’origine de Showdown, relancez <strong>Configurer</strong> dans le lanceur et choisissez votre <strong>mise à jour 1.21</strong>.</p>
+<h2>Fichiers</h2>
+<p><code>set.json</code> répertorie les fichiers du moteur du jeu, du serveur local et du profil que le lanceur vérifie. <code>SHA256SUMS.txt</code> donne leurs empreintes.</p>
+<p>Vos questions et signalements sont les bienvenus dans la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté Show PC sur Discord</a> ou via les <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulaires de signalement</a>.</p>
+<p>Il vous faut votre propre copie du jeu. Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations.</p>
+<h2>Source</h2>
+<ul>
+<li>Le code source du moteur du jeu se trouve dans le tag v0.3.1-beta.8, dans engine/ (GPL-2.0-or-later).</li>
+<li>Le code source du serveur se trouve dans le tag v0.3.1-beta.8, dans server/.</li>
+</ul>

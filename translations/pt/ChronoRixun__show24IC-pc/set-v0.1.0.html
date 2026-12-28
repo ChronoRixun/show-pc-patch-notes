@@ -1,0 +1,60 @@
+<p><strong>International Classic</strong> é uma edição não oficial de MLB The Show 24 com 16 seleções para o <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.15-beta.3 e posteriores, no canal Beta). O próprio launcher baixa esta versão. Você precisa da sua própria cópia extraída de MLB The Show 24 para PS4 (CUSA43942, versão 1.00).</p>
+<p><strong>A 0.1.0 é uma demo.</strong></p>
+<ul>
+<li>Exhibition offline com 16 seleções e 416 jogadores com seus nomes reais, rostos genéricos e notas que a gente definiu.</li>
+<li>Escudos originais das seleções na escolha do time, no placar na tela e nos placares dos estádios que usam a arte compartilhada.</li>
+<li>Instalação e saves próprios. Sua configuração normal de MLB The Show 24 continua igual.</li>
+</ul>
+<p><strong>Limitações conhecidas:</strong></p>
+<ul>
+<li>As seleções ainda usam uniformes da MLB. Cuba joga com os uniformes dos Orioles e o Japão com os dos Red Sox, por exemplo. Os letreiros nos estádios e a narração também continuam sendo os originais da MLB.</li>
+<li>Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty e o jogo online estão desativados por enquanto. Os blocos ainda aparecem no menu principal, mas não fazem nada.</li>
+<li>Practice abre, mas só testamos a escolha do time.</li>
+<li>Na tela de título aparece um erro de rede. Pressione OK. Isso é esperado no modo offline.</li>
+<li>Opções como o número de entradas podem voltar ao padrão depois de reiniciar.</li>
+<li>As animações dos clubes na apresentação do confronto e depois dos home runs não existem para as seleções.</li>
+<li>Os jogadores de dupla função só atuam como arremessadores e os retratos genéricos podem se repetir.</li>
+<li>Na primeira vez, o launcher cria os arquivos da edição a partir da sua pasta do jogo e compila os shaders, então demora mais.</li>
+<li>O conjunto inclui o servidor local do show24-pc. Esta demo não usa esse servidor. O código-fonte está em <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server"><code>server/</code> no commit a3fec8f</a>. O commit citado no SOURCE.txt dele nunca foi publicado.</li>
+</ul>
+<p>O download não inclui arquivos do jogo.</p>
+<p>Código-fonte: <code>engine/</code> neste repositório contém as alterações do motor como patches sobre o commit <code>7e9ba2d0239c0b70505df79d852c7e6a27c6dadb</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe é a versão compilada do motor sem as informações de depuração (llvm-strip --strip-debug) da tag <code>set-v0.1.0</code> deste repositório. Os outros arquivos estão como foram compilados.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show24intl-emulator-0.1.0.zip</td>
+<td align="right">21,871,114</td>
+<td><code>19c3236d56c85c75f6b0810c6d498d59111c0b43fb38f5f05901a4eea5eae492</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.0.zip</td>
+<td align="right">19,862,720</td>
+<td><code>6c6f0147ee5db678e25cb90c437910d2ff1f49c1c6b348212723b84abc6b1c48</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.0.zip</td>
+<td align="right">774,213</td>
+<td><code>32e00bc9b9b5033d2729572eaa16a011cc1c384c826fecff26200039a0779594</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">835</td>
+<td><code>0c4a44f0a8719902c2850533208bb9e5ffe9befef230ea250e58a475845ed999</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>060bd0e8b411de3627e11c6896e22c9ac3da65b49142055fd0510388d205dce8</code></td>
+</tr>
+</tbody>
+</table>
+<p>bb-probe.exe dentro do pacote do motor: 17.630.208 bytes, SHA-256 <code>7d613c8d67c028bb963de5882f394ef472fb04c41b10b8d4a30e8e088f862e57</code>.</p>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+As demais bibliotecas incluídas usam licenças permissivas. Os textos das licenças estão em <code>licenses/</code> dentro do pacote do motor.</p>

@@ -1,0 +1,82 @@
+<p>MLB The Show 26 0.1.17-beta.2 para Windows roda sua própria cópia de PS5 (<code>PPSA30630</code>, atualização <code>01.018.000</code>). O download não contém nenhum arquivo do jogo.</p>
+<p><strong>Esta é uma versão beta.</strong> Ela só está disponível no canal Beta do launcher. No canal Stable, é a 0.1.16.</p>
+<ul>
+<li><strong>Como obter a versão beta:</strong> no launcher, abra Settings &gt; Updates &gt; MLB The Show 26 e escolha Beta (ou Follow, se o próprio launcher estiver no canal Beta). Depois de atualizar, clique em Play uma vez para confirmar a atualização.</li>
+<li><strong>Como sair da versão beta:</strong> se você escolher Stable, continua na 0.1.17-beta.2 até sair uma versão mais recente no canal Stable. Para voltar à versão que você tinha antes, use <strong>Restore previous package</strong> em Settings &gt; Updates enquanto a opção estiver disponível.</li>
+</ul>
+<h2>Novidades nesta beta</h2>
+<p>Menos travadinhas ao arremessar. Até agora, o jogo costumava dar duas travadinhas seguidas a cada arremesso.</p>
+<ul>
+<li><strong>Placas com cerca de 12 GB ou mais. A segunda travadinha depois do arremesso sumiu.</strong> Na nossa RTX 5070, ela passou de cerca de 89 ms para 26 ms. A imagem não muda. A primeira travadinha, mais longa, continua. Para isso, o jogo usa um pouco mais de memória de vídeo, cerca de 250 MB nos nossos testes.</li>
+<li><strong>Placas de 8 GB. As sombras mais leves agora são automáticas.</strong> Elas reduzem a segunda travadinha depois do arremesso a cerca de metade, de 84 para 40 ms na nossa RTX 5060 Ti, e economizam memória de vídeo. As sombras ficam um pouco mais suaves. Isso exige o launcher 1.9.15-beta.9 ou posterior. Em um launcher mais antigo, escolha On em <strong>Lighter shadows</strong> você mesmo. Para manter as sombras mais nítidas, escolha Off.</li>
+<li><strong>Correção da perda de conexão após uma partida.</strong> Se o Windows bloqueasse um arquivo pequeno no fim de uma partida, o jogo perdia a conexão com o servidor local pelo resto da sessão. Agora ele continua conectado e a partida conta mesmo assim.</li>
+</ul>
+<p>Tudo da 0.1.17-beta.1 está incluído.</p>
+<h2>Downloads</h2>
+<ul>
+<li><strong>O launcher 1.4.0 ou posterior</strong> usa <code>set.json</code> e baixa só os componentes necessários. A partir da 0.1.17-beta.1, são cerca de 1,1 MB.</li>
+<li><strong>O launcher 1.2.1–1.3.x e as instalações manuais</strong> usam <code>show26-pc-0.1.17-beta.2.zip</code> com <code>show26-set.json</code>.</li>
+<li><strong>Código-fonte</strong> está disponível em <code>show26-source-0.1.17-beta.2.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>09d44dd2c2c28ec37c622a17ba64f27f73dff1ba5d9c688b17a44ad6e4ee72fa</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.17-beta.2.zip</code></td>
+<td align="right">529,674,627</td>
+<td><code>6cf5d2808f0ecdb6772ac5c91dcc678682b3c673d9280b9965e469105c412e1d</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.16-beta.1.zip</code></td>
+<td align="right">187,384,537</td>
+<td><code>8a56de9e507dba30a9035b58c51f21266a434f8393e137b97a3cbe6d1e54bade</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.17-beta.2.zip</code></td>
+<td align="right">227,309</td>
+<td><code>0a12d12884c9268a8b1cc259289640be0eebaa8964ac84f336fc3447713713fe</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>38bc0cf76fc48524bfe7ab8768aac510f3c1cfc3b902c170253ec62745df99a4</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.17-beta.2.zip</code></td>
+<td align="right">321,114,302</td>
+<td><code>f080c1a5f92a9af45b8abd0b5d5ab1b3b26b44adfe603e0dcbbabf808855d9f7</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.17-beta.2.zip</code></td>
+<td align="right">876,697</td>
+<td><code>e16bcc06d48ae78acdbe92eda35c143ba398d73fd8abdd8826893a647c8f7ed1</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limitações conhecidas</h2>
+<ul>
+<li>Medimos a melhora nos arremessos em duas placas NVIDIA. Ainda não testamos em AMD. As placas de 10 GB provavelmente não recebem nenhuma das duas melhorias automaticamente. Nesse caso, escolher On em <strong>Lighter shadows</strong> deve ajudar.</li>
+<li>As limitações conhecidas da versão 0.1.17-beta.1 ainda se aplicam.</li>
+</ul>
+<p>Ajuda e novidades no <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord da comunidade The Show PC</a></p>

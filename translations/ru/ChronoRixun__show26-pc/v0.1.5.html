@@ -1,0 +1,35 @@
+<p>MLB The Show 26 0.1.5 для Windows, ранний выпуск. Запускает вашу копию игры для PS5 (<code>PPSA30630</code>, обновление <code>01.018.000</code>) и включает локальный сервер для Diamond Dynasty. В загрузке нет игровых файлов.</p>
+<p><strong>Скачать:</strong> <code>show26-pc-0.1.5.zip</code>, 527,999,367 байт<br>
+SHA-256 <code>bd1acf43aea2a065795954f20ab85c415cedaf6020628d18305c0d2ee9efd631</code></p>
+<p>В лаунчере show-pc 1.2.1 или новее плитка Show 26 скачает и настроит всё за вас.</p>
+<p><strong>Что нового в 0.1.5</strong></p>
+<ul>
+<li><strong>Теперь можно настроить копии, извлечённые из PKG.</strong> Если <code>sce_module/libc.prx</code> в вашей копии отличается от версии с консоли, при настройке используется собственная библиотека движка. Настройка продолжается. Если отличается другой файл, его имя будет указано в понятном сообщении (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a>).</li>
+<li><strong>Прогресс переносится.</strong> При обновлении с 0.1.4 ваши сохранения и прогресс в Diamond Dynasty копируются в новую версию. В старой версии остаётся своя копия.</li>
+<li><strong>В Diamond Dynasty стало намного больше контента:</strong>
+<ul>
+<li>13 тематических программ, включая 99 OVR World Baseball Classic, All-Time Teams, MLB at Field of Dreams, Pack Palooza, 2026 All-Star Game и 2026 Home Run Derby;</li>
+<li>программы Team Affinity и <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a> Fan для всех 30 клубов;</li>
+<li>39 карт Conquest, 12 Showdowns, 16 лиг Mini Seasons, более 500 Moments, 12 заданий Diamond Quest;</li>
+<li>больше предложений в Shop, включая Turkey Bundle.</li>
+</ul>
+</li>
+<li><strong>Исправления:</strong>
+<ul>
+<li>Теперь XP за игру совпадают с тем, что показывает игра.</li>
+<li>В наградах программ показаны правильные карточки игроков, подписи и XP.</li>
+<li>Исправили несколько ошибок отображения.</li>
+</ul>
+</li>
+<li><strong>Открыть все карточки:</strong> задайте <code>{"unlock_all_cards":true}</code> в <code>unlock-all-cards.json</code> в папке запуска или запустите <code>play26.py --unlock-all-cards online</code>.</li>
+</ul>
+<p><strong>Известные ограничения</strong></p>
+<ul>
+<li>Diamond Quest проверен не полностью. Завершение матча на стадионе и Leave Safely покрыты тестами, но в самой игре их ещё не проходили.</li>
+<li>Форма созданных команд выглядит размазанной (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>). Пока используйте стандартную форму.</li>
+<li>Игры один на один и Marketplace пока нет.</li>
+<li>Во встроенной статистике матча названия клубов могут быть неверными. Счёт и награды правильные.</li>
+<li>Проверили на одном ПК: RTX 5070 (драйвер 621.40), Ryzen 7 5700X, Windows 11. Сообщите нам, как игра работает на других видеокартах.</li>
+</ul>
+<p>Помощь и новости в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord сообщества The Show PC</a>.</p>
+<p>В ZIP есть полный соответствующий исходный код движка (AnyKyty, GPL-2.0) и исходный код FFmpeg (LGPL-2.1-or-later). Лицензии и сведения об авторах есть в <code>README.md</code> и <code>licenses/</code>.</p>

@@ -1,0 +1,60 @@
+<p><strong>International Classic</strong> est une édition non officielle de MLB The Show 24 avec 16 équipes nationales, pour le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.15-beta.3 et versions ultérieures, sur le canal Bêta). Le lanceur télécharge lui-même cette version. Vous devez posséder votre propre copie décompressée de MLB The Show 24 pour PS4 (CUSA43942, version 1.00).</p>
+<p><strong>La version 0.1.0 est une démo.</strong></p>
+<ul>
+<li>Exhibition hors ligne avec 16 équipes nationales et 416 joueurs sous leur vrai nom, avec des visages génériques et nos propres notes.</li>
+<li>Des écussons originaux pour les équipes, visibles à la sélection des équipes, dans le bandeau du score et sur les tableaux d’affichage des stades qui utilisent les mêmes graphismes.</li>
+<li>L’édition a sa propre installation et ses propres sauvegardes. Votre configuration habituelle de MLB The Show 24 reste telle quelle.</li>
+</ul>
+<p><strong>Limites connues :</strong></p>
+<ul>
+<li>Les équipes portent encore les uniformes de la MLB. Cuba joue par exemple aux couleurs des Orioles et le Japon à celles des Red Sox. Les panneaux des stades et les commentaires sont aussi ceux de la MLB d’origine.</li>
+<li>Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty et le jeu en ligne sont désactivés pour l’instant. Leurs vignettes apparaissent encore dans le menu principal, mais elles ne font rien.</li>
+<li>Practice s’ouvre, mais seule la sélection des équipes a été testée.</li>
+<li>Une erreur réseau apparaît à l’écran titre. Appuyez sur OK. C’est normal hors ligne.</li>
+<li>Les options du jeu, comme le nombre de manches, peuvent revenir à leurs valeurs par défaut après un redémarrage.</li>
+<li>Les animations des clubs à la présentation du match et après les home runs n’existent pas pour les équipes nationales.</li>
+<li>Les joueurs two-way jouent uniquement comme lanceurs. Un même portrait générique peut apparaître plusieurs fois.</li>
+<li>Au premier démarrage, le jeu crée les fichiers de l’édition à partir de votre propre dossier de jeu et compile les shaders. Cela prend donc plus de temps.</li>
+<li>Le paquet comprend le serveur local de show24-pc. Cette démo ne l’utilise pas. Son code source se trouve dans <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server"><code>server/</code> au commit a3fec8f</a>. Le commit indiqué dans son fichier SOURCE.txt n’a jamais été publié.</li>
+</ul>
+<p>Aucun fichier du jeu n’est inclus.</p>
+<p>Code source : <code>engine/</code> dans ce dépôt contient les modifications du moteur sous forme de correctifs appliqués au commit <code>7e9ba2d0239c0b70505df79d852c7e6a27c6dadb</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe est la version du moteur à l’étiquette <code>set-v0.1.0</code> de ce dépôt, sans les informations de débogage (llvm-strip --strip-debug). Les autres fichiers sont tels qu’ils ont été compilés.</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show24intl-emulator-0.1.0.zip</td>
+<td align="right">21,871,114</td>
+<td><code>19c3236d56c85c75f6b0810c6d498d59111c0b43fb38f5f05901a4eea5eae492</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.0.zip</td>
+<td align="right">19,862,720</td>
+<td><code>6c6f0147ee5db678e25cb90c437910d2ff1f49c1c6b348212723b84abc6b1c48</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.0.zip</td>
+<td align="right">774,213</td>
+<td><code>32e00bc9b9b5033d2729572eaa16a011cc1c384c826fecff26200039a0779594</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">835</td>
+<td><code>0c4a44f0a8719902c2850533208bb9e5ffe9befef230ea250e58a475845ed999</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>060bd0e8b411de3627e11c6896e22c9ac3da65b49142055fd0510388d205dce8</code></td>
+</tr>
+</tbody>
+</table>
+<p>bb-probe.exe dans le paquet du moteur : 17 630 208 octets, SHA-256 <code>7d613c8d67c028bb963de5882f394ef472fb04c41b10b8d4a30e8e088f862e57</code>.</p>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Les autres bibliothèques incluses sont sous licences permissives. Le texte de leurs licences se trouve dans <code>licenses/</code> à l’intérieur du paquet du moteur.</p>

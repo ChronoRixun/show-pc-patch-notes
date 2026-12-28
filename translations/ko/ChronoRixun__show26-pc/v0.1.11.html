@@ -1,0 +1,74 @@
+<p>Windows용 MLB The Show 26 0.1.11은 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행합니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일을 사용해 0.1.10 이후 변경된 부분만 다운로드합니다. 런타임과 도구를 합쳐 약 188 MB입니다. 서버와 Python은 그대로 사용합니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.11.zip</code> 파일과 <code>show26-set.json</code> 파일을 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.11.zip</code>에 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>b52be18f5a0f5d090a6786b3b8746ce6830dad563696e72fe569d8cd5ecd79ff</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.11.zip</code></td>
+<td align="right">186,751,331</td>
+<td><code>467902d6bf29ecf9a124e4f155154993dfea312087d9a8da0f33e276a827fe2c</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.11.zip</code></td>
+<td align="right">831,020</td>
+<td><code>259f4e53a69c0a16bc2e0076e442957d96ab9ec23c2a68b72119074e35707c11</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.11.zip</code></td>
+<td align="right">320,683,126</td>
+<td><code>7989e619c522bac13daa08af083957ae32ac3c5dc0faf90532280b4f853a62ac</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.11.zip</code></td>
+<td align="right">528,522,788</td>
+<td><code>06ef2175995b7ed2567fe1ca91e3dbb6bb911d145ee7233043d4d1745527ee35</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>43fc24d5d1546acaf85e83e8fc14c47eaa466f25f6011c5f9fe50fb72f22a807</code></td>
+</tr>
+</tbody>
+</table>
+<h2>0.1.11의 새로운 기능</h2>
+<ul>
+<li><strong>그래픽 메모리가 가득 찼을 때 복구가 개선됐습니다.</strong> 게임은 자주 쓰는 버퍼를 그래픽 메모리에 유지하려고 합니다. 시스템 RAM에 넣어야 할 때도 여유 공간이 생기면 다시 옮길 수 있습니다.</li>
+<li><strong>이전 그래픽 드라이버에서도 실행을 시도하는 방법이 늘었습니다.</strong> 그래픽 장치를 처음 시작할 때 실패하면 선택 기능을 일부 끄고 다시 시도합니다.</li>
+<li><strong>호환되는 셰이더 캐시를 유지합니다.</strong> 관리형 설치에서는 렌더링 해상도를 바꾸거나 캐시에 필요한 파일이 바뀌지 않는 업데이트를 적용할 때 캐시를 재사용할 수 있습니다. 선택 기능인 사전 준비를 사용하면 타이틀 메뉴를 열기 전에 빈 캐시를 채우기 시작할 수 있습니다. 이번 업데이트에서는 그래픽 런타임이 바뀌므로 업데이트 후 첫 경기에서 캐시를 한 번 다시 만듭니다.</li>
+</ul>
+<h2>알려진 제한 사항</h2>
+<ul>
+<li><strong>6 GB 그래픽 카드</strong>에서는 경기 중 속도가 느려질 수 있습니다. 다른 앱도 그래픽 메모리를 사용하고 있다면 특히 그렇습니다. 렌더링 해상도를 720p로 설정해 보고 첫 경기에서 셰이더 캐시가 만들어진 뒤 성능을 판단하세요.</li>
+<li><strong>첫 사용 시 끊김과 머리카락 렌더링.</strong> 백그라운드 셰이더 변환과 대체 머리카락 렌더링은 실험 기능으로 기본 설정에서는 꺼져 있습니다. 백그라운드 변환을 켜면 화면 일부가 잠깐 사라질 수 있습니다. 머리카락 옵션을 켜면 새 셰이더를 처음 사용할 때 잠깐 멈출 수 있습니다.</li>
+<li><strong>Play를 누르자마자 게임이 종료되나요?</strong> 그래픽 드라이버를 업데이트하세요. RTX 5060 Ti 1대에서 새 드라이버로 바꾸자 다시 실행됐습니다.</li>
+<li>XP Path의 Inning Boss 컬렉션 버튼은 아직 사용할 수 없습니다. XP Path에서 얻은 팩은 Rewards 패널에 표시되지 않아도 소지품에 추가됩니다.</li>
+<li>인터넷 멀티플레이와 Marketplace는 이용할 수 없습니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다. 런타임과 FFmpeg 소스는 소스 ZIP과 전체 ZIP에 있습니다.</p>

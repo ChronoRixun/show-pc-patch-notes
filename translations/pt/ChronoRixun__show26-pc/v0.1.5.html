@@ -1,0 +1,35 @@
+<p>MLB The Show 26 0.1.5 para Windows, uma das primeiras versões. Roda sua própria cópia de PS5 (<code>PPSA30630</code>, atualização <code>01.018.000</code>) e inclui um servidor local para Diamond Dynasty. Não contém nenhum arquivo do jogo.</p>
+<p><strong>Download:</strong> <code>show26-pc-0.1.5.zip</code>, 527.999.367 bytes<br>
+SHA-256 <code>bd1acf43aea2a065795954f20ab85c415cedaf6020628d18305c0d2ee9efd631</code></p>
+<p>No launcher show-pc 1.2.1 ou posterior, o bloco do Show 26 baixa e configura tudo pra você.</p>
+<p><strong>Novidades na 0.1.5</strong></p>
+<ul>
+<li><strong>Agora dá pra configurar cópias extraídas de um PKG.</strong> Se o <code>sce_module/libc.prx</code> da sua cópia for diferente do arquivo extraído de um console, a configuração usa a biblioteca do próprio ambiente de execução em vez de recusar a cópia. Se outro arquivo for diferente, uma mensagem clara informa o nome dele (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a>).</li>
+<li><strong>Você mantém seu progresso.</strong> Ao atualizar da 0.1.4, seus saves e o progresso em Diamond Dynasty são copiados para a nova versão. A antiga mantém sua própria cópia.</li>
+<li><strong>Muito mais conteúdo em Diamond Dynasty:</strong>
+<ul>
+<li>13 programas temáticos, incluindo 99 OVR World Baseball Classic, All-Time Teams, MLB at Field of Dreams, Pack Palooza, 2026 All-Star Game e 2026 Home Run Derby;</li>
+<li>programas Team Affinity e <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a> Fan para os 30 clubes;</li>
+<li>39 mapas de Conquest, 12 Showdowns, 16 ligas de Mini Seasons, mais de 500 Moments e 12 missões de Diamond Quest;</li>
+<li>mais ofertas na loja, incluindo o Turkey Bundle.</li>
+</ul>
+</li>
+<li><strong>Correções:</strong>
+<ul>
+<li>O XP que você ganha jogando agora bate com o que o jogo mostra.</li>
+<li>As recompensas dos programas mostram as cartas de jogadores, os textos e o XP corretos.</li>
+<li>Várias correções na exibição.</li>
+</ul>
+</li>
+<li><strong>Para desbloquear todas as cartas:</strong> defina <code>{"unlock_all_cards":true}</code> em <code>unlock-all-cards.json</code> na pasta de execução ou execute <code>play26.py --unlock-all-cards online</code>.</li>
+</ul>
+<p><strong>Limitações conhecidas</strong></p>
+<ul>
+<li>Diamond Quest ainda não foi testado por completo. Os testes cobrem o fim de uma partida no estádio e Leave Safely, mas ainda não jogamos essas partes até o fim no jogo.</li>
+<li>Os uniformes personalizados dos times criados aparecem borrados (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>). Por enquanto, use um uniforme padrão.</li>
+<li>Ainda não há confrontos diretos nem Marketplace.</li>
+<li>O box score do jogo pode mostrar nomes de clubes errados. Os placares e as recompensas estão corretos.</li>
+<li>Testamos em um PC com RTX 5070 (driver 621.40), Ryzen 7 5700X e Windows 11. Conte pra gente como foi com outras placas de vídeo.</li>
+</ul>
+<p>Ajuda e novidades no <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord da comunidade The Show PC</a>.</p>
+<p>O ZIP inclui todo o código-fonte correspondente ao ambiente de execução (AnyKyty, GPL-2.0) e o código-fonte do FFmpeg (LGPL-2.1-or-later). As licenças e os créditos estão em <code>README.md</code> e <code>licenses/</code>.</p>

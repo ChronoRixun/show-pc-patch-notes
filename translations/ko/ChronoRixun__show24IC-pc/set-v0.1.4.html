@@ -1,0 +1,53 @@
+<p><strong>International Classic 0.1.4</strong>는 모드를 적용한 일부 Show 24 폴더에서 시작할 때 흰 화면이 나타나거나 게임이 튕기는 문제를 수정합니다. 그래픽 카드가 응답을 멈출 수 있던 그래픽 코드 오류도 수정합니다.</p>
+<h3>변경 사항</h3>
+<ul>
+<li><strong>모드를 적용한 메뉴 파일</strong> Show 24 폴더의 메뉴 파일이 원본보다 짧거나 길거나 누락되면 International Classic 0.1.3에서 흰 화면이 계속 표시되거나 게임이 튕길 수 있었습니다. 번역 때문에 이런 문제가 생길 수 있습니다. 0.1.4는 자체 설치 폴더에 보관한 원본 메뉴 파일을 항상 사용하므로 모드를 적용한 폴더를 그대로 둬도 됩니다.</li>
+<li><strong>그래픽</strong> 드물게 엔진이 손상되거나 남아 있는 텍스처의 크기를 잘못 판단해 할당된 메모리 범위를 넘어 기록할 수 있었습니다. 이 때문에 그래픽 카드가 응답을 멈출 수 있습니다. 이제 이런 텍스처는 제외합니다. 그래픽 문제로 게임이 튕기는 데는 다른 원인도 있을 수 있으니 계속 제보해 주세요.</li>
+<li><strong>정상 종료</strong> 필요한 게임 파일이 잘못됐을 때 이제 International Classic이 메시지를 표시하고 종료됩니다. 이전에는 종료 중에도 튕기고 강제 종료 기록 파일을 남겼습니다.</li>
+</ul>
+<p>그 밖의 변경 사항은 없습니다. 팀, 선수, 유니폼과 메뉴는 0.1.3과 같습니다.</p>
+<h3>업데이트 방법</h3>
+<p>런처에서 <strong>International Classic</strong>을 열고 0.1.4로 업데이트하세요. 첫 실행 시 에디션 파일을 다시 만들므로 시간이 조금 더 걸립니다. 런처가 이미 복사한 원본 파일을 다시 사용하고 저장 데이터는 그대로 유지합니다. 모드를 적용한 Show 24 폴더를 사용하려면 <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 이상이 필요합니다. 게임 파일은 포함되지 않습니다.</p>
+<h3>알려진 제한 사항</h3>
+<p>이 비공식 데모는 오프라인 Exhibition용입니다. 타이틀 화면에서 네트워크 오류가 표시되는 것은 정상입니다. <strong>OK</strong>를 눌러 닫으세요. 메뉴에 다른 모드가 표시될 수 있습니다. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty와 온라인 플레이는 여전히 비활성화되어 있습니다. 큰 플레이가 나온 뒤 선수 카드가 몇 분 동안 화면에 남을 수 있습니다. 선수 주변에 가느다란 삼각형이 잠시 번쩍일 수도 있습니다. 두 문제 모두 0.1.4 이전부터 있었으며 수정 중입니다. 대진 애니메이션에서 콜롬비아에 Rockies 로고가 표시되고 상대 팀 쪽 절반이 빠질 수 있습니다. 수정 중입니다.</p>
+<p>얼굴, 경기장, 소리 등 Show 24 폴더의 다른 변경 사항은 International Classic에도 계속 반영됩니다. 원본 파일이 없으면 런처의 <strong>Original files</strong> 패널에 해결 방법이 나옵니다. 1.9.15-beta.7보다 오래된 런처에서는 메뉴 파일이 변경되면 파일 이름 대신 일반 오류 메시지가 표시되고 게임이 멈춥니다.</p>
+<p>경기장 표지판과 중계에 MLB 이름이 계속 나올 수 있습니다. 일부 장비에는 구단 색상이 남아 있고 헬멧 뒷면의 번호가 잘 보이지 않을 수 있습니다. 기본 선수 초상화가 여러 선수에게 중복 표시될 수 있고 투타 겸업 선수는 투수로만 출전합니다. 이닝 수 같은 설정은 재시작 시 초기화될 수 있습니다.</p>
+<h3>파일과 소스 코드</h3>
+<p><a href="https://github.com/ChronoRixun/show24IC-pc/tree/c3297dc0790141f953c0c302776d7979e664f692">에디션 소스 코드</a>에는 <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">기본 엔진</a>의 변경 사항이 포함됩니다. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">서버 소스 코드</a>도 확인할 수 있습니다. <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">외부 소스 코드와 빌드 정보</a>는 별도로 제공됩니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>5c776fdabd25215a8d6fea9b03303891bf18715a71d7a8dd400d48507f274abd</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>f073514120441f5212c4a2d3a68ef88112920bf8030aaad568c53013d96f1115</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.4.zip</td>
+<td align="right">21,882,913</td>
+<td><code>d82ec075e92c0efaa54046ab4e1d2ddb3e6e10f3aabc58e60a4fb38b6a38d793</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.4.zip</td>
+<td align="right">14,015,213</td>
+<td><code>85b41915253821dd81449081c76a5c6d5fdd293f4c86bbf0b7f16c960c254202</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>패키지에 포함된 엔진 실행 파일은 17,660,928바이트입니다. SHA-256은 <code>2f1c3733c2e9b84e33d0a9db7e0c2f7bc1f9744f0fda13b43a6576da602b34c9</code>입니다.</p>

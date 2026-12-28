@@ -1,0 +1,31 @@
+<p>Atualização beta 0.3.1-beta.7 para MLB The Show 23 no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.11 e posteriores).</p>
+<h2>Novidades</h2>
+<ul>
+<li><strong>O jogo não deve mais travar na imagem de carregamento ao abrir.</strong> Isso acontecia raramente e a única saída era fechar o jogo. A causa é um erro de sincronização no código de saves do próprio jogo. Conseguimos provocar o travamento de propósito e, com a correção, ele parou de acontecer nesses testes. Se o jogo ainda travar ao abrir, mande seus logs para a gente.</li>
+<li><strong>Os Showdowns mostram qual é qual.</strong> Sem a atualização opcional 1.21 do jogo, a maioria dos Showdowns não tem título na imagem. Agora o texto dentro de cada um começa com o nome, como "Team Affinity 5 National League". Os blocos da tela de seleção continuam sem nome. Com a atualização 1.21, quase tudo fica como antes, porque as imagens já têm os títulos.</li>
+<li><strong>Uma verificação a mais contra travamentos de gráficos.</strong> O motor agora ignora uma cópia de textura que gravaria além do limite da memória e registra isso no log. Até agora não vimos uma cópia assim no Show 23.</li>
+<li><strong>Mais travamentos geram um relatório.</strong> Alguns erros pareciam um travamento sem nada no log. Agora eles encerram o jogo e registram onde aconteceram, o que ajuda muito a gente.</li>
+</ul>
+<h2>O que testamos</h2>
+<p>Em um PC com uma RTX 5060 Ti 8 GB, com exatamente estes arquivos, jogamos uma partida de Exhibition de nove entradas sem travar, com uso de memória quase constante, e duas partidas de Showdown de Diamond Dynasty. Tanto a atualização da 0.3.1-beta.6 quanto a atualização direta da Stable 0.3.0 mantiveram os saves, o progresso, as configurações e as imagens das cartas. Ainda não testamos esta versão em uma placa de vídeo AMD ou Intel.</p>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li>Se Storylines não abrir, por exemplo sem a atualização 1.21 ou com um mod que substitui os menus do jogo, o motivo aparece abaixo do título "NETWORK ERROR" do próprio jogo. Isso não tem nada a ver com sua rede.</li>
+<li>Se o download das imagens das cartas especiais parar antes de terminar, o launcher diz "The connection failed". Suas cartas continuam lá. Aperte <strong>Download special cards</strong> de novo mais tarde para baixar as imagens que faltam.</li>
+<li>Dois episódios de cada história não têm vídeo próprio. Eles ficam marcados como concluídos assim que você abre cada um.</li>
+<li>Ainda não jogamos uma partida online entre dois PCs nesta versão.</li>
+<li>Quem aceita o desafio vê um resumo em branco depois da partida se alguém sair. O resultado fica salvo corretamente.</li>
+<li>Os desafios de Diamond Dynasty não têm o botão <strong>Decline</strong>. Volte com <strong>Circle</strong> para sair.</li>
+</ul>
+<h2>Como atualizar</h2>
+<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo. Use <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores ou <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.1-beta.7</strong> e <strong>Update engine and server</strong>. Seus saves, o progresso em Diamond Dynasty, as configurações e as cartas importadas ficam onde estão.</p>
+<p>Para adicionar a atualização 1.21 para Storylines e as imagens originais de Showdown, use <strong>Set up</strong> de novo no launcher e escolha sua <strong>1.21 update</strong>.</p>
+<h2>Arquivos</h2>
+<p><code>set.json</code> lista os arquivos do motor do jogo, do servidor local e do perfil que o launcher verifica. <code>SHA256SUMS.txt</code> lista os hashes desses arquivos.</p>
+<p>Você pode mandar dúvidas e relatos na <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Show PC Community no Discord</a> ou pelos <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulários de problemas</a>.</p>
+<p>Você precisa da sua própria cópia do jogo. Este projeto não tem vínculo com a Sony Interactive Entertainment, a San Diego Studio ou a MLB, nem apoio delas.</p>
+<h2>Código-fonte</h2>
+<ul>
+<li>O código-fonte do motor do jogo está na tag v0.3.1-beta.7, em engine/ (GPL-2.0-or-later).</li>
+<li>O código-fonte do servidor está na tag v0.3.1-beta.7, em server/.</li>
+</ul>

@@ -1,0 +1,60 @@
+<p><strong>International Classic</strong> — неофициальное издание MLB The Show 24 с 16 сборными для <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчера show-pc</a> (1.9.15-beta.3 и новее, канал «Бета»). Лаунчер сам загружает этот выпуск. Вам нужна собственная распакованная копия MLB The Show 24 для PS4 (CUSA43942, версия 1.00).</p>
+<p><strong>0.1.0 — демоверсия.</strong></p>
+<ul>
+<li>Exhibition без сети с 16 сборными и 416 игроками под настоящими именами, со стандартными лицами и нашими рейтингами.</li>
+<li>Оригинальные эмблемы сборных на экране выбора команды, на плашке счёта и на табло стадионов с общими изображениями.</li>
+<li>Отдельная установка и сохранения. Обычная установка MLB The Show 24 остаётся как есть.</li>
+</ul>
+<p><strong>Известные ограничения:</strong></p>
+<ul>
+<li>Команды пока носят форму MLB. Например, Куба играет в форме Orioles, а Япония — в форме Red Sox. Вывески на стадионах и комментарии тоже остались прежними, из MLB.</li>
+<li>Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty и сетевая игра пока отключены. Их плитки видны в главном меню, но при выборе ничего не происходит.</li>
+<li>Practice открывается, но там проверили только выбор команды.</li>
+<li>На титульном экране появляется сообщение о сетевой ошибке. Нажмите OK. Без сети это нормально.</li>
+<li>После перезапуска настройки игры, например число иннингов, могут вернуться к стандартным значениям.</li>
+<li>Для сборных нет клубных анимаций при представлении соперников и после хоум-ранов.</li>
+<li>Игроки, совмещающие роли питчера и бьющего, выступают только как питчеры. Стандартные портреты могут повторяться.</li>
+<li>При первом запуске из вашей папки игры создаются файлы издания и компилируются шейдеры, поэтому он занимает больше времени.</li>
+<li>В комплект входит локальный сервер из show24-pc. В этой демоверсии он не используется. Его исходный код — <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server"><code>server/</code> в коммите a3fec8f</a>. Коммит, указанный в его SOURCE.txt, так и не опубликовали.</li>
+</ul>
+<p>Игровые файлы не входят в комплект.</p>
+<p>Исходный код движка с изменениями хранится в <code>engine/</code> этого репозитория в виде патчей к коммиту <code>7e9ba2d0239c0b70505df79d852c7e6a27c6dadb</code> проекта <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe — сборка движка по тегу <code>set-v0.1.0</code> этого репозитория без отладочных данных (llvm-strip --strip-debug). Остальные файлы оставлены в том виде, в котором их собрали.</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show24intl-emulator-0.1.0.zip</td>
+<td align="right">21,871,114</td>
+<td><code>19c3236d56c85c75f6b0810c6d498d59111c0b43fb38f5f05901a4eea5eae492</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.0.zip</td>
+<td align="right">19,862,720</td>
+<td><code>6c6f0147ee5db678e25cb90c437910d2ff1f49c1c6b348212723b84abc6b1c48</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.0.zip</td>
+<td align="right">774,213</td>
+<td><code>32e00bc9b9b5033d2729572eaa16a011cc1c384c826fecff26200039a0779594</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">835</td>
+<td><code>0c4a44f0a8719902c2850533208bb9e5ffe9befef230ea250e58a475845ed999</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>060bd0e8b411de3627e11c6896e22c9ac3da65b49142055fd0510388d205dce8</code></td>
+</tr>
+</tbody>
+</table>
+<p>Файл bb-probe.exe в пакете движка — 17,630,208 байт, SHA-256 <code>7d613c8d67c028bb963de5882f394ef472fb04c41b10b8d4a30e8e088f862e57</code>.</p>
+<p><strong>Исходный код сторонних компонентов:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 и GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Остальные библиотеки в комплекте распространяются по разрешительным лицензиям. Тексты лицензий находятся в <code>licenses/</code> внутри пакета движка.</p>

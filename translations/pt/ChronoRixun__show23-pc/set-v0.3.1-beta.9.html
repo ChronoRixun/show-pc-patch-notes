@@ -1,0 +1,47 @@
+<p>Atualização beta 0.3.1-beta.9 para MLB The Show 23 no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.11 e posteriores).</p>
+<h2>Novidades</h2>
+<p>Esta atualização também trata dos seus saves. Nada muda na jogabilidade.</p>
+<p><strong>Uma lista de saves cheia podia fazer você perder outro save.</strong> O jogo guarda até 10 saves de Franchise. Se você já tinha 10 e salvava manualmente, o jogo substituía um deles sem perguntar. Podia ser de outro Franchise. Isso também acontecia nas versões anteriores. Agora aparece uma lista. Escolha o save que quer substituir e confirme ou cancele para não salvar nada. A lista também aparece para outros tipos de save quando não há mais vagas para saves desse tipo.</p>
+<p>Outras novidades:</p>
+<ul>
+<li><strong>O jogo tenta salvar de novo se o save ficar bloqueado por um instante.</strong> Se outro programa, como um programa de backup ou um antivírus, bloqueasse o save bem na hora de gravar, o jogo pulava aquele save sem avisar.</li>
+<li><strong>O jogo limita as tentativas de gravação quando há uma falha.</strong> O jogo tenta por até dez segundos, depois encerra a tentativa e registra o motivo no log. Antes, ele podia continuar tentando sem parar e você não conseguia usar aquele save até abrir o jogo de novo.</li>
+<li><strong>Um save que o jogo não conseguiu ler não é apagado naquela sessão.</strong> Se você quiser apagar por conta própria, abra o jogo de novo primeiro.</li>
+<li><strong>Ao sair pelo menu, o jogo espera mais tempo pelo save,</strong> até 12 segundos.</li>
+<li><strong>Diamond Dynasty preserva sua cópia de segurança.</strong> Se o arquivo de progresso estivesse faltando ou tivesse sido trocado e uma versão anterior tivesse criado um time novo, o jogo podia substituir sua cópia de segurança boa por esse time na próxima vez que abrisse. Agora a cópia fica guardada ao lado dele, com a data.</li>
+</ul>
+<p>Esta atualização não recupera um save que já foi substituído. Se você tinha 10 saves de Franchise e um deles está diferente do que esperava, avise a gente.</p>
+<h2>Bom saber</h2>
+<p>Para sair de March to October, escolha <strong>Exit</strong>, depois <strong>Save &amp; Exit</strong> e confirme. Se você fechar a janela no meio de uma partida várias vezes, o jogo conta essas vezes. Primeiro ele pergunta se você saiu do modo de forma irregular ("exited unnaturally"). Depois avisa que você não vai mais ganhar Bonus XP nessa campanha. Essa é uma regra do próprio jogo em todas as versões.</p>
+<h2>O que testamos</h2>
+<p>Em um PC com uma RTX 5070, usando cópias, cancelamos a lista com 10 saves de Franchise (os dez ficaram iguais) e escolhemos um (só aquele foi substituído, os outros nove ficaram iguais). Com 9 saves, o jogo criou um novo, como antes. Salvamos uma campanha de March to October com <strong>Save &amp; Exit</strong> e carregamos de novo. Sem travamentos. O launcher (1.9.15 e 1.9.16-beta.7) atualizou a 0.3.1-beta.8 para estes arquivos e manteve todos os saves, o progresso e as configurações. A 1.9.15 fez o mesmo a partir da Stable 0.3.0.<br>
+Testamos a lista nova só com saves de Franchise. Testamos gravações bloqueadas e com falha nos nossos próprios programas de teste, fora do jogo. Ainda não jogamos uma partida inteira nesta versão nem testamos em uma placa de vídeo AMD ou Intel.</p>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li><strong>Antes de continuar uma campanha de March to October da Stable:</strong> atualize primeiro, mas ainda não aperte <strong>Play</strong>. A opção só aparece depois da atualização. Desative <strong>Play online</strong> na página do jogo no launcher (<strong>MLB The Show 23 &gt; Online play &gt; Play online</strong>), depois abra o jogo e sua campanha. Caso contrário, o jogo diz que a campanha "can not be authenticated by this console" e, nas palavras do próprio jogo, "will not be eligible for Bonus XP at Reward Gates". Isso não tem volta, mas a campanha em si fica bem. Com Play online desativado, você não pode jogar contra outras pessoas pelos menus do jogo.</li>
+<li><strong>Se você começou sua campanha de March to October em uma Beta,</strong> deixe Play online ativado e não abra a campanha sem conexão ou no modo Offline do launcher. Pela mesma regra, é bem provável que ela perca o Bonus XP nesse caso. Ainda não testamos isso.</li>
+<li>Se faltar energia, o PC travar ou o disco estiver cheio bem na hora de gravar um save, você também pode perder o save antigo. Estamos trabalhando nisso. Até lá, guarde uma cópia dos saves importantes para você.</li>
+<li>Se outro programa bloquear qualquer arquivo na pasta de um save por mais de cerca de um segundo, o jogo considera o save inteiro ilegível até a próxima vez que você abrir o jogo.</li>
+<li>Se o jogo não conseguir ler ou gravar um save, muitas vezes você ainda não vai ver um aviso. O log registra os saves que o jogo não consegue ler.</li>
+<li>Fechar a janela ou parar o jogo pelo launcher enquanto ele salva pode, em casos raros, fazer você perder o save. Saia com <strong>Esc</strong> e <strong>Quit</strong> ou, no controle, com <strong>L3 + R3</strong> e <strong>Quit game</strong>. Assim o jogo espera até 12 segundos pela conclusão do save.</li>
+<li>Alguns arquivos pequenos fora dos saves ainda estão fora dessa proteção, como a lista dos modos que você já abriu. Se o Windows não conseguir ler esses arquivos, o jogo pode recriá-los.</li>
+<li>Se March to October não conseguir gravar o save, o jogo pergunta se você quer <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Não escolha <strong>Delete Files</strong>. Feche o outro programa e escolha <strong>Save Progress &amp; Exit</strong> de novo.</li>
+<li>Se Storylines não abrir, por exemplo sem a atualização 1.21 ou com um mod que substitui os menus do jogo, o motivo aparece abaixo do título "NETWORK ERROR" do próprio jogo. Isso não tem nada a ver com sua rede.</li>
+<li>Se o download das imagens das cartas especiais parar antes de terminar, o launcher diz "The connection failed". Suas cartas continuam lá. Aperte <strong>Download special cards</strong> de novo mais tarde para baixar as imagens que faltam.</li>
+<li>Dois episódios de cada história não têm vídeo próprio. Eles ficam marcados como concluídos assim que você abre cada um.</li>
+<li>Ainda não jogamos uma partida online entre dois PCs nesta versão.</li>
+<li>Quem aceita o desafio vê um resumo em branco depois da partida se alguém sair. O resultado fica salvo corretamente.</li>
+<li>Os desafios de Diamond Dynasty não têm o botão <strong>Decline</strong>. Volte com <strong>Circle</strong> para sair.</li>
+</ul>
+<h2>Como atualizar</h2>
+<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo. Use <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores ou <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.1-beta.9</strong> e <strong>Update engine and server</strong>. Seus saves, o progresso em Diamond Dynasty, as configurações e as cartas importadas ficam onde estão.</p>
+<p>Para adicionar a atualização 1.21 para Storylines e as imagens originais de Showdown, use <strong>Set up</strong> de novo no launcher e escolha sua <strong>1.21 update</strong>.</p>
+<h2>Arquivos</h2>
+<p><code>set.json</code> lista os arquivos do motor do jogo, do servidor local e do perfil que o launcher verifica. <code>SHA256SUMS.txt</code> lista os hashes desses arquivos.</p>
+<p>Você pode mandar dúvidas e relatos na <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Show PC Community no Discord</a> ou pelos <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulários de problemas</a>.</p>
+<p>Você precisa da sua própria cópia do jogo. Este projeto não tem vínculo com a Sony Interactive Entertainment, a San Diego Studio ou a MLB, nem apoio delas.</p>
+<h2>Código-fonte</h2>
+<ul>
+<li>O código-fonte do motor do jogo está na tag v0.3.1-beta.9, em engine/ (GPL-2.0-or-later).</li>
+<li>O código-fonte do servidor está na tag v0.3.1-beta.9, em server/.</li>
+</ul>

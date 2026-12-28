@@ -1,0 +1,25 @@
+<p><strong>Version bêta de test. Si vous ne participez pas aux tests, restez sur la version 0.1.2 (Stable).</strong></p>
+<p>Cette bêta change la façon dont le lanceur se stocke et se met à jour :</p>
+<ul>
+<li><strong>Un dossier par version :</strong> chaque version du lanceur se trouve désormais au complet dans son propre dossier, <code>show23-pc\versions\&lt;version&gt;\</code>. Un petit programme de démarrage, <code>show23-pc.exe</code>, ouvre la bonne version.</li>
+<li><strong>Les mises à jour ne remplacent jamais les fichiers sur place :</strong> une mise à jour se télécharge dans un nouveau dossier, est vérifiée fichier par fichier et ne devient la version active qu’après un démarrage réussi. En cas d’échec, la version précédente s’ouvre.</li>
+<li><strong>Même émulateur et même serveur que dans la version 0.1.2 :</strong> ils sont identiques octet par octet. Un bouton <strong>Réparer</strong> permet de restaurer les fichiers endommagés quand le jeu est fermé.</li>
+</ul>
+<h2>Si vous venez des versions 0.1.0–0.1.2</h2>
+<p>Votre lanceur actuel ne peut pas installer lui-même cette version. Si vous appuyez sur Mettre à jour, un message s’affiche et la mise à jour s’arrête avant tout téléchargement. Voici comment faire :</p>
+<ol>
+<li>Fermez le lanceur.</li>
+<li>Extrayez ce ZIP dans un nouveau dossier ou par-dessus votre ancien dossier.</li>
+<li>Lancez <code>show23-pc.exe</code>. Vos paramètres, votre dossier d’installation, vos sauvegardes et vos cartes restent en place.</li>
+</ol>
+<h2>Linux / Steam Deck</h2>
+<p>Les scripts <code>manual/*.sh</code> ne lancent jamais de programmes Windows. Il vous faut toujours votre propre version Linux de l’émulateur.</p>
+<h2>Limites connues</h2>
+<p>Comme dans la version 0.1.2, de petites saccades en match, pas de 1440p/4K, cartes Captain à tester et environ 211 cartes spéciales sans joueur correspondant.</p>
+<p>Le projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations. Il vous faut votre propre copie du jeu.</p>
+<h2>Source</h2>
+<ul>
+<li>Lanceur : ce dépôt, tag v0.1.3-beta.1.</li>
+<li>Serveur : <a href="https://github.com/ChronoRixun/show23-pc">https://github.com/ChronoRixun/show23-pc</a>, tag v0.1.1. Inchangé.</li>
+<li>Émulateur : <a href="https://github.com/ChronoRixun/show23-pc-emulator">https://github.com/ChronoRixun/show23-pc-emulator</a>, tag v0.1.0. Inchangé.</li>
+</ul>

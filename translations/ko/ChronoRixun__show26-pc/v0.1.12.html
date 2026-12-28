@@ -1,0 +1,75 @@
+<p>Windows용 MLB The Show 26 0.1.12는 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행합니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일을 사용해 0.1.11 이후 변경된 부분만 다운로드합니다. 런타임과 도구를 합쳐 약 188 MB입니다. 서버와 Python은 그대로 사용합니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.12.zip</code> 파일과 <code>show26-set.json</code> 파일을 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.12.zip</code>에 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>e30b0ab3853f3224c0980620741ff6bc79f4d0abcfc211614d3b9965a75ffc05</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.12.zip</code></td>
+<td align="right">528,546,247</td>
+<td><code>3fe4440665a195b38484a9047f7d8bcd50e4889bc74bf650e9fc284741c5fb04</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.12.zip</code></td>
+<td align="right">186,769,737</td>
+<td><code>a944392588b96013ee935dfca9c1454e2961d24fbc554c7dee8b1eeb39567b8b</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.12.zip</code></td>
+<td align="right">833,073</td>
+<td><code>ebde12c8d1276ea97ca3e4b473d11afc12ebcbde5c923466f8ee096f8d96ddfd</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.12.zip</code></td>
+<td align="right">320,686,134</td>
+<td><code>cc5d214774dc234df53b5ee767491db57d3641f7e93070cbc7f0b466a7ea2acd</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>942f04c6d9935734c320e0b185856cb913d633495050aa7ef6a018f4224f9900</code></td>
+</tr>
+</tbody>
+</table>
+<h2>0.1.12의 수정 사항</h2>
+<ul>
+<li><strong>낮은 렌더링 해상도에서 튕기는 문제.</strong> 720p 또는 900p에서 Road to the Show 튜토리얼 타석에 들어서거나 라인업을 불러올 때 게임이 튕길 수 있던 문제를 수정했습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831197425" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/9" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/9/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/9">#9</a>).</li>
+<li><strong>게임 종료.</strong> 게임을 종료할 때 치명적인 오류가 표시될 수 있던 문제를 수정했습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831197788" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/10" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/10/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/10">#10</a>).</li>
+<li><strong>1080p 화면에서 창 크기 조정.</strong> 이제 화면에 맞는 크기로 게임 창이 열립니다. F11을 누르면 전체 화면과 창 모드를 전환하고 F2를 누르면 테두리 없는 창 모드로 전환합니다. 창 제목에 FPS가 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6831198070" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/11" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/11/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/11">#11</a>).</li>
+</ul>
+<p>README의 Controls 항목에서 <code>anyps5-input.ini</code>로 컨트롤러 버튼과 키보드 키를 다시 지정하는 방법을 확인하세요. 선택 기능인 셰이더 사전 준비 방법도 README에 있습니다. 새 저장 데이터에서 사전 준비가 초기 설정 화면에 멈추면 한 번 플레이해 해당 화면을 넘긴 뒤 다시 시도하세요.</p>
+<h2>알려진 제한 사항</h2>
+<ul>
+<li><strong>6 GB 그래픽 카드</strong>에서는 경기 중 속도가 느려질 수 있습니다. 다른 앱도 그래픽 메모리를 사용하고 있다면 특히 그렇습니다. 렌더링 해상도를 720p로 설정해 보고 첫 경기에서 셰이더 캐시가 만들어진 뒤 성능을 판단하세요.</li>
+<li><strong>첫 사용 시 끊김과 머리카락 렌더링.</strong> 백그라운드 셰이더 변환과 대체 머리카락 렌더링은 실험 기능으로 기본 설정에서는 꺼져 있습니다. 백그라운드 변환을 켜면 화면 일부가 잠깐 사라질 수 있습니다. 머리카락 옵션을 켜면 새 셰이더를 처음 사용할 때 잠깐 멈출 수 있습니다.</li>
+<li><strong>Play를 누르자마자 게임이 종료되나요?</strong> 그래픽 드라이버를 업데이트하세요. RTX 5060 Ti 1대에서 새 드라이버로 바꾸자 다시 실행됐습니다.</li>
+<li>XP Path의 Inning Boss 컬렉션 버튼은 아직 사용할 수 없습니다. XP Path에서 얻은 팩은 Rewards 패널에 표시되지 않아도 소지품에 추가됩니다.</li>
+<li>인터넷 멀티플레이와 Marketplace는 이용할 수 없습니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다. 런타임과 FFmpeg 소스는 소스 ZIP과 전체 ZIP에 있습니다.</p>

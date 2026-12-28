@@ -1,0 +1,27 @@
+<p>Version bêta du moteur et du serveur 0.3.0-beta.1 pour MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.0.0 et versions ultérieures) : <strong>jouez en face-à-face contre une autre personne sur Internet</strong> depuis les menus du jeu.</p>
+<p>Il s’agit d’une bêta. Tous les tests jusqu’ici ont utilisé deux PC sur le même réseau domestique. Le jeu entre différents réseaux et à distance réelle reste donc à tester. Cette version est le premier essai. Dites-nous comment se passent vos matchs, même quand tout fonctionne.</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Face-à-face depuis les menus du jeu.</strong> Online Rated avec les équipes MLB et, dans Diamond Dynasty, <strong>Casual 1 vs 1</strong>, <strong>Ranked 1 vs 1 (Solo)</strong>, <strong>Events</strong> et <strong>Battle Royale</strong> avec votre propre formation. Chaque mode vous met uniquement en relation avec des joueurs qui cherchent un match dans le même mode.</li>
+<li><strong>Vos propres formations.</strong> Dans Diamond Dynasty, chaque jeu charge la composition, le nom d’équipe, les uniformes et l’équipement de l’autre. Les deux jouent dans le stade du joueur à domicile.</li>
+<li><strong>Résultats et récompenses.</strong> Les deux serveurs s’accordent sur un seul résultat par match. Les récompenses sont versées une seule fois, même si le résultat est renvoyé. En Casual, chaque joueur reçoit 200 Stubs et des XP de jeu pour un match terminé. En Ranked, vous commencez à 175 et votre score varie de 25 par résultat. Les Events changent chaque lundi à minuit UTC.</li>
+<li><strong>Modèles des joueurs avec certains pilotes RTX série 50 :</strong> correction des triangles étirés et des uniformes manquants observés sur une RTX 5060 Ti.</li>
+</ul>
+<p>Le <a href="https://github.com/ChronoRixun/show23-pc#head-to-head-beta">README</a> indique ce qui a été testé et ce qui reste à tester pour chaque mode.</p>
+<h2>Comment participer</h2>
+<ol>
+<li>Pour les deux joueurs : dans le lanceur show-pc, ouvrez <strong>Paramètres &gt; Mises à jour</strong>, passez au canal <strong>Bêta</strong>, puis choisissez <strong>Rechercher des mises à jour</strong>, <strong>Télécharger 0.3.0-beta.1</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</li>
+<li>Appuyez sur <strong>Jouer</strong> et choisissez le mode dans les menus du jeu. Les deux joueurs doivent utiliser la version 0.3.0-beta.1.</li>
+</ol>
+<p>Votre jeu communique toujours uniquement avec le serveur local de votre PC. Pour un match, ce serveur demande au service public de mise en relation <code>showpc.aethyrion.org</code> de vous trouver un adversaire. Les données du match passent par le relais de ce service. Vous n’avez aucun port à ouvrir ni à rediriger et votre adversaire ne voit pas votre adresse IP. Il n’y a aucun compte. Le service n’enregistre pas le trafic de jeu et ses journaux ne contiennent aucune adresse de joueur. Le serveur local vérifie le service à l’aide d’une empreinte de certificat fournie avec les fichiers du serveur.</p>
+<h2>Signalements</h2>
+<p>Utilisez le formulaire <strong>Head-to-head (beta)</strong> pour raconter comment s’est passé un match, bien ou mal, et le formulaire <strong>Game problem</strong> pour tout le reste.</p>
+<h2>Fichiers</h2>
+<p><code>set.json</code> répertorie les trois éléments que le lanceur télécharge et vérifie (moteur du jeu, serveur local, profil du jeu). <code>SHA256SUMS.txt</code> donne la liste de tous les fichiers à consulter.</p>
+<p>Le projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations. Il vous faut votre propre copie du jeu.</p>
+<h2>Source</h2>
+<ul>
+<li>Serveur : ce dépôt, tag v0.3.0-beta.1 (<code>server/</code>).</li>
+<li>Service de mise en relation : ce dépôt, tag v0.3.0-beta.1 (<code>pvp-service/</code>).</li>
+<li>Moteur du jeu : ce dépôt, tag v0.3.0-beta.1, <code>engine/</code> (GPL-2.0-or-later). Les changements de cette bêta sont listés dans <code>engine/README.md</code>.</li>
+</ul>

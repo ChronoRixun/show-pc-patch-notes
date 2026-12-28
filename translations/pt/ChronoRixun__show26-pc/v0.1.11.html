@@ -1,0 +1,74 @@
+<p>MLB The Show 26 0.1.11 para Windows roda sua própria cópia de PS5 (<code>PPSA30630</code>, atualização <code>01.018.000</code>). O download não contém nenhum arquivo do jogo.</p>
+<h2>Downloads</h2>
+<ul>
+<li><strong>O launcher 1.4.0 ou posterior</strong> usa <code>set.json</code> e baixa só os componentes que mudaram desde a 0.1.10. O ambiente de execução e as ferramentas somam cerca de 188 MB. O servidor e o Python são reaproveitados.</li>
+<li><strong>O launcher 1.2.1–1.3.x e as instalações manuais</strong> usam <code>show26-pc-0.1.11.zip</code> com <code>show26-set.json</code>.</li>
+<li><strong>Código-fonte</strong> está disponível em <code>show26-source-0.1.11.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">975</td>
+<td><code>b52be18f5a0f5d090a6786b3b8746ce6830dad563696e72fe569d8cd5ecd79ff</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.11.zip</code></td>
+<td align="right">186,751,331</td>
+<td><code>467902d6bf29ecf9a124e4f155154993dfea312087d9a8da0f33e276a827fe2c</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.11.zip</code></td>
+<td align="right">831,020</td>
+<td><code>259f4e53a69c0a16bc2e0076e442957d96ab9ec23c2a68b72119074e35707c11</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.11.zip</code></td>
+<td align="right">320,683,126</td>
+<td><code>7989e619c522bac13daa08af083957ae32ac3c5dc0faf90532280b4f853a62ac</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.11.zip</code></td>
+<td align="right">528,522,788</td>
+<td><code>06ef2175995b7ed2567fe1ca91e3dbb6bb911d145ee7233043d4d1745527ee35</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">271</td>
+<td><code>43fc24d5d1546acaf85e83e8fc14c47eaa466f25f6011c5f9fe50fb72f22a807</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Novidades na 0.1.11</h2>
+<ul>
+<li><strong>Melhor recuperação quando a memória de vídeo fica cheia.</strong> O jogo tenta manter os buffers mais usados na memória de vídeo. Se precisar colocá-los na RAM do sistema, pode trazê-los de volta quando houver espaço.</li>
+<li><strong>Mais opções para iniciar com drivers de vídeo antigos.</strong> Se a primeira tentativa de iniciar a placa de vídeo falhar, o jogo tenta de novo com menos recursos gráficos opcionais.</li>
+<li><strong>Reaproveitamento de caches de shaders compatíveis.</strong> As instalações gerenciadas podem reaproveitar o cache ao mudar a resolução de renderização ou atualizar sem alterar os arquivos dos quais o cache depende. Se você quiser, a preparação antecipada pode começar a preencher um cache vazio antes de abrir o menu inicial. Esta atualização muda o ambiente de execução dos gráficos, então o cache é recriado uma vez na primeira partida depois de atualizar.</li>
+</ul>
+<h2>Limitações conhecidas</h2>
+<ul>
+<li><strong>Placas de vídeo de 6 GB</strong> ainda podem ficar lentas em campo, principalmente quando outros aplicativos usam memória de vídeo. Experimente a resolução de renderização de 720p e avalie o desempenho depois que a primeira partida criar o cache de shaders.</li>
+<li><strong>Travadinhas no primeiro uso e renderização de cabelo.</strong> A tradução de shaders em segundo plano e a opção alternativa de renderização de cabelo são experimentais e vêm desativadas. A tradução em segundo plano pode esconder partes da cena por um instante. A opção de cabelo pode causar uma pausa no primeiro uso de um shader novo.</li>
+<li><strong>O jogo fecha logo depois de clicar em Play?</strong> Atualize o driver da placa de vídeo. Em uma RTX 5060 Ti, o jogo voltou a abrir com um driver mais recente.</li>
+<li>Os botões da coleção Inning Boss no XP Path continuam indisponíveis. Os pacotes que você ganha no XP Path vão para o inventário mesmo quando o painel Rewards não os mostra.</li>
+<li>O multiplayer pela internet e o Marketplace estão indisponíveis.</li>
+</ul>
+<p>Ajuda e novidades no <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord da comunidade The Show PC</a></p>
+<p>As licenças e os créditos estão em <code>README.md</code> e <code>licenses/</code>. O código-fonte do ambiente de execução e do FFmpeg está no ZIP do código-fonte e no ZIP completo.</p>

@@ -1,0 +1,51 @@
+<p>Все девять бета-версий 1.9.15 переходят на стабильный канал. Встречайте MLB The Show 24 International Classic, работающую проверку файлов для MLB The Show 20, 21 и 22 и более понятные подсказки при ошибках.</p>
+<h2>Что нового с 1.9.14</h2>
+<p><strong>MLB The Show 24 International Classic</strong></p>
+<ul>
+<li>Новая плитка для матчей Exhibition без сети между 16 сборными. Для настройки нужна ваша распакованная папка MLB The Show 24 1.00. Кнопка <strong>Использовать папку Show 24</strong> выбирает папку, которой вы уже пользуетесь. Издание устанавливается отдельно, у него свои настройки и сохранения.</li>
+<li>Издание хранит собственные копии 160 нужных ему исходных файлов Show 24 (около 370 MB). Поэтому оно работает и с модами в вашей папке Show 24. Если какие-то файлы изменены или отсутствуют, в разделе <strong>Исходные файлы</strong> появится их список. Там можно выбрать папку с оригиналами.</li>
+<li>У издания своя страница <strong>Моды</strong>. В наборах нужно указать <code>"game": "show24intl"</code> в файле <code>pack.json</code>. Ваши наборы Show 24 остаются в Show 24.</li>
+<li>На титульном экране игра показывает сообщение о сетевой ошибке. Выберите <strong>OK</strong>, чтобы продолжить. Это демоверсия Exhibition, остальные режимы отключены.</li>
+</ul>
+<p><strong>MLB The Show 20, 21 и 22</strong></p>
+<ul>
+<li>Кнопка <strong>Проверить файлы</strong> снова работает. Раньше проверка всегда останавливалась с сообщением «The server manifest does not cover olserver.py», даже если все файлы были в порядке.</li>
+<li><strong>MLB The Show 21 и 22:</strong> при настройке принимаются папки игры, в которых программа распаковки перезаписала <code>param.sfo</code>. Если вы видели «sce_sys/param.sfo is 1,456 B; expected 2,028 B», снова выберите <strong>Настроить</strong> с той же папкой.</li>
+</ul>
+<p><strong>MLB The Show 26</strong></p>
+<ul>
+<li>Настройка <strong>Облегчённые тени</strong> в режиме <strong>Авто</strong> теперь включается на видеокартах с объёмом видеопамяти до 8 GB (раньше до 7 GB). Она экономит видеопамять и делает тени рядом с объектами немного мягче. Если вы сами выбрали <strong>Вкл.</strong> или <strong>Выкл.</strong>, ничего не меняется.</li>
+<li>При нажатии «Играть» теперь появляется предупреждение, если игра сообщает об отсутствующих, нечитаемых файлах или файлах неверного размера.</li>
+<li>Новые кнопки <strong>Обновить карточки</strong> и <strong>Проверить файлы карточек</strong> появляются только в Show 26 0.1.17-beta.1 или новее. В стабильной версии 0.1.16 их пока нет.</li>
+</ul>
+<p><strong>Поддержка и тестовые сборки</strong></p>
+<ul>
+<li>В разделе <strong>Поддержка</strong> видны состояние настройки, канал обновлений и установленные версии каждой игры. Кнопка <strong>Скопировать диагностику</strong> сохраняет ту же группировку.</li>
+<li>Когда мы просим вас проверить исправление для MLB The Show с 20 по 24 или International Classic, можно установить подписанную тестовую сборку кнопкой <strong>Использовать скачанный файл…</strong> в разделе <strong>Настройки &gt; Обновления</strong>. Чтобы вернуться, выберите <strong>Восстановить прежний движок и сервер</strong>.</li>
+</ul>
+<p><strong>Steam Deck, Linux и Proton (экспериментально)</strong></p>
+<ul>
+<li>Для MLB The Show с 20 по 24 принимаются папки игры, установки и лаунчера на дисках Linux (Z:). При нажатии «Играть» лаунчер ждёт локальный сервер до 5 минут. Мы запустили MLB The Show 24 в Proton до титульного экрана. Полные матчи не проверяли. MLB The Show 26 работает только в Windows.</li>
+</ul>
+<p><strong>Исправления</strong></p>
+<ul>
+<li>После нажатия <strong>Обновить файлы игры</strong> в настройках больше не остаётся сообщение о том, что обновление скачано и ждёт установки.</li>
+<li>Если выбрать неверный ZIP-архив, на панели обновления отображается полное сообщение.</li>
+<li>Если проверка состава мешает запуску игры, в журнале лаунчера указывается имя файла или папки.</li>
+<li>В испанском интерфейсе теперь везде используется слово <strong>Iniciador</strong>.</li>
+</ul>
+<h2>Обновление</h2>
+<ul>
+<li><strong>С версии 1.9.14 или более ранней (начиная с 0.2.0).</strong> Лаунчер сам предложит 1.9.15. Нажмите <strong>Обновить</strong> на панели в верхней части окна. Настройки, установленные игры, сохранения и прогресс останутся на месте.</li>
+<li><strong>С бета-версии 1.9.15.</strong> Обновитесь как обычно. В 1.9.15 те же функции, что и в beta.9.</li>
+<li><strong>Новым игрокам.</strong> Скачайте <code>show-pc-1.9.15-win64-native-portable.zip</code>, распакуйте весь ZIP-архив в папку с коротким путём, например <code>C:\show-pc</code>, и запустите <code>show-pc.exe</code>.</li>
+</ul>
+<p>В комплект входят движок и сервер MLB The Show 23 0.2.10, как и в 1.9.14. Более новые версии доступны в разделе <strong>Настройки &gt; Обновления</strong>. Другие игры обновляются из собственных выпусков.</p>
+<p>Вопросы: <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio или MLB и не одобрен ими. Вам нужны собственные копии игр.</p>
+<h2>Исходный код</h2>
+<ul>
+<li>Лаунчер v1.9.15 из этого репозитория.</li>
+<li>Игры: <a href="https://github.com/ChronoRixun/show20-pc/releases">MLB The Show 20</a>, <a href="https://github.com/ChronoRixun/show21-pc/releases">21</a>, <a href="https://github.com/ChronoRixun/show22-pc/releases">22</a>, <a href="https://github.com/ChronoRixun/show23-pc/releases">23</a> (<a href="https://github.com/ChronoRixun/show23-pc/tree/v0.2.10">тег исходного кода из комплекта v0.2.10</a>), <a href="https://github.com/ChronoRixun/show24-pc/releases">24</a>, <a href="https://github.com/ChronoRixun/show24IC-pc/releases">24 International Classic</a> и <a href="https://github.com/ChronoRixun/show26-pc/releases">26</a>.</li>
+<li><strong>Исходный код сторонних компонентов:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 и GNU libiconv 1.19.1, LGPL-2.1-or-later). Используется в MLB The Show 20, 21, 22 и International Classic.</li>
+</ul>

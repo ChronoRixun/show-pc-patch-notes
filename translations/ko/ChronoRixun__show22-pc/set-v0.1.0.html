@@ -1,0 +1,58 @@
+<p><strong>PC용 MLB The Show 22 0.1.0 기술 데모</strong> <strong>MLB The Show 22</strong>(PS4, CUSA29733, 버전 1.00)용 엔진입니다. <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>에서 사용합니다. 이 첫 패키지에서는 <strong>오프라인 Exhibition</strong> 경기를 플레이할 수 있습니다. <strong>다음은 Diamond Dynasty입니다.</strong> 런처 1.9.14 이상과 직접 소유한 게임 디스크에서 추출한 파일(기본 버전 1.00)이 필요합니다.</p>
+<p><strong>이용 가능한 기능</strong></p>
+<ul>
+<li>런처의 Show 22 타일에서 게임을 시작하면 오프라인으로 실행됩니다. 시작 영상, 타이틀 화면과 메인 메뉴를 거쳐 <strong>Play Now → Exhibition</strong>에서 원하는 팀으로 최종 점수가 나올 때까지 경기를 치를 수 있습니다.</li>
+<li>PC 2대에서 셰이더 캐시가 비어 있을 때와 채워져 있을 때 각각 CPU vs CPU Exhibition 경기를 끝까지 진행해 봤습니다. 사양은 AMD Ryzen 7 5700X + NVIDIA GeForce RTX 5070 12 GB와 Intel Core i7-14700F + NVIDIA GeForce RTX 5060 Ti 8 GB입니다. 1280x720에서 프레임 속도 중앙값은 51–60 FPS였습니다.</li>
+</ul>
+<p><strong>초기 설정</strong></p>
+<ul>
+<li>런처에서 폴더로 설정하는 방법을 선택하고 압축을 푼 1.00 게임 폴더(<code>eboot.bin</code>, <code>PS4/</code>, <code>sce_module/</code>, <code>sce_sys/</code>이 있는 폴더)를 사용하세요.</li>
+<li>메인 메뉴가 열리면 "NETWORK ERROR: The Online features of MLB The Show are disabled"가 표시됩니다. <strong>OK</strong>를 누르세요. 이 패키지는 오프라인 전용입니다.</li>
+<li>새 프로필을 만들면 먼저 좋아하는 팀, 플레이 스타일과 난이도를 선택하라는 안내가 나옵니다. 그다음 게임 자체 튜토리얼 경기("Options Explorer")가 열립니다. 여기서 <strong>Options</strong>를 누르면 탐색 화면을 나가 경기가 시작됩니다.</li>
+<li>이 패키지에는 <a href="https://github.com/ChronoRixun/show20-pc">show20-pc</a>의 로컬 서버 구성 요소(Diamond Dynasty 공용 서버 스크립트)가 포함됩니다. Show 22에서는 아직 사용하지 않습니다.</li>
+</ul>
+<p><strong>알려진 문제</strong></p>
+<ul>
+<li>Diamond Dynasty, 온라인 플레이와 1.00 이후의 게임 업데이트는 이용할 수 없습니다.</li>
+<li>첫 실행 시 셰이더를 컴파일하므로 처음 몇 번은 불러오는 데 시간이 더 걸립니다.</li>
+<li>지금까지 NVIDIA RTX 5070과 RTX 5060 Ti 카드만 테스트했습니다. 8 GB 카드에서 라인업을 불러오던 중 그래픽 드라이버가 응답 시간 초과 후 복구됐다는 기록이 Windows에 한 번 남았습니다. 게임은 계속 진행됐습니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다. 소스 코드는 이 저장소의 <code>engine/</code>에 있습니다(<code>engine/BASE</code>에 지정된 엔진 기본 버전과 패치 0001–0020).<br>
+bb-probe.exe(17,698,304바이트, SHA-256 <code>e3c700c2edbe6196a67063c35125804758f02d66f730be8b7ebdf23e0fe8c95a</code>)는 ChronoRixun/show22-pc의 set-v0.1.0 태그에서 빌드한 엔진에서 디버그 정보를 제거한 파일입니다. 다른 파일은 빌드한 그대로입니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.0.zip</td>
+<td align="right">21,782,128</td>
+<td><code>76c4f032ab568db62543faf382f84ecb5e3afb65921212a5ceb61efe0199bed5</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>4a687f0141594817fd88dbb91367655a97ffe8ac76e2d69f143632aba051ea62</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>f98fb7c3c30f9b4506a175e4d5b2ab3fd17e634c520ebb5d3237424e8f83360f</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>외부 소스 코드</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)</p>

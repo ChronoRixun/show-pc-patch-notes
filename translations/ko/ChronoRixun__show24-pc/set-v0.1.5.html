@@ -1,0 +1,70 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(1.1.0 이상)용 MLB The Show 24 로컬 서버 수정 버전입니다. 게임 엔진은 그대로입니다.</p>
+<h2>수정 사항</h2>
+<ul>
+<li><strong>Storylines에서 게임이 튕기는 문제를 수정했습니다.</strong> 메인 메뉴에서 Storylines 타일을 선택하면<br>
+게임이 종료됐습니다. 이제 로컬 서버에서 이 모드를 이용할 수 없다는 메시지가 뜨고 메뉴로 돌아갑니다.<br>
+Storylines 자체는 아직 플레이할 수 없습니다.</li>
+<li>로컬 서버에서 아직 지원하지 않는 다른 화면(Derek Jeter의 Storylines 화면과 일부 리그<br>
+화면)에서도 이제 게임이 튕길 위험 없이 같은 방식으로 돌아갑니다.</li>
+</ul>
+<h2>설치 방법</h2>
+<p>런처의 <strong>Settings → Updates</strong>에서 MLB The Show 24 항목을 열면 업데이트할 수 있습니다. 서버만<br>
+새로 나와 약 20 MB를 다운로드합니다.</p>
+<p>질문, 버그 제보와 팁은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 나눠 주세요.</p>
+<p>Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+또는 MLB Players Association과 제휴하거나 이들의 승인을 받은 프로젝트가 아닙니다. 게임 파일은 포함되지 않습니다. 합법적으로 구입하거나 입수한 본인 소유의 게임이 필요합니다.</p>
+<h2>파일</h2>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th>크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>5135baefd4c12d63b96c671fa508011e74911d8a18a4ae5dcb663cc46347f93a</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.3.zip</code></td>
+<td>21,756,063 bytes</td>
+<td><code>fd81cf68e0986c6e868ff4b09b80206dedfa528c59c8a1ee5da65ccecbf5674e</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.5.zip</code></td>
+<td>19,739,004 bytes</td>
+<td><code>8a146b362775597569570d8ca44b2d0f2ebeb5fd8ad9608646b925dc4941aa17</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>8f4440748dd6dac316c25729ebace50c3a63455b0af719fedb951292938b3f4c</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code>은 런처에 패키지 구성을 알려 주며 <code>SHA256SUMS.txt</code>에는 같은 해시값이 나열됩니다. 엔진 파일은<br>
+set-v0.1.3과 같고 프로필 파일은 set-v0.1.0과 같습니다.</p>
+<h2>라이선스와 소스 코드</h2>
+<ul>
+<li><strong>게임 엔진</strong>(<code>show24-emulator-0.1.3.zip</code>, 변경 없음)에는 GNU General Public License 버전 2 또는 원하는 경우<br>
+이후 버전이 적용됩니다(ZIP의 <code>LICENSE</code>). 해당 소스 코드는 <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(show24-local 브랜치, 커밋 <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>)에 있습니다. ZIP의 <code>SOURCE.txt</code>에 정확한 내역이<br>
+나옵니다.</li>
+<li><strong>로컬 서버</strong>(<code>show24-server-0.1.5.zip</code>)에는 MIT 라이선스가 적용됩니다(ZIP의 <code>LICENSE.txt</code>). 소스 코드는 <code>server/</code><br>
+폴더에 있습니다. <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a>(show24-local 브랜치, 커밋<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677"><tt>07df395</tt></a>)에서 확인하세요. ZIP에는 공식 임베디드 Python 3.14.7과 Pillow 13.0.0도 각각의<br>
+라이선스에 따라 포함됩니다.</li>
+</ul>
+<h2>제작진</h2>
+<p>이 포트는 victorgbd가 만든 <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>입니다.<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a>와 <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>를 기반으로 합니다.<br>
+전체 프로젝트 목록은 저장소의 README에서 확인할 수 있습니다. 로컬 서버는 show23-pc 프로젝트의 Show 23<br>
+로컬 서버를 바탕으로 만들었습니다.</p>

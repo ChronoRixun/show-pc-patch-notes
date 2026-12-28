@@ -1,0 +1,53 @@
+<p>Движок для <strong>MLB The Show 21</strong> в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.9.14 и новее). Лаунчер сам загружает этот выпуск. Настройте Show 21 из собственной распакованной копии игры (CUSA25016, базовая версия 01.00), затем нажмите «Играть».</p>
+<p><strong>0.1.0 — техническая демоверсия.</strong> Она работает без сети:</p>
+<ul>
+<li>В Exhibition можно сыграть полный матч с геймпадом или смотреть до конца, как компьютер играет сам с собой в CPU vs CPU.</li>
+<li>На очереди Diamond Dynasty. Сетевые режимы недоступны.</li>
+<li>При открытии главного меню появляется сообщение «Server could not be accessed». Нажмите OK. Без сети это нормально.</li>
+</ul>
+<p><strong>Известные проблемы:</strong></p>
+<ul>
+<li>Первые матчи после установки идут медленнее, пока компилируются шейдеры. В некоторых длинных сценах частота кадров может ненадолго опускаться ниже 30 FPS.</li>
+<li>В комплект входит локальный сервер из show20-pc (общие серверные скрипты Diamond Dynasty). Show 21 его не использует.</li>
+</ul>
+<p>Игровые файлы не входят в комплект. Вам нужна собственная копия игры.</p>
+<p>Исходный код движка с изменениями хранится в <code>engine/</code> этого репозитория в виде патчей к тегу <code>show23-0.2.0</code> проекта <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe — сборка движка по тегу <code>set-v0.1.0</code> этого репозитория без отладочных данных (llvm-strip --strip-debug). Остальные файлы оставлены в том виде, в котором их собрали.</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.0.zip</td>
+<td align="right">21,781,806</td>
+<td><code>ccb430eab791c0330ff5edfe447f4638ef454fca2af64ae0fc9d4c61180cdc52</code></td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>1da71535ffc504c8f8cbe2a3b839aa4b4ccb0da79bc009d0dc0c047488ded80b</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>7f6dee63c06bf10ef97f9a7f76e624b8dbf3b3a3e858f0077e690249c3c00fcb</code></td>
+</tr>
+</tbody>
+</table>
+<p>Файл bb-probe.exe в пакете движка — 17,697,792 байт, SHA-256 <code>9f9d3ddc4af062ea42df477c90fcc5a448258a3bef255ffaf719b616bc1c2df3</code>.</p>
+<p><strong>Исходный код сторонних компонентов:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 и GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Остальные библиотеки в комплекте распространяются по разрешительным лицензиям. Тексты лицензий находятся в <code>licenses/</code> внутри пакета движка.</p>

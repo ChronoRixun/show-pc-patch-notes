@@ -1,0 +1,95 @@
+<p>Windows용 MLB The Show 26 0.1.7입니다. 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행하며 Diamond Dynasty용 로컬 서버가 포함됩니다. 게임 파일은 전혀 포함되지 않습니다.</p>
+<p><strong>다운로드</strong></p>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일과 아래 구성 요소별 ZIP을 사용해 변경된 부분만 다운로드합니다. 업데이트해도 게임, 저장 데이터와 카드는 한 폴더에 그대로 유지됩니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치:</strong> <code>show26-pc-0.1.7.zip</code> 파일을 사용하세요(<code>show26-set.json</code> 포함).</li>
+<li><strong>소스:</strong> <code>show26-source-0.1.7.zip</code>에 런타임에 해당하는 전체 소스 코드가 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>9e1bbbf17a9a568f13ba4b0419f0ec3472c29b2b13c7b9886a6009e7f3ff7bbf</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.7.zip</code></td>
+<td align="right">186,333,058</td>
+<td><code>051ded7f1ba317994146608074d0196941a226ab617d652e84ca8a4077ba4dd5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.7.zip</code></td>
+<td align="right">212,744</td>
+<td><code>6924e7cd7278a0f6ede1850c4fd9617d1b68440a27d6e6557d5707289d404afb</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.7.zip</code></td>
+<td align="right">824,732</td>
+<td><code>d4e62d140ab64b775243d978c73e75bbd6a16a9ad72af0972dd710ada4e8eaaa</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.7.zip</code></td>
+<td align="right">320,627,026</td>
+<td><code>4b58a653d99b406a2bb441cb6993cd7f8c5313f3fa095186abfe5aa0a99b0f0e</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.7.zip</code></td>
+<td align="right">528,039,677</td>
+<td><code>2cb2299e39d35a0a91379fc4bdfa2ee1531523a5a665b2ec9daaf395e5cb4b75</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>1042af4b3dbc9084e779263d4b8429fe8201a583f88b198a489aadcdccd48b31</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>0.1.5 이후 변경 사항(0.1.6 Beta의 모든 변경 사항 포함)</strong></p>
+<ul>
+<li><strong>업데이트가 빨라졌습니다.</strong> 런처 1.4.0에서는 변경된 부분만 다운로드합니다. 서버만 업데이트하면 528 MB 대신 약 0.2 MB만 받습니다. 기존 폴더에서 게임을 업데이트하며 카드를 다시 다운로드할 필요가 없습니다. 첫 업데이트 때 0.1.5 또는 0.1.6 설치 파일을 자동으로 옮깁니다. PC에서 늘 그렇듯 업데이트할 때마다 셰이더 캐시를 다시 만듭니다.</li>
+<li><strong>커스텀 유니폼이 제대로 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> 이전 버전에서 빈 상태로 저장된 유니폼은 다음 실행 때 다시 만듭니다.</li>
+<li><strong>PKG로 설치한 게임을 더 폭넓게 지원합니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768875577" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/7" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/7/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/7">#7</a>).</strong> <code>param.json</code>, <code>playgo-chunk.dat</code> 또는 <code>ampr_emu.index</code>가 콘솔에서 추출한 파일과 달라도 게임에서 사용하지 않는 부분이라면 설정을 진행하고 허용한 차이를 목록으로 보여 줍니다. 설정을 거부할 때는 항목 이름과 짧은 체크섬을 표시합니다.</li>
+<li><strong>처음 Diamond Dynasty에 들어갈 때 더 빨라졌습니다.</strong> 첫 실행 시 Live Roster 대기 시간이 약 3분에서 약 20초로 줄었습니다. 첫 실행 때 로그인 후 뜨던 네트워크 오류 창도 사라졌습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6766795258" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/6" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/6/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/6">#6</a>).</li>
+<li><strong>Diamond Dynasty 화면이 정식 게임에 더 가까워졌습니다.</strong>
+<ul>
+<li>Themed Programs 타일과 Team Affinity 패널을 컬러로 표시합니다.</li>
+<li>진행표에 프로그램 별과 Team Affinity 기호가 표시됩니다.</li>
+<li>Diamond Quest에 확률과 보너스가 표시됩니다.</li>
+<li>Collections에 표지 이미지가 표시됩니다.</li>
+<li>여러 해금 아이템에 이미지가 표시됩니다.</li>
+<li>Play vs CPU 로딩 화면에 양 팀의 라인업이 표시됩니다.</li>
+<li>홈과 원정 모두 박스 스코어에 팀 이름이 정확히 표시됩니다.</li>
+</ul>
+</li>
+<li><strong>수정 사항</strong>
+<ul>
+<li>Play vs CPU에서 원정팀으로 플레이해도 XP와 보상을 받습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6772013378" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/8" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/8/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/8">#8</a>).</li>
+<li>배트 스킨 Choice Pack을 열 때 게임이 멈추던 문제를 수정했습니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>유니폼 아이템에 이미지가 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>Forever Moonshot 보상에 실제 팩이 표시됩니다.</li>
+<li>"Player" 대신 플레이어 이름이 표시됩니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Play를 누르기 전에 <code>BB_USER_NAME</code> 값을 설정하세요. 문자, 숫자, <code>-</code> 또는 <code>_</code>를 사용해 3~16자로 입력하고 첫 글자는 문자로 시작하세요. 이 기능을 지원하는 런처에서 이름을 전달해도 됩니다.</li>
+</ul>
+</li>
+</ul>
+<p><strong>알려진 제한 사항</strong></p>
+<ul>
+<li>Play vs CPU 경기 후 보상을 받았는데도 보상 패널에 "No Rewards"가 표시될 수 있습니다. Stubs 잔액을 확인하세요.</li>
+<li>Diamond Dynasty 홈 화면에는 아직 정식 게임의 회전식 팩 목록이 없습니다.</li>
+<li>Diamond Quest는 아직 테스트가 충분하지 않습니다. 구장 경기 완료와 Leave Safely는 테스트 항목에 포함되지만 실제 게임에서 끝까지 진행해 보지는 않았습니다.</li>
+<li>아직 일대일 대전과 Marketplace는 지원하지 않습니다.</li>
+<li>PC 1대에서 테스트했습니다. RTX 5070(드라이버 621.40), Ryzen 7 5700X, Windows 11 환경입니다. 다른 그래픽 카드에서의 결과도 알려 주세요.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다. 런타임 소스(AnyKyty, GPL-2.0)와 FFmpeg 소스(LGPL-2.1-or-later)는 <code>show26-source-0.1.7.zip</code> 파일과 <code>show26-pc-0.1.7.zip</code> 파일 안에 있습니다.</p>

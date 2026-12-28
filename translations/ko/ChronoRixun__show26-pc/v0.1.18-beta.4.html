@@ -1,0 +1,94 @@
+<p>Windows용 MLB The Show 26 0.1.18-beta.4는 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행합니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<p><strong>Beta 버전입니다.</strong> 런처의 Beta 채널에서만 제공합니다. Stable은 0.1.16입니다.</p>
+<ul>
+<li><strong>받는 방법:</strong> 런처에서 Settings &gt; Updates &gt; MLB The Show 26을 열고 Beta를 선택하세요. 런처 자체가 Beta 채널이라면 Follow를 선택해도 됩니다. 업데이트 후 Play를 한 번 눌러 확인하세요.</li>
+<li><strong>Beta를 그만 사용하는 방법:</strong> Stable을 선택하면 새 Stable 버전이 나올 때까지 0.1.18-beta.4가 유지됩니다. 이전에 사용하던 버전으로 돌아가려면 Settings &gt; Updates에서 <strong>Restore previous package</strong>를 사용할 수 있을 때 선택하세요.</li>
+</ul>
+<h2>새 기능인 투구 전 멈춤 시간 단축(실험 기능)</h2>
+<p>게임은 투구할 때마다 구장 조명을 다시 계산합니다. PC에서는 이 작업이 한 프레임에 몰려 화면이 약 0.5초 동안 멈추는 일이 잦았습니다. 새 옵션은 이 작업을 여러 프레임에 나눠 처리합니다.</p>
+<ul>
+<li><strong>기본 설정에서는 꺼져 있습니다.</strong> 사용해 보려면 런처에서 <strong>Settings &gt; Game</strong>을 열고 <strong>Shorter pause before pitches (experimental)</strong>를 On으로 설정한 뒤 Play를 누르세요. 런처 자체의 Beta 채널에서 제공하는 1.9.16-beta.2 이상이 필요합니다. <strong>Settings &gt; Updates</strong>에서 런처를 Beta로 설정하세요. 옵션을 끄면 달라지는 점이 없습니다.</li>
+<li>RTX 5070에서 기본 4K 해상도로 옵션을 켜고 끈 상태에서 각각 15분씩 테스트 경기를 진행했습니다. 0.1초를 넘긴 프레임의 총 시간이 약 56초에서 8초로 줄었습니다. 평균 프레임 속도는 같았습니다.</li>
+<li>8 GB 카드(RTX 5060 Ti, 1080p)에서는 일반적인 투구 시 멈춤이 440밀리초에서 51밀리초로 줄었습니다. 15분 동안 0.1초를 넘긴 프레임의 총 시간이 43초에서 4초로 줄었습니다.</li>
+<li>8 GB 카드에서 옵션을 켜고 9이닝 경기, 야간 경기, Tampa Bay 돔 경기, Road to the Show 경기와 컴퓨터 상대 Diamond Dynasty 경기도 테스트했습니다.</li>
+</ul>
+<p><strong>남아 있는 문제와 아직 테스트하지 않은 항목</strong></p>
+<ul>
+<li>이제 화면이 타자로 전환된 뒤 몇 초에 걸쳐 작업을 나눠 처리합니다. 이때는 옵션을 껐을 때보다 프레임 속도가 조금 낮을 수 있습니다. 8 GB 카드에서는 약 1초 동안 48 FPS 대신 39 FPS였습니다.</li>
+<li>추가 안내. Pinpoint로 투구할 때 옵션을 켜면 화면 전환 후 처음 2초 동안 조명 작업이 진행되어 움직임이 더 끊겨 느껴질 수 있습니다. 불편하다면 당분간 옵션을 끄세요. 개선된 버전을 개발 중입니다.</li>
+<li>공수 교대 때 약 0.5초간 멈추는 현상은 남아 있습니다.</li>
+<li>Road to the Show에서 다음 차례로 건너뛴 뒤 첫 투구 때 잠깐 멈출 수 있습니다.</li>
+<li>구장 조명이 게임 시간으로 최대 몇 분 늦게 바뀔 수 있습니다.</li>
+<li>추가 안내. 풀 경기 후반에는 타자마다 첫 투구 때 조명이 게임 시간으로 1시간 이상 어긋나고 멈춤이 다시 발생할 수 있습니다. 옵션을 끄면 피할 수 있습니다. 원인을 찾았으며 다음 Beta에서 수정하겠습니다.</li>
+<li>AMD와 Intel 그래픽 카드, 리플레이, 홈런, 비가 오는 상황, 개폐식 지붕이 있는 구장과 해가 낮아 홈 플레이트에 그림자 경계가 뚜렷한 상황에서는 아직 테스트하지 않았습니다.</li>
+</ul>
+<p>이상하게 보이는 부분이 있으면 옵션을 끄고 어느 구장에서 몇 시에 발생했는지 Discord로 알려 주세요.</p>
+<p>방법을 찾아낸 987G와 sam110411(Fastball)에게 감사드립니다.</p>
+<p>0.1.18-beta.3 이후 다른 변경 사항은 없습니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일을 사용해 필요한 부분만 다운로드합니다. 패키지에서 라이브러리가 들어 있는 부분이 새로 바뀌어 0.1.18-beta.3에서 업데이트하면 약 188 MB입니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.18-beta.4.zip</code> 파일과 <code>show26-set.json</code> 파일을 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.18-beta.4.zip</code>에 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>395db5b849c951729fc0887eca7848a2036f689e4aa6fe2cda884b3115bae043</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.4.zip</code></td>
+<td align="right">529,712,745</td>
+<td><code>0e54252c2fd7f39cdcccc8b78d7a90f32143a5d7e66479d1ff284336b1fc10e1</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.4.zip</code></td>
+<td align="right">187,403,388</td>
+<td><code>75ccaf9efe8aac1b6df7be34701b764a052e10e10f82a6e61c2f7639db0ecc49</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>5c20fa0bf2a3be20f6b26351fd61488258cb8bc0d74b100709a484a92f0940a2</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.4.zip</code></td>
+<td align="right">321,125,996</td>
+<td><code>c0455a640ad6c6ffd7b8f1474072bad344fadcc4f0374f308a8b83f23def3a89</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.4.zip</code></td>
+<td align="right">880,865</td>
+<td><code>7f8aad77036ba4616177d6ccb7c300e57a1ce5337007c364dd7d1cf348b22490</code></td>
+</tr>
+</tbody>
+</table>
+<h2>알려진 제한 사항</h2>
+<ul>
+<li>0.1.18-beta.3의 알려진 제한 사항은 여전히 적용됩니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>

@@ -1,0 +1,82 @@
+<p><strong>Тестовая сборка (бета).</strong> Обновление локального сервера MLB The Show 24 в<br>
+<a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (<strong>1.5.0 и новее</strong>).<br>
+Оно доступно игрокам, выбравшим канал «Бета».</p>
+<h2>Что нового</h2>
+<ul>
+<li><strong>Моды составов.</strong> Набор модов, добавленный на странице <strong>Моды</strong> в лаунчере, теперь может заменить<br>
+составы. Набор должен заменять оба файла: <code>FRONTEND/STATS/ROSTER.DAT</code> и<br>
+<code>FRONTEND/STATS/ROSTER_LIVE.DAT</code>. Для модов составов нужен лаунчер <strong>1.6.2 или новее</strong>. В старых<br>
+версиях лаунчера остаются стандартные составы. В игре откройте <strong>Settings &gt; File Management &gt; Load &gt;<br>
+Rosters &gt; Live Roster</strong>, чтобы загрузить состав. При удалении набора стандартные составы<br>
+вернутся.</li>
+<li><strong>Исправление Storylines из 0.1.5.</strong> Теперь на бета-сервере при выборе плитки Storylines появляется сообщение, и игра возвращается<br>
+в меню. На локальном сервере Storylines по-прежнему недоступен.</li>
+<li>Включено всё из 0.1.6-beta.2.</li>
+</ul>
+<p><strong>Известные ограничения:</strong> моды составов проверяли только на версии игры 1.00. Если изменить имя игрока в составе, он может потерять<br>
+скан лица. Вместо него появится стандартное лицо.</p>
+<h2>Как попробовать</h2>
+<ol>
+<li>В лаунчере откройте <strong>Настройки → Обновления</strong>.</li>
+<li>В группе MLB The Show 24 выберите канал <strong>Бета</strong>.</li>
+<li>Загрузите и установите обновление. Если у вас уже стоит 0.1.6-beta.2, обновился только сервер<br>
+(около 20 MB).</li>
+</ol>
+<p>Чтобы вернуться к прежней версии, выберите <strong>Восстановить прежний движок и сервер</strong> в той же группе и снова выберите канал «Стабильный».</p>
+<p>Сообщайте об ошибках в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">сообществе The Show PC в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+или MLB Players Association и не одобрен ими. Игровые файлы не входят в комплект. Вам нужна собственная законно полученная копия игры.</p>
+<h2>Файлы</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>840 bytes</td>
+<td><code>288002f9767a3f46b6a0bf43fd4643ca07889779e4bdded01671aee513a39016</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.6-beta.2.zip</code></td>
+<td>21,793,821 bytes</td>
+<td><code>7a7d176d4f3bceb77f66d25a5e9fe1f4b9bcc1e7db0c1c57bed5cb3be979bca5</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.6-beta.3.zip</code></td>
+<td>20,239,601 bytes</td>
+<td><code>23660c1d0d706a1e1324529166b7b3333110006a83e9ffa4d90de8e2bd1c47a6</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>362 bytes</td>
+<td><code>5555fbf4a8e8fd5e014cfc150c49a04a94425fc0914023b105b8865ce54da545</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Лицензии и исходный код</h2>
+<ul>
+<li><strong>Игровой движок</strong> (<code>show24-emulator-0.1.6-beta.2.zip</code>). GNU General Public License версии 2 или<br>
+любой более поздней версии на ваш выбор (<code>LICENSE</code> в ZIP-архиве). Исходный код в ветке<br>
+<code>show24-beta</code>, коммит <code>406ede23f568705e875aa6ff04ec8475c09a19aa</code>.<br>
+<a href="https://github.com/ChronoRixun/show24-pc">Репозиторий исходного кода</a></li>
+<li><strong>Локальный сервер</strong> (<code>show24-server-0.1.6-beta.3.zip</code>). Лицензия MIT (<code>LICENSE.txt</code> в ZIP-архиве).<br>
+Исходный код в папке <code>server/</code> в ветке <code>show24-beta</code>, коммит<br>
+<code>9b907791d0a15f533ed49703b07fc3321f1f3277</code>.<br>
+В ZIP-архив входят встраиваемая версия Python 3.14.7 и Pillow 13.0.0 со своими лицензиями.<br>
+<a href="https://github.com/ChronoRixun/show24-pc">Репозиторий исходного кода</a></li>
+</ul>
+<h2>Благодарности</h2>
+<p>Порт mlb_pc создал victorgbd на основе bloodborne_pc и shadPS4. Полный список проектов<br>
+есть в README репозитория. <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>,<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a>,<br>
+<a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a></p>

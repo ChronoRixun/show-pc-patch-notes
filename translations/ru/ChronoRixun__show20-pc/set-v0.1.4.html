@@ -1,0 +1,53 @@
+<p>Движок и локальный сервер для <strong>MLB The Show 20</strong> в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a>. После 0.1.3 изменился только локальный сервер. Если в лаунчере уже есть 0.1.3, он скачает только новый сервер (около 14 MB). Для этого комплекта нужен лаунчер 1.5.0 или новее. Сначала обновите лаунчер. Он предложит обновиться при запуске или в разделе «Настройки &gt; Обновления». Старые лаунчеры при проверке этого комплекта показывают ошибку.</p>
+<p><strong>Что нового: больше событий сезона 2020 года в Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Программы 2nd и 3rd Inning</strong> в Collect &gt; Programs &gt; Featured рядом с 1st Inning. В каждой программе есть сезонная цепочка наград с наборами, выбором игроков и Stubs. После последнего уровня вы продолжаете получать по пять наборов Show за каждые 100 звёзд. За один завершённый матч против компьютера вы получаете звёзды сразу во всех трёх программах.</li>
+<li><strong>Player Programs:</strong> Al Kaline, Bob Gibson, Jorge Posada, Keith Hernandez и Andre Dawson. В каждой программе нужно пройти короткую серию Moments и один раз победить указанную команду на сложности All-Star или выше. Карточку за программу можно получить один раз. Hernandez и Dawson также дают звёзды для 3rd Inning.</li>
+<li><strong>April и May Monthly Awards:</strong> по пять игроков в каждой программе. Открывайте их поэтапно в Moments и за победы над компьютером.</li>
+<li><strong>Topps Now, 11 сентября:</strong> шесть новых Moments в Play &gt; Moments &gt; Topps Now. Награда — набор с выбором трёх карточек.</li>
+<li>В этих программах появились десятки новых коротких Moments. Всё перечисленное включено по умолчанию.</li>
+<li><strong>Изображение 3rd Inning:</strong> для обновления 1.08 уже готова золотая плитка 3rd Inning из самой игры (на ней написано «3rd Inning Voucher»). В версии 1.00 у программы общее изображение.</li>
+<li><strong>Ещё одна особая карточка:</strong> в дополнительную загрузку <strong>Скачать особые карточки</strong> добавлен Ken Griffey Sr. (All-Star). Запустите её ещё раз, чтобы добавить его. Теперь в наборе 3rd Inning Henchman можно выбрать Bruce Sutter или Griffey Sr.</li>
+</ul>
+<p><strong>Известные проблемы</strong></p>
+<ul>
+<li>Для девяти наградных карточек выпуска 2020, которых нет в архиве, используются карточки тех же игроков из ваших игровых файлов. Они помечены как заменители. Это Patrick Corbin и Tyler Glasnow (April), Hector Neris, Alex Wood и Carlos Correa (May), Chipper Jones и Shane Victorino (3rd Inning), карточка Rookie игрока Andre Dawson и Hanley Ramírez (2nd Inning).</li>
+<li>В сентябрьских Moments серии Topps Now на панели наград ещё до начала игры написано «All Rewards Earned». Награда — набор этой серии с выбором трёх карточек.</li>
+<li>У карты Conquest нет фонового изображения. В меню выбора нет названий и обложек кампаний.</li>
+<li>В Exchanges в поле количества уже вписано имя. Замените его числом экземпляров, которые хотите обменять.</li>
+<li>При первом открытии Conquest и Showdown в новых профилях игра показывает обучение.</li>
+<li>В меню выбора для Run It Back в Showdown используется изображение другой кампании.</li>
+<li>В Play vs CPU назначенный бьющий не выходит на биту. Питчер бьёт девятым. Ohtani выходит на биту, когда играет в дальнем поле.</li>
+<li>В составе перед игрой карточки питчеров отображаются как Random Pitcher. Это касается и игрока, который может подавать и отбивать, когда он играет в поле.</li>
+<li>Экипировка кэтчеров и некоторые перчатки могут выглядеть пятнистыми.</li>
+<li>При настройке лаунчер запоминает обновление 1.08, но игра пока работает на версии 01.00.</li>
+<li>В версии 01.00 в Player Programs показано общее изображение программы.</li>
+</ul>
+<p>Игровые файлы не входят в комплект. Соблюдайте условия Internet Archive и showzone.gg. Исходный код находится в <code>server/</code> и <code>engine/</code> в этом репозитории.</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.0.zip (unchanged)</td>
+<td align="right">61,023,629</td>
+<td><code>957c24ebd510719e86cd15d21a3c83ed097689e53e6005c1ffa68cabf5d9727f</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.4.zip</td>
+<td align="right">13,850,672</td>
+<td><code>61d8e21526927571c57aaa2dc077b7f403b073aef15272b0daae71fe0893951e</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Исходный код сторонних компонентов:</strong> в пакет движка этого выпуска входят DLL из пакетов MSYS2 с лицензиями GPL, LGPL, BSD и Apache. Точные пакеты исходного кода доступны в выпуске <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-msys2-20261217">sources-msys2-20261217</a>.</p>

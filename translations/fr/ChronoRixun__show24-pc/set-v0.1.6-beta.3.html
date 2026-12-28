@@ -1,0 +1,82 @@
+<p><strong>Version de test (bêta).</strong> Mise à jour du serveur local de MLB The Show 24 dans le<br>
+<a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (<strong>1.5.0 et versions ultérieures</strong>).<br>
+Elle est proposée aux joueurs qui choisissent le canal Bêta.</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Mods d’effectif.</strong> Un pack de mods ajouté sur la page <strong>Mods</strong> du lanceur peut désormais remplacer les<br>
+effectifs. Le pack devrait remplacer les deux fichiers <code>FRONTEND/STATS/ROSTER.DAT</code> et<br>
+<code>FRONTEND/STATS/ROSTER_LIVE.DAT</code>. Les mods d’effectif nécessitent le lanceur <strong>1.6.2 ou une version ultérieure</strong>. Les anciennes<br>
+versions du lanceur conservent les effectifs d’origine. Dans le jeu, allez dans <strong>Settings &gt; File Management &gt; Load &gt;<br>
+Rosters &gt; Live Roster</strong> pour charger l’effectif. Retirez le pack pour retrouver les effectifs<br>
+d’origine.</li>
+<li><strong>Correction de Storylines de la version 0.1.5.</strong> Le serveur bêta affiche désormais un message et revient au<br>
+menu quand vous sélectionnez la vignette Storylines. Storylines reste indisponible sur le serveur local.</li>
+<li>Tout le contenu de la version 0.1.6-beta.2 est inclus.</li>
+</ul>
+<p><strong>À savoir :</strong> les mods d’effectif ont été testés uniquement sur la version 1.00 du jeu. Si vous renommez un joueur dans un effectif, il peut perdre<br>
+son visage numérisé et avoir un visage générique.</p>
+<h2>Comment essayer cette version</h2>
+<ol>
+<li>Dans le lanceur, ouvrez <strong>Paramètres → Mises à jour</strong>.</li>
+<li>Dans la rubrique MLB The Show 24, choisissez le canal <strong>Bêta</strong>.</li>
+<li>Téléchargez et installez la mise à jour proposée. Si vous avez déjà la version 0.1.6-beta.2, seul le serveur<br>
+est nouveau (environ 20 Mo).</li>
+</ol>
+<p>Pour revenir en arrière, choisissez <strong>Restaurer le moteur et le serveur précédents</strong> dans la même rubrique et repassez sur le canal Stable.</p>
+<p>Signalez les bugs à la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté The Show PC sur Discord</a>.</p>
+<p>Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ou la MLB Players Association, ni approuvé par ces organisations. Aucun fichier du jeu n’est inclus. Vous devez posséder votre propre copie du jeu obtenue légalement.</p>
+<h2>Fichiers</h2>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>840 bytes</td>
+<td><code>288002f9767a3f46b6a0bf43fd4643ca07889779e4bdded01671aee513a39016</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.6-beta.2.zip</code></td>
+<td>21,793,821 bytes</td>
+<td><code>7a7d176d4f3bceb77f66d25a5e9fe1f4b9bcc1e7db0c1c57bed5cb3be979bca5</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.6-beta.3.zip</code></td>
+<td>20,239,601 bytes</td>
+<td><code>23660c1d0d706a1e1324529166b7b3333110006a83e9ffa4d90de8e2bd1c47a6</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>362 bytes</td>
+<td><code>5555fbf4a8e8fd5e014cfc150c49a04a94425fc0914023b105b8865ce54da545</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Licences et code source</h2>
+<ul>
+<li><strong>Moteur du jeu</strong> (<code>show24-emulator-0.1.6-beta.2.zip</code>). GNU General Public License, version 2 ou<br>
+toute version ultérieure de votre choix (<code>LICENSE</code> dans le ZIP). Le code source se trouve sur la branche<br>
+<code>show24-beta</code> au commit <code>406ede23f568705e875aa6ff04ec8475c09a19aa</code>.<br>
+<a href="https://github.com/ChronoRixun/show24-pc">Dépôt du code source</a></li>
+<li><strong>Serveur local</strong> (<code>show24-server-0.1.6-beta.3.zip</code>). Licence MIT (<code>LICENSE.txt</code> dans le ZIP).<br>
+Le code source se trouve dans <code>server/</code> sur la branche <code>show24-beta</code> au commit<br>
+<code>9b907791d0a15f533ed49703b07fc3321f1f3277</code>.<br>
+Le ZIP contient Python 3.14.7 intégré et Pillow 13.0.0 sous leurs propres licences.<br>
+<a href="https://github.com/ChronoRixun/show24-pc">Dépôt du code source</a></li>
+</ul>
+<h2>Crédits</h2>
+<p>Le portage est mlb_pc de victorgbd, basé sur bloodborne_pc et shadPS4. La liste complète des projets<br>
+figure dans le README du dépôt. <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>,<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a>,<br>
+<a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a></p>

@@ -1,0 +1,96 @@
+<p><strong>Atualização beta de MLB The Show 24.</strong> Exige o Show PC Launcher <strong>1.8.0</strong> ou posterior e sua própria cópia do <strong>jogo base 1.00</strong>.</p>
+<h2>Novidades</h2>
+<p><strong>Erros de gráficos</strong></p>
+<ul>
+<li>Corrigimos o problema que fazia os jogadores escurecerem e voltarem ao normal de um arremesso para o outro em partidas diurnas. Durante o carregamento, às vezes a placa de vídeo e o jogo gravavam parte da iluminação do estádio ao mesmo tempo e um valor se perdia. Ele continuava perdido até você fechar o jogo. A cada inicialização, era questão de sorte. Nos nossos testes, isso aconteceu na maioria das vezes. A correção está sempre ativada. Você não precisa configurar nada.
+<ul>
+<li>Testamos uma partida diurna completa e várias curtas no Yankee Stadium, além de uma partida diurna curta em cada um de outros sete estádios, tudo no mesmo PC com uma placa NVIDIA. Não vimos nenhum jogador escurecer. Ainda não verificamos partidas noturnas nem placas AMD. Se você ainda vir jogadores escurecendo, mande uma captura de tela e seus logs pra gente.</li>
+</ul>
+</li>
+<li>Corrigimos as pontas longas e brilhantes como vidro que podiam sair da cabeça ou do capacete de um jogador em close. Elas vinham de uma parte do suor na pele que era desenhada com dados antigos. Filmamos três partidas completas de teste e uma mais curta com essa correção, incluindo replays e cenas entre jogadas, e não vimos nenhuma ponta.</li>
+<li>Nenhuma das duas correções reduziu a taxa de quadros de forma mensurável nos nossos testes.</li>
+<li>Corrigimos um erro que podia interromper uma partida no meio de uma jogada com um erro de gráficos. Às vezes o jogo descreve uma textura que teria vários gigabytes. O motor calculava o tamanho errado, reservava bem menos memória do que precisava e ultrapassava o limite da área reservada. Agora ele ignora essas texturas.</li>
+<li>O que sabemos e o que ainda não sabemos. Encontramos esse erro em várias partidas longas de teste em dois PCs diferentes e já corrigimos. Não podemos dizer se foi ele que causou a falha que você pode ter visto. Se o jogo ainda parar, vá até <strong>Support</strong> no launcher, escolha <strong>Save logs</strong> e envie o ZIP pra gente.</li>
+</ul>
+<p><strong>Seu progresso</strong></p>
+<ul>
+<li>Se outro programa estiver usando seu save, o jogo agora mantém a alteração e tenta de novo. Antes, essa alteração podia se perder. O jogo também guarda uma cópia de segurança.</li>
+</ul>
+<p><strong>Online</strong></p>
+<ul>
+<li>As partidas devem se conectar mesmo com conexões de internet mais lentas. Se a conexão com nosso servidor de retransmissão cair por um instante, o jogo agora faz login nele de novo. Antes, isso não acontecia.</li>
+<li>Uma partida concluída agora dá todas as recompensas quando o outro jogador sai bem no final.</li>
+<li>Se o resultado não puder ser entregue, ele é enviado de novo. A inscrição em Events continua aberta até chegar o último resultado.</li>
+<li>Um desafio entre amigos cancelado já não bloqueia sua próxima busca ou partida.</li>
+<li>Uma troca já não retira a última cópia de uma carta da sua escalação de Events.</li>
+<li>Testamos uma partida de uma entrada no modo entre amigos, usando dois dos nossos PCs pelo nosso serviço online. A partida foi até o fim e os dois PCs informaram o mesmo resultado. Os cinco pontos acima só foram verificados em testes automatizados. Simulamos a conexão lenta em um único PC.</li>
+</ul>
+<p><strong>Abertura e encerramento</strong></p>
+<ul>
+<li>Se o jogo não conseguisse iniciar e mostrasse um erro, ele podia travar ao fechar ou continuar rodando em segundo plano. Agora fecha corretamente.</li>
+<li><strong>Apply and restart the game</strong> no menu dentro do jogo agora se chama <strong>Save settings and quit the game</strong>, porque é isso que a opção sempre fez.</li>
+</ul>
+<h2>Antes de atualizar</h2>
+<ul>
+<li><strong>Jogo online:</strong> os dois jogadores precisam desta Beta. Não dá para jogar contra quem usa a 0.1.8-beta.9 ou anterior.</li>
+<li><strong>Como voltar:</strong> depois que você jogar nesta versão, o launcher não volta para uma anterior. Seu progresso passa para a nova versão.</li>
+<li><strong>Como começar do zero:</strong> seu progresso agora tem uma cópia de segurança. Para recomeçar, feche o jogo e o launcher. Depois, mova para outra pasta todos os arquivos cujo nome começa com <code>state.</code>, não só o <code>state.json</code>.</li>
+</ul>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li><strong>Travamentos breves antes de um arremesso.</strong> A imagem ainda pode parar por até cerca de meio segundo entre dois arremessos. Encontramos a causa e estamos testando uma correção, mas ela não está nesta versão.</li>
+<li><strong>As trocas em Exchanges no Diamond Dynasty</strong> só funcionam se as cartas que você escolher atingirem o valor total de uma vez. Com menos cartas, nada é trocado e o jogo não explica por quê. Você fica com suas cartas. Isso será corrigido em uma versão futura.</li>
+<li><strong>O Equipment Pack</strong> das recompensas de Ranked (classificação de 600 pontos) ainda não pode ser aberto. Ele fica no seu inventário. Isso também será corrigido.</li>
+<li><strong>PCs com 16 GB de memória</strong> podem chegar bem perto do limite durante partidas longas. Feche outros programas, como o navegador, antes de jogar.</li>
+</ul>
+<p>Escolha o canal <strong>Beta</strong> para MLB The Show 24 em <strong>Settings &gt; Updates</strong> e depois escolha <strong>Update engine and server</strong> na página do Show 24.</p>
+<h2>Arquivos</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">938 bytes</td>
+<td><code>0bfcdc71e20987a697b45251e3f07d8bc899ce7e9171edcf8665a276fe268148</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.8-beta.10.zip</code></td>
+<td align="right">21,883,611 bytes</td>
+<td><code>b3b7d4ddc37472d3fb1fb72a666b8f4d0928d8ac76fca4726e0ef87f39b19673</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.8-beta.10.zip</code></td>
+<td align="right">19,871,016 bytes</td>
+<td><code>1f3d244d661667fd15c40b63fa04680bd466ef9bbe0c885be70788d0f011d211</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td align="right">169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td align="right">364 bytes</td>
+<td><code>020faca39540cdc6a08cee6e323279cb7db2f45d82d81b2ab199f88ea815b887</code></td>
+</tr>
+</tbody>
+</table>
+<p>O arquivo do perfil é o mesmo da 0.1.8-beta.9.</p>
+<h2>Alterações técnicas</h2>
+<ul>
+<li>Superfície do suor. Cada thread da GPU agora reserva seus próprios espaços para os triângulos que desenha. Antes, nas placas NVIDIA, alguns espaços podiam se sobrepor e outros nunca recebiam dados. Assim, dados antigos da memória apareciam como pontas.</li>
+<li>Corpos dos jogadores (skinning). O shader lê a posição de um vértice que a mesma tarefa depois sobrescreve com outros dados. Agora ele sempre lê a posição correta. Encontramos isso no código. Não vimos nenhum defeito visível causado por isso no Show 24.</li>
+<li>Iluminação do estádio. Os dados de um pequeno buffer que a placa de vídeo e o jogo gravam ao mesmo tempo agora são combinados valor por valor em vez de blocos de 64 bytes. O buffer pode ficar em quatro posições diferentes dentro de um bloco desses. Vimos a correção funcionar no jogo em três delas. A quarta só foi verificada em um teste automatizado.</li>
+</ul>
+<h2>Licenças e código-fonte</h2>
+<ul>
+<li><strong>Motor do jogo.</strong> GNU General Public License, versão 2 ou posterior. Veja <code>LICENSE</code> dentro do ZIP. Código-fonte: commit do motor <code>0af67becd38132c358ca253d3fabaaae8d44d4fb</code> em <code>pvp-beta</code>. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+<li><strong>Servidor local.</strong> Licença MIT. Veja <code>LICENSE.txt</code> dentro do ZIP. Código-fonte: commit <code>af48d2fab60e17dbf8afeea994287739577eda04</code> em <code>show24-beta</code>, pasta <code>server/</code>. As dependências incluídas têm suas próprias licenças. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+</ul>
+<p>Projeto independente. Você precisa da sua própria cópia de MLB The Show 24 obtida legalmente.</p>

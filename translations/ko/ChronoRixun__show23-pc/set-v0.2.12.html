@@ -1,0 +1,18 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.0.0 이상)의 MLB The Show 23 엔진 및 서버 업데이트 0.2.12입니다.</p>
+<h2>새 기능</h2>
+<ul>
+<li><strong>커스텀 유니폼이 경기장에서 제대로 표시됩니다.</strong> 게임에서 직접 디자인한 유니폼의 텍스처가 경기 중 더 이상 번지지 않습니다(<a href="https://github.com/ChronoRixun/show23-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show23-pc/issues/1/hovercard">#1</a>).</li>
+<li><strong>기존에 비어 있던 커스텀 유니폼을 자동으로 복구합니다.</strong> 이미 손상된 상태로 저장했다면 다음에 Play를 누를 때 손상된 복사본을 <code>.blank-bak</code> 파일로 따로 보관하고 게임에서 다시 만듭니다. 디자인 자체는 바뀌지 않습니다.</li>
+<li>프레임 속도에 측정 가능한 영향은 없습니다. 테스트용으로 수정 사항을 끄려면 <code>BB_SHOW_UNIFORM_READBACK=0</code>으로 설정하세요.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<p>show-pc 런처에서 <strong>Settings &gt; Updates &gt; Check for updates</strong>로 이동한 뒤 <strong>Download 0.2.12</strong>와 <strong>Update engine and server</strong>를 선택하세요. 저장 데이터, Diamond Dynasty 진행 상황, 설정과 가져온 카드는 그대로 유지됩니다.</p>
+<p>Beta 채널의 일대일 대전 Beta 0.3.0-beta.2에도 같은 수정 사항이 적용됩니다.</p>
+<h2>파일</h2>
+<p><code>set.json</code>에는 런처가 다운로드하고 확인하는 구성 요소 3개(게임 엔진, 로컬 서버, 게임 프로필)가 있습니다. <code>SHA256SUMS.txt</code>에는 사용자가 확인할 수 있도록 모든 파일이 나열되어 있습니다.</p>
+<p><a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a> 또는 <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">문제 신고 양식</a>을 통해 질문이나 제보를 보내 주세요.</p>
+<p>이 프로젝트는 Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다. 게임은 직접 보유하고 있어야 합니다.</p>
+<h2>소스</h2>
+<ul>
+<li>게임 엔진과 서버는 이 저장소의 v0.2.12 태그(<code>engine/</code>, GPL-2.0-or-later 및 <code>server/</code>), <code>stable-0.2</code> 브랜치에 있습니다.</li>
+</ul>

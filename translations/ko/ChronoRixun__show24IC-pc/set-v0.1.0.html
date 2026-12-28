@@ -1,0 +1,60 @@
+<p><strong>International Classic</strong>은 <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(Beta 채널 1.9.15-beta.3 이상)용 MLB The Show 24 비공식 에디션으로 국가대표팀 16개가 등장합니다. 런처가 이 릴리스를 직접 다운로드합니다. 본인 소유의 PS4용 MLB The Show 24(CUSA43942, 버전 1.00) 압축을 풀어 준비하세요.</p>
+<p><strong>0.1.0은 데모입니다.</strong></p>
+<ul>
+<li>국가대표팀 16개와 실명 선수 416명으로 오프라인 Exhibition을 플레이할 수 있습니다. 얼굴은 일반 얼굴이고 능력치는 저희가 정했습니다.</li>
+<li>팀 선택 화면, 점수 표시창과 공용 이미지를 쓰는 경기장 전광판에 자체 제작한 팀 엠블럼이 표시됩니다.</li>
+<li>설치와 저장 데이터는 별도입니다. 기존 MLB The Show 24 설정은 그대로입니다.</li>
+</ul>
+<p><strong>알려진 제한 사항</strong></p>
+<ul>
+<li>팀은 아직 MLB 유니폼을 입습니다. 예를 들어 쿠바는 Orioles, 일본은 Red Sox 유니폼을 입습니다. 경기장 표지판과 중계도 기존 MLB 그대로입니다.</li>
+<li>Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty와 온라인 플레이는 현재 꺼져 있습니다. 메인 메뉴에 타일이 표시되지만 작동하지 않습니다.</li>
+<li>Practice는 열리지만 팀 선택만 테스트했습니다.</li>
+<li>타이틀 화면에 네트워크 오류가 표시됩니다. OK를 누르세요. 오프라인에서는 정상입니다.</li>
+<li>이닝 수 같은 게임 옵션이 재시작 후 기본값으로 돌아갈 수 있습니다.</li>
+<li>대진 소개와 홈런 이후에 나오는 구단 애니메이션은 국가대표팀용으로는 없습니다.</li>
+<li>투타 겸업 선수는 투수로만 출전하며 기본 선수 초상화가 여러 선수에게 중복 표시될 수 있습니다.</li>
+<li>첫 실행 시 본인의 게임 폴더에서 에디션 파일을 만들고 셰이더를 컴파일하므로 시간이 더 걸립니다.</li>
+<li>이 패키지에는 show24-pc의 로컬 서버 구성 요소가 들어 있습니다. 이 데모에서는 사용하지 않습니다. 소스 코드는 <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server"><code>server/</code>(커밋 a3fec8f)</a>에 있습니다. 서버의 SOURCE.txt에 적힌 커밋은 공개된 적이 없습니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다.</p>
+<p>이 저장소의 <code>engine/</code>에는 <code>7e9ba2d0239c0b70505df79d852c7e6a27c6dadb</code> 커밋에 적용할 엔진 변경 사항이 패치로 들어 있습니다. 해당 커밋은 <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>에 있습니다. bb-probe.exe는 이 저장소의 <code>set-v0.1.0</code> 태그에서 빌드한 엔진에서 디버그 정보를 제거한 파일입니다(llvm-strip --strip-debug). 다른 파일은 빌드한 그대로입니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show24intl-emulator-0.1.0.zip</td>
+<td align="right">21,871,114</td>
+<td><code>19c3236d56c85c75f6b0810c6d498d59111c0b43fb38f5f05901a4eea5eae492</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.0.zip</td>
+<td align="right">19,862,720</td>
+<td><code>6c6f0147ee5db678e25cb90c437910d2ff1f49c1c6b348212723b84abc6b1c48</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.0.zip</td>
+<td align="right">774,213</td>
+<td><code>32e00bc9b9b5033d2729572eaa16a011cc1c384c826fecff26200039a0779594</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">835</td>
+<td><code>0c4a44f0a8719902c2850533208bb9e5ffe9befef230ea250e58a475845ed999</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>060bd0e8b411de3627e11c6896e22c9ac3da65b49142055fd0510388d205dce8</code></td>
+</tr>
+</tbody>
+</table>
+<p>엔진 패키지에 들어 있는 bb-probe.exe는 17,630,208바이트이며 SHA-256은 <code>7d613c8d67c028bb963de5882f394ef472fb04c41b10b8d4a30e8e088f862e57</code>입니다.</p>
+<p><strong>외부 소스 코드</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+함께 제공되는 나머지 라이브러리에는 허용 범위가 넓은 라이선스가 적용됩니다. 라이선스 전문은 엔진 패키지의 <code>licenses/</code>에 있습니다.</p>

@@ -1,0 +1,70 @@
+<p><strong>Тестовая сборка (бета).</strong> Тестовая сборка игрового движка MLB The Show 24 в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.1.0 и новее). Она доступна только игрокам, выбравшим канал «Бета». Остальные остаются на 0.1.4.</p>
+<h2>Что проверяем</h2>
+<ul>
+<li>Возможное исправление вылетов на <strong>картах GeForce GTX 16-й и 10-й серий</strong> (например, GTX 1660 Ti или GTX 1070).<br>
+Игра закрывается с графической ошибкой на экране <strong>Swing Analysis</strong> или на поле. Теперь движок<br>
+правильно преобразует данные глубины между 16-битным форматом игры и форматом этих карт.</li>
+</ul>
+<p>На этих картах исправление пока не подтвердили. Для этого и нужна тестовая сборка. Локальный сервер<br>
+тот же, что в 0.1.4.</p>
+<h2>Как попробовать</h2>
+<ol>
+<li>В лаунчере откройте <strong>Настройки → Обновления</strong>.</li>
+<li>В группе MLB The Show 24 выберите канал <strong>Бета</strong>.</li>
+<li>Загрузите и установите предложенное обновление (около 21 MB).</li>
+</ol>
+<p>Чтобы вернуться к прежней версии, выберите <strong>Восстановить прежний движок и сервер</strong> в той же группе и снова выберите канал «Стабильный».</p>
+<p>Расскажите, был ли вылет, и укажите модель видеокарты. Напишите на форуме ошибок в<br>
+ <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">сообществе The Show PC в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+или MLB Players Association и не одобрен ими. Игровые файлы не входят в комплект. Вам нужна собственная законно полученная копия игры.</p>
+<h2>Файлы</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>780 bytes</td>
+<td><code>7babf6e1ae8772a7d9adc1ed44d091a797cf31b04427fe57dd7374b735c79985</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.5-beta.1.zip</code></td>
+<td>21,777,136 bytes</td>
+<td><code>8633f043fa813f114ec979edf338dc5d94975a3ee8217d689b5b844d4309e8f6</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.4.zip</code></td>
+<td>19,738,896 bytes</td>
+<td><code>a1d31b953c7e3d0a45a2a186aaafc741e0098cf0fbf4143cd133f62a70a157f4</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>355 bytes</td>
+<td><code>f471c7ea286dff8713269c6df9fe16a178ac6434a9f1a328b72cd047f1bf25cc</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Лицензии и исходный код</h2>
+<ul>
+<li><strong>Игровой движок</strong> (<code>show24-emulator-0.1.5-beta.1.zip</code>): GNU General Public License версии 2 или<br>
+любой более поздней версии на ваш выбор (<code>LICENSE</code> в ZIP-архиве). Исходный код сборки — <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(ветка show24-beta, коммит <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4"><tt>1add9cb</tt></a>). Точные сведения есть в <code>SOURCE.txt</code><br>
+в ZIP-архиве. Преобразование глубины сделано по исправлению в <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>.</li>
+<li><strong>Локальный сервер</strong> (<code>show24-server-0.1.4.zip</code>, без изменений): лицензия MIT (<code>LICENSE.txt</code> в ZIP-архиве). Исходный код —<br>
+папка <code>server/</code> в том же репозитории (коммит <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6"><tt>9886988</tt></a>).</li>
+</ul>
+<h2>Благодарности</h2>
+<p>Порт <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> создал victorgbd на основе<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> и <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+Полный список проектов есть в README репозитория.</p>

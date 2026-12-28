@@ -1,0 +1,49 @@
+<p>Première version de show23-pc. Jouez à votre propre copie de MLB The Show 23 (PS4) sous Windows, avec Diamond Dynasty sur un petit serveur local sur votre PC.</p>
+<h2>Téléchargement</h2>
+<p><code>show23-pc-0.1.0-win64-portable.zip</code> : extrayez tout le contenu du ZIP et lancez <code>show23-pc.exe</code>. <code>launcher.json</code> et <code>SHA256SUMS.txt</code> servent à la mise à jour du lanceur et à la vérification de votre téléchargement.</p>
+<h2>Contenu de la version 0.1.0</h2>
+<ul>
+<li>
+<p><strong>Configuration</strong> à partir de vos propres fichiers de jeu : un dossier 1.00 décompressé ou votre propre fichier de paquet avec un outil d’extraction que vous fournissez. La mise à jour 1.21 est facultative et fournit la plupart des images des cartes spéciales.</p>
+</li>
+<li>
+<p><strong>Jouer</strong> démarre le serveur local et le jeu. Fermer le jeu arrête les deux.</p>
+</li>
+<li>
+<p><strong>Diamond Dynasty</strong> sur le serveur local :</p>
+<ul>
+<li>le nom de votre choix, une formation de départ de 26 joueurs Common et 5 000 Stubs ;</li>
+<li>packs, échanges, Programs et Team Affinity, Showdown, Mini Seasons et Conquest.</li>
+</ul>
+</li>
+<li>
+<p><strong>Import special cards</strong> (importer les cartes spéciales, facultatif, environ 35 Mo et 5 minutes) :</p>
+<ul>
+<li>votre PC récupère la liste des cartes sur le site public de l’éditeur ;</li>
+<li>ajoute environ 1 775 cartes spéciales avec leurs illustrations d’origine, principalement tirées de vos propres fichiers 1.21 ;</li>
+<li>ajoute 40 packs d’événement : Chase Packs, Diamond Duos et Lou Gehrig Day.</li>
+</ul>
+</li>
+<li>
+<p><strong>Mode manuel</strong> pour les joueurs qui préfèrent se passer du lanceur : <code>manual\setup.cmd</code> et <code>manual\play.cmd</code> sous Windows, et <code>setup.sh</code> et <code>play.sh</code> sous Linux avec votre propre version Linux de shadPS4 compilée depuis la branche <code>release</code> du dépôt de l’émulateur. Consultez <code>manual\README.txt</code> dans le ZIP.</p>
+</li>
+</ul>
+<h2>Limites connues</h2>
+<ul>
+<li>Les matchs ne tiennent pas 60 FPS de façon constante.</li>
+<li>Aucun match complet contre le CPU n’a été joué du début à la fin dans la version publiée.</li>
+<li>Les cartes Captain restent à tester.</li>
+<li>Environ 211 cartes spéciales ne correspondent à aucun joueur de l’effectif et sont écartées.</li>
+<li>Les packs à choix ne sont pas pris en charge.</li>
+<li>La mise à jour automatique du lanceur n’a pas encore été essayée avec une vraie version publiée.</li>
+<li>Il vous faut votre propre copie du jeu obtenue légalement. Aucun fichier de jeu ni illustration de carte n’est fourni ici.</li>
+</ul>
+<p>Le projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations.</p>
+<h2>Source</h2>
+<ul>
+<li>Lanceur : ce dépôt (GPL-3.0).</li>
+<li>Serveur et outils : <a href="https://github.com/ChronoRixun/show23-pc">https://github.com/ChronoRixun/show23-pc</a> (MIT).</li>
+<li>Émulateur : <a href="https://github.com/ChronoRixun/show23-pc-emulator">https://github.com/ChronoRixun/show23-pc-emulator</a>, branche <code>release</code>, tag v0.1.0 (GPL-2.0-or-later, une version dérivée de shadPS4).</li>
+</ul>
+<h2>Crédits</h2>
+<p>shadPS4 et ses contributeurs. Le portage mlb_pc de MLB The Show 24, dont les notes de correction ont guidé nos corrections du moteur. Tous les crédits figurent dans le README.</p>

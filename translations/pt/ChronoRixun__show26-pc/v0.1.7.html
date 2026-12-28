@@ -1,0 +1,95 @@
+<p>MLB The Show 26 0.1.7 para Windows. Roda sua própria cópia de PS5 (<code>PPSA30630</code>, atualização <code>01.018.000</code>) e inclui um servidor local para Diamond Dynasty. Não contém nenhum arquivo do jogo.</p>
+<p><strong>Downloads</strong></p>
+<ul>
+<li><strong>O launcher 1.4.0 ou posterior</strong> baixa só os componentes que mudaram, usando <code>set.json</code> e os ZIPs dos componentes abaixo. As atualizações mantêm o jogo em uma só pasta, junto com seus saves e cartas.</li>
+<li><strong>O launcher 1.2.1–1.3.x e as instalações manuais:</strong> use <code>show26-pc-0.1.7.zip</code> (com <code>show26-set.json</code>).</li>
+<li><strong>Código-fonte:</strong> <code>show26-source-0.1.7.zip</code> contém todo o código-fonte correspondente ao ambiente de execução.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>9e1bbbf17a9a568f13ba4b0419f0ec3472c29b2b13c7b9886a6009e7f3ff7bbf</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.7.zip</code></td>
+<td align="right">186,333,058</td>
+<td><code>051ded7f1ba317994146608074d0196941a226ab617d652e84ca8a4077ba4dd5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.7.zip</code></td>
+<td align="right">212,744</td>
+<td><code>6924e7cd7278a0f6ede1850c4fd9617d1b68440a27d6e6557d5707289d404afb</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.7.zip</code></td>
+<td align="right">824,732</td>
+<td><code>d4e62d140ab64b775243d978c73e75bbd6a16a9ad72af0972dd710ada4e8eaaa</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.7.zip</code></td>
+<td align="right">320,627,026</td>
+<td><code>4b58a653d99b406a2bb441cb6993cd7f8c5313f3fa095186abfe5aa0a99b0f0e</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.7.zip</code></td>
+<td align="right">528,039,677</td>
+<td><code>2cb2299e39d35a0a91379fc4bdfa2ee1531523a5a665b2ec9daaf395e5cb4b75</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>1042af4b3dbc9084e779263d4b8429fe8201a583f88b198a489aadcdccd48b31</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Novidades desde a 0.1.5</strong> (incluindo tudo da beta 0.1.6)</p>
+<ul>
+<li><strong>Atualizações mais rápidas.</strong> Com o launcher 1.4.0, só os componentes que mudaram são baixados. Uma atualização só do servidor ocupa cerca de 0,2 MB em vez de 528 MB. O jogo é atualizado na mesma pasta e suas cartas nunca são baixadas de novo. A primeira atualização transfere automaticamente sua instalação da 0.1.5 ou 0.1.6. O cache de shaders é recriado depois de cada atualização, como de costume no PC.</li>
+<li><strong>Os uniformes personalizados aparecem corretamente (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> Se uma versão anterior salvou um uniforme em branco, ele é recriado na próxima vez que você abre o jogo.</li>
+<li><strong>Mais cópias instaladas a partir de PKG podem ser configuradas (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768875577" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/7" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/7/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/7">#7</a>).</strong> A configuração agora aceita diferenças em <code>param.json</code>, <code>playgo-chunk.dat</code> ou <code>ampr_emu.index</code> em relação à cópia extraída de um console, quando o jogo não usa esses dados. Ela lista o que aceitou. Se recusar, informa o campo e mostra uma soma de verificação curta.</li>
+<li><strong>Primeiro acesso a Diamond Dynasty mais rápido.</strong> Na primeira vez que você abre o jogo, a espera pelo Live Roster cai de cerca de 3 minutos para uns 20 segundos. A mensagem de erro de rede depois do login nessa primeira vez sumiu (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6766795258" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/6" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/6/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/6">#6</a>).</li>
+<li><strong>Diamond Dynasty está mais parecido com a versão comercial:</strong>
+<ul>
+<li>blocos coloridos de Themed Programs e painéis coloridos de Team Affinity;</li>
+<li>estrelas de programa e símbolos de Team Affinity nas trilhas;</li>
+<li>chances e bônus de Diamond Quest;</li>
+<li>capas de Collections;</li>
+<li>imagens de muitos itens desbloqueáveis;</li>
+<li>a tela de carregamento de Play vs CPU mostra as duas escalações;</li>
+<li>o box score mostra os nomes certos dos times, em casa ou fora.</li>
+</ul>
+</li>
+<li><strong>Correções:</strong>
+<ul>
+<li>Jogar como visitante em Play vs CPU agora dá XP e recompensas (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6772013378" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/8" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/8/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/8">#8</a>).</li>
+<li>O Choice Pack de skins de tacos já não trava (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>Os uniformes mostram suas imagens (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>As recompensas de Forever Moonshot mostram os pacotes reais.</li>
+<li>O jogo usa seu nome de jogador em vez de “Player” (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Defina <code>BB_USER_NAME</code> antes de clicar em Play (3–16 caracteres, entre letras, números, <code>-</code> ou <code>_</code>, começando com uma letra) ou deixe um launcher compatível passar seu nome.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Limitações conhecidas</strong></p>
+<ul>
+<li>O painel de recompensas pode mostrar “No Rewards” depois de uma partida de Play vs CPU mesmo que você tenha recebido a recompensa. Confira seu saldo de Stubs.</li>
+<li>A tela inicial de Diamond Dynasty ainda não tem o carrossel de pacotes da versão comercial.</li>
+<li>Diamond Quest ainda não foi testado por completo. Os testes cobrem o fim de uma partida no estádio e Leave Safely, mas ainda não jogamos essas partes até o fim no jogo.</li>
+<li>Ainda não há confrontos diretos nem Marketplace.</li>
+<li>Testamos em um PC com RTX 5070 (driver 621.40), Ryzen 7 5700X e Windows 11. Conte pra gente como foi com outras placas de vídeo.</li>
+</ul>
+<p>Ajuda e novidades no <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord da comunidade The Show PC</a>.</p>
+<p>As licenças e os créditos estão em <code>README.md</code> e <code>licenses/</code>. O código-fonte do ambiente de execução (AnyKyty, GPL-2.0) e o do FFmpeg (LGPL-2.1-or-later) estão em <code>show26-source-0.1.7.zip</code> e dentro de <code>show26-pc-0.1.7.zip</code>.</p>

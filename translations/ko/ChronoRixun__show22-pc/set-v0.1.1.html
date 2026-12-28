@@ -1,0 +1,61 @@
+<p><strong>MLB The Show 22</strong>(PS4, CUSA29733, 버전 1.00)용 엔진입니다. <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(1.9.14 이상)에서 사용합니다. 런처가 이 릴리스를 직접 다운로드합니다.</p>
+<p><strong>0.1.1의 새로운 기능</strong></p>
+<ul>
+<li><strong>그래픽 문제로 게임이 튕기지 않도록 예방 차원에서 수정했습니다.</strong> Show 24에서 크기가 불가능한 값으로 지정된 텍스처를 발견했습니다. 엔진이 이를 잘못 계산해 그래픽 카드가 작동을 멈출 수 있었습니다. 이제 이 텍스처는 제외합니다. Show 22도 같은 엔진 코드를 사용하므로 같은 수정 사항을 적용했습니다. Show 22에서는 이 문제가 발생한 사례를 확인하지 못했습니다.</li>
+<li><strong>선수 피부의 땀이 이제 빠짐없이 표현됩니다.</strong> 이전에는 NVIDIA 그래픽 카드에서 일부가 보이지 않았습니다. MLB The Show 24에서는 같은 오류로 클로즈업 때 선수 주변에 가느다란 삼각형이 번쩍였습니다. Show 22에서는 이런 삼각형을 보지 못했지만 원인이 된 오류는 있었습니다.</li>
+<li><strong>입력한 내용이 이제 게임 로그에 남지 않습니다.</strong> 지금까지는 게임 입력란에 쓴 내용이 PC의 로그에 저장됐습니다. 이제 글자 수만 기록합니다.</li>
+<li><strong>성능이 낮은 그래픽 카드에서의 FSR 4</strong> 이제 FSR 4가 그래픽 카드에 큰 부담을 주면 설정 메뉴에 경고가 표시됩니다. GTX 카드, 메모리가 7.5 GB 미만인 카드, 그 밖에 FSR 4를 빠르게 처리하지 못하는 카드가 대상입니다. 이런 카드에서 FSR 4로 저장해 두었다면 한 번만 FSR 3.1로 전환하고 알려 줍니다. FSR 4를 다시 선택할 수 있습니다. Show 22에서는 이런 카드로 시험해 보지 못했습니다.</li>
+<li><strong>GTX 10 카드</strong> GTX 10 카드에서 그대로 실행할 수 없는 셰이더 때문에 게임이 멈추는 문제는 이제 발생하지 않을 것으로 보입니다. 게임의 모든 픽셀 셰이더를 확인했지만 테스트는 더 최신 카드에서만 할 수 있었습니다. 게임이 어떻게 돌아가는지 알려 주세요.</li>
+<li>재시작할 수 있을 때만 "Apply and restart the game"(적용 후 게임 재시작) 버튼이 표시됩니다.</li>
+<li>직접 빌드하는 분들을 위해 Windows에서 <code>BB_JOBS</code>로 동시에 실행할 빌드 작업 수를 제한할 수 있게 했습니다. 제한이 없으면 메모리가 16 GB인 PC에서도 메모리가 부족해질 수 있습니다.</li>
+<li>엔진 패키지에 <code>utf8_range</code>(MIT)의 라이선스 전문을 추가했습니다. 0.1.0부터 들어 있던 작은 라이브러리인데 실수로 전문을 빠뜨렸습니다.</li>
+</ul>
+<p>그 밖의 변경 사항은 없습니다. 여전히 오프라인 기술 데모입니다. Exhibition 경기를 컨트롤러로 직접 플레이하거나 CPU vs CPU로 관전할 수 있습니다. Diamond Dynasty는 개발 중이며 이 버전에는 포함되지 않습니다.</p>
+<p>Windows 11에서 RTX 5070으로 CPU vs CPU 경기 2이닝(약 37분)과 GTX 10 카드의 처리 방식으로 11분간 경기를 테스트했고 게임이 튕기지 않았습니다.</p>
+<p><strong>알려진 문제</strong>(0.1.0과 동일)</p>
+<ul>
+<li>메인 메뉴가 열리면 "NETWORK ERROR: The Online features of MLB The Show are disabled"가 표시됩니다. OK를 누르세요. 이 버전은 오프라인 전용입니다.</li>
+<li>첫 실행 시 셰이더를 컴파일하므로 처음 몇 번은 불러오는 데 시간이 더 걸립니다.</li>
+<li>지금까지 NVIDIA RTX 5070과 RTX 5060 Ti 카드만 테스트했습니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다. 직접 소유한 게임(CUSA29733, 기본 버전 1.00)이 필요합니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.1.zip</td>
+<td align="right">22,445,937</td>
+<td><code>fdf240241d90217af01a4e7cb0eb5712a7ecf62182e42b14528fcaa3e46ccedc</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>46e32c847ea791147731f53f5b3c29b6ac56e78f74a367fa561ffa0e2d9ff8c2</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>65de310b8a19ca1c38e9718388704c04b3967440c9dccb339d3eed2029290faa</code></td>
+</tr>
+</tbody>
+</table>
+<p>서버와 프로필 구성 요소는 0.1.0과 같은 파일입니다. 엔진 패키지에 들어 있는 bb-probe.exe는 17,742,336바이트이며 SHA-256은 <code>350709e6622bd3dae90e61b4d78552632b76ed08abe4974342333f4c10601d38</code>입니다.</p>
+<p>이 저장소의 <code>engine/</code>에는 <code>show23-0.2.0</code> 태그(<a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>)에 적용할 엔진 변경 사항이 패치로 들어 있습니다. bb-probe.exe는 이 저장소의 <code>set-v0.1.1</code> 태그에서 빌드한 엔진에서 디버그 정보를 제거한 파일입니다(llvm-strip --strip-debug). 다른 파일은 빌드한 그대로입니다.</p>
+<p><strong>외부 소스 코드</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+함께 제공되는 나머지 라이브러리에는 허용 범위가 넓은 라이선스가 적용됩니다. 라이선스 전문은 엔진 패키지의 <code>licenses/</code>에 있습니다.</p>

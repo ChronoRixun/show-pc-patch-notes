@@ -1,0 +1,95 @@
+<p>MLB The Show 26 0.1.7 для Windows. Запускает вашу копию игры для PS5 (<code>PPSA30630</code>, обновление <code>01.018.000</code>) и включает локальный сервер для Diamond Dynasty. В загрузке нет игровых файлов.</p>
+<p><strong>Загрузки</strong></p>
+<ul>
+<li><strong>Лаунчер 1.4.0 или новее</strong> скачивает только изменившиеся части с помощью <code>set.json</code> и ZIP отдельных частей из списка ниже. При обновлениях игра остаётся в одной папке вместе с сохранениями и карточками.</li>
+<li><strong>Для лаунчера 1.2.1–1.3.x и ручной установки:</strong> используйте <code>show26-pc-0.1.7.zip</code> (вместе с <code>show26-set.json</code>).</li>
+<li><strong>Исходный код:</strong> в <code>show26-source-0.1.7.zip</code> есть полный соответствующий исходный код движка.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Байт</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>9e1bbbf17a9a568f13ba4b0419f0ec3472c29b2b13c7b9886a6009e7f3ff7bbf</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.7.zip</code></td>
+<td align="right">186,333,058</td>
+<td><code>051ded7f1ba317994146608074d0196941a226ab617d652e84ca8a4077ba4dd5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.7.zip</code></td>
+<td align="right">212,744</td>
+<td><code>6924e7cd7278a0f6ede1850c4fd9617d1b68440a27d6e6557d5707289d404afb</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.7.zip</code></td>
+<td align="right">824,732</td>
+<td><code>d4e62d140ab64b775243d978c73e75bbd6a16a9ad72af0972dd710ada4e8eaaa</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.7.zip</code></td>
+<td align="right">320,627,026</td>
+<td><code>4b58a653d99b406a2bb441cb6993cd7f8c5313f3fa095186abfe5aa0a99b0f0e</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.7.zip</code></td>
+<td align="right">528,039,677</td>
+<td><code>2cb2299e39d35a0a91379fc4bdfa2ee1531523a5a665b2ec9daaf395e5cb4b75</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>1042af4b3dbc9084e779263d4b8429fe8201a583f88b198a489aadcdccd48b31</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Что нового с 0.1.5</strong> (включая всё из бета-версии 0.1.6)</p>
+<ul>
+<li><strong>Обновления стали быстрее.</strong> С лаунчером 1.4.0 при обновлении скачиваются только изменившиеся части (обновление только сервера занимает около 0.2 MB вместо 528 MB). Игра обновляется на месте, карточки никогда не скачиваются повторно. При первом обновлении установленная версия 0.1.5 или 0.1.6 переносится автоматически. Кэш шейдеров создаётся заново после каждого обновления, как обычно на ПК.</li>
+<li><strong>Пользовательская форма отображается правильно (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> Если в прежней версии форма сохранилась пустой, при следующем запуске она будет создана заново.</li>
+<li><strong>Теперь можно настроить больше копий, установленных из PKG (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768875577" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/7" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/7/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/7">#7</a>).</strong> Настройка теперь принимает копии, в которых <code>param.json</code>, <code>playgo-chunk.dat</code> или <code>ampr_emu.index</code> отличаются от версии с консоли в тех местах, которые игра не использует. Принятые отличия перечисляются. При отказе указывается поле и короткая контрольная сумма.</li>
+<li><strong>Первый вход в Diamond Dynasty стал быстрее.</strong> При первом запуске ожидание Live Roster сократилось с примерно 3 минут до примерно 20 секунд. Всплывающее сообщение об ошибке сети после входа при первом запуске исчезло (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6766795258" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/6" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/6/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/6">#6</a>).</li>
+<li><strong>Diamond Dynasty стал больше похож на оригинал:</strong>
+<ul>
+<li>цветные плитки Themed Programs и панели Team Affinity;</li>
+<li>звёзды программ и символы Team Affinity на шкалах;</li>
+<li>шансы и бонусы Diamond Quest;</li>
+<li>обложки Collections;</li>
+<li>изображения для многих открываемых предметов;</li>
+<li>на экране загрузки Play vs CPU видны оба состава;</li>
+<li>в статистике матча видны правильные названия команд, дома и в гостях.</li>
+</ul>
+</li>
+<li><strong>Исправления:</strong>
+<ul>
+<li>В Play vs CPU за гостевую команду теперь дают XP и награды (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6772013378" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/8" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/8/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/8">#8</a>).</li>
+<li>При открытии набора с выбором оформления биты игра больше не зависает (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>У предметов формы видны изображения (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>У наград Forever Moonshot видны настоящие наборы.</li>
+<li>Вместо «Player» используется ваше имя игрока (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Перед нажатием «Играть» задайте <code>BB_USER_NAME</code> (3–16 символов, буквы, цифры, <code>-</code> или <code>_</code>, первый символ — буква) или позвольте лаунчеру передать ваше имя, если он это поддерживает.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Известные ограничения</strong></p>
+<ul>
+<li>После матча Play vs CPU на панели наград может быть написано «No Rewards», даже если награда начислена. Проверьте баланс Stubs.</li>
+<li>На главном экране Diamond Dynasty пока нет карусели наборов из оригинала.</li>
+<li>Diamond Quest проверен не полностью. Завершение матча на стадионе и Leave Safely покрыты тестами, но в самой игре их ещё не проходили.</li>
+<li>Игры один на один и Marketplace пока нет.</li>
+<li>Проверили на одном ПК: RTX 5070 (драйвер 621.40), Ryzen 7 5700X, Windows 11. Сообщите нам, как игра работает на других видеокартах.</li>
+</ul>
+<p>Помощь и новости в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord сообщества The Show PC</a>.</p>
+<p>Лицензии и сведения об авторах есть в <code>README.md</code> и <code>licenses/</code>. Исходный код движка (AnyKyty, GPL-2.0) и FFmpeg (LGPL-2.1-or-later) есть в <code>show26-source-0.1.7.zip</code> и внутри <code>show26-pc-0.1.7.zip</code>.</p>

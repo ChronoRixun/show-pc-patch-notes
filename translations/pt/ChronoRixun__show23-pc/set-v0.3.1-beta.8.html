@@ -1,0 +1,41 @@
+<p>Atualização beta 0.3.1-beta.8 para MLB The Show 23 no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.11 e posteriores).</p>
+<h2>Novidades</h2>
+<p>Esta atualização é importante para seus saves. Em versões anteriores, você podia perder suas configurações e seu jogador de Road to the Show se o Windows não conseguisse ler esses saves por um instante, por exemplo se outro programa os bloqueasse. Esta versão impede isso. Nada muda na jogabilidade.</p>
+<ul>
+<li><strong>Suas configurações e seu jogador estão mais seguros.</strong> Se o jogo não conseguisse ler suas configurações, ele gravava as padrão por cima ou criava outras ao lado delas e continuava usando as novas. Se não conseguisse ler seu jogador, Road to the Show oferecia o início de uma carreira e escolher <strong>Start</strong> ali colocava um jogador novo no lugar do seu. Agora o jogo recebe um erro, não grava nada e volta a usar o seu na próxima vez que abrir.</li>
+<li><strong>Todos os saves recebem mais cuidado.</strong> O jogo não trata mais um save que não consegue ler como se estivesse faltando e não grava nada por cima. Enquanto não conseguir ler o save, o jogo ainda pode oferecer <strong>Start New</strong> como se não houvesse save. Nessa hora, não escolha <strong>Start New</strong>.</li>
+<li><strong>Se o jogo não conseguir ler um save, ele deixa o save quieto até você reiniciar.</strong> Feche o programa que está usando o save e abra o jogo de novo. Até lá, as mudanças nesse save, como novas configurações, não ficam salvas.</li>
+<li><strong>Um cache de shaders danificado não atrapalha mais.</strong> Arquivos danificados por uma queda de energia, por exemplo, são ignorados e recriados. Isso pode causar uma única engasgada. O cache intacto é mantido, então os shaders não precisam ser recriados depois desta atualização.</li>
+<li><strong>Uma pasta de mod que o jogo não consegue ler</strong> não esconde mais os arquivos do próprio jogo.</li>
+<li><strong>O log traz mais informações.</strong> Agora ele registra os saves que o jogo não consegue ler e os que ele apaga. Se houver algo errado com seus saves, mande seus logs para a gente.</li>
+</ul>
+<p>Esta atualização não recupera configurações ou saves que você já perdeu nem conserta saves danificados. Ainda é uma boa ideia guardar uma cópia dos seus saves.</p>
+<h2>O que testamos</h2>
+<p>Em um PC com uma RTX 5070, com exatamente estes arquivos, abrimos cinco vezes uma partida salva de March to October até os primeiros arremessos, sem travar. Tanto a atualização da 0.3.1-beta.7 quanto a atualização direta da Stable 0.3.0 mantiveram os saves, o progresso e as configurações. Em um PC com uma RTX 5060 Ti 8 GB, o computador jogou uma partida de Exhibition de nove entradas com estes arquivos, sem travar. Todos os saves ficaram bem depois disso.<br>
+Em cópias, bloqueamos as configurações, um Franchise, uma campanha de March to October e uma carreira de Road to the Show com seu jogador para o jogo não conseguir ler esses dados. Também bloqueamos a gravação da campanha e do jogador, inclusive enquanto o jogo salvava os dois. Nenhum conteúdo de save foi sobrescrito ou apagado e tudo voltou a funcionar depois. Ainda não testamos esta versão em uma placa de vídeo AMD ou Intel.</p>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li>Se outro programa bloquear qualquer arquivo na pasta de um save por mais de cerca de um segundo, o jogo considera o save inteiro ilegível até a próxima vez que você abrir o jogo.</li>
+<li>Se o jogo não conseguir ler ou gravar um save, muitas vezes você ainda não vai ver um aviso. O log registra os saves que o jogo não consegue ler.</li>
+<li>Fechar a janela ou parar o jogo pelo launcher enquanto ele salva pode, em casos raros, fazer você perder o save. Saia com <strong>Esc</strong> e <strong>Quit</strong> ou, no controle, com <strong>L3 + R3</strong> e <strong>Quit game</strong>. Assim o jogo espera até cinco segundos pela conclusão do save.</li>
+<li>Alguns arquivos pequenos fora dos saves ainda estão fora dessa proteção, como a lista dos modos que você já abriu. Se o Windows não conseguir ler esses arquivos, o jogo pode recriá-los.</li>
+<li>Se March to October não conseguir gravar o save, o jogo pergunta se você quer <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Não escolha <strong>Delete Files</strong>. Feche o outro programa e escolha <strong>Save Progress &amp; Exit</strong> de novo.</li>
+<li>Se Storylines não abrir, por exemplo sem a atualização 1.21 ou com um mod que substitui os menus do jogo, o motivo aparece abaixo do título "NETWORK ERROR" do próprio jogo. Isso não tem nada a ver com sua rede.</li>
+<li>Se o download das imagens das cartas especiais parar antes de terminar, o launcher diz "The connection failed". Suas cartas continuam lá. Aperte <strong>Download special cards</strong> de novo mais tarde para baixar as imagens que faltam.</li>
+<li>Dois episódios de cada história não têm vídeo próprio. Eles ficam marcados como concluídos assim que você abre cada um.</li>
+<li>Ainda não jogamos uma partida online entre dois PCs nesta versão.</li>
+<li>Quem aceita o desafio vê um resumo em branco depois da partida se alguém sair. O resultado fica salvo corretamente.</li>
+<li>Os desafios de Diamond Dynasty não têm o botão <strong>Decline</strong>. Volte com <strong>Circle</strong> para sair.</li>
+</ul>
+<h2>Como atualizar</h2>
+<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo. Use <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores ou <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.1-beta.8</strong> e <strong>Update engine and server</strong>. Seus saves, o progresso em Diamond Dynasty, as configurações e as cartas importadas ficam onde estão.</p>
+<p>Para adicionar a atualização 1.21 para Storylines e as imagens originais de Showdown, use <strong>Set up</strong> de novo no launcher e escolha sua <strong>1.21 update</strong>.</p>
+<h2>Arquivos</h2>
+<p><code>set.json</code> lista os arquivos do motor do jogo, do servidor local e do perfil que o launcher verifica. <code>SHA256SUMS.txt</code> lista os hashes desses arquivos.</p>
+<p>Você pode mandar dúvidas e relatos na <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Show PC Community no Discord</a> ou pelos <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulários de problemas</a>.</p>
+<p>Você precisa da sua própria cópia do jogo. Este projeto não tem vínculo com a Sony Interactive Entertainment, a San Diego Studio ou a MLB, nem apoio delas.</p>
+<h2>Código-fonte</h2>
+<ul>
+<li>O código-fonte do motor do jogo está na tag v0.3.1-beta.8, em engine/ (GPL-2.0-or-later).</li>
+<li>O código-fonte do servidor está na tag v0.3.1-beta.8, em server/.</li>
+</ul>

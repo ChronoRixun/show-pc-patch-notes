@@ -1,0 +1,100 @@
+<p>MLB The Show 26 0.1.18-beta.7 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. La version Stable est la 0.1.16.</p>
+<p><strong>Veuillez d’abord mettre à jour le lanceur vers la version 1.9.16-beta.7.</strong> Faites cette mise à jour avant de démarrer cette bêta pour la première fois. Les versions antérieures du lanceur ne reconnaissent pas les copies supplémentaires de vos sauvegardes que cette bêta conserve. Dans le lanceur, ouvrez <strong>Paramètres</strong>, allez dans <strong>Mises à jour</strong> et réglez <strong>Canal de mise à jour</strong> sur <strong>Bêta</strong>. Choisissez ensuite <strong>Mettre à jour</strong>, puis <strong>Redémarrer maintenant</strong> à la fin du téléchargement. Les jeux réglés sur <strong>Comme le lanceur</strong> proposeront alors aussi leurs bêtas. Si vous ne le souhaitez pas pour un jeu, ouvrez ses <strong>Paramètres</strong>, allez dans <strong>Mises à jour</strong> et choisissez <strong>Stable</strong>.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> ouvrez MLB The Show 26 &gt; Paramètres &gt; Mises à jour et choisissez Bêta, ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta. Après la mise à jour, jouez comme d’habitude.</li>
+<li><strong>Pour quitter la bêta :</strong> si vous choisissez Stable, vous gardez la version 0.1.18-beta.7 jusqu’à la sortie d’une version Stable plus récente. Pour retrouver votre version précédente, utilisez <strong>Restaurer le paquet précédent</strong> au même endroit tant que l’option est proposée.</li>
+</ul>
+<p><strong>Le premier lancement après la mise à jour prend plus de temps,</strong> car les graphismes sont préparés à nouveau pour la nouvelle version. Ensuite, le lancement est aussi rapide qu’avant.</p>
+<p>Cette petite mise à jour concerne un seul point : vos sauvegardes.</p>
+<h2>Nouveauté : un échec de sauvegarde ne vous coûte plus votre carrière</h2>
+<p>Quand le jeu écrase une ancienne sauvegarde, il commence par en supprimer des parties avant d’écrire la nouvelle. Si l’opération échoue en cours de route, par exemple à cause d’un défaut du disque ou parce qu’un autre programme utilise le fichier, le jeu supprime aussi le reste et affiche <strong>« Cannot load the saved data because it is corrupted. »</strong> Jusqu’ici, la sauvegarde disparaissait alors.</p>
+<ul>
+<li><strong>La version précédente est conservée.</strong> Avant que le jeu modifie une sauvegarde, une copie de la dernière version complète est mise de côté. Si la sauvegarde échoue ou est interrompue, cette version revient au prochain lancement du jeu. Vous perdez la progression depuis cette sauvegarde, pas toute la carrière.</li>
+<li><strong>Une sauvegarde utilisée par un autre programme reste intacte.</strong> Le jeu ne peut ni la modifier ni la supprimer tant qu’elle n’est pas libérée. Vous pouvez ensuite simplement sauvegarder à nouveau.</li>
+<li><strong>Une sauvegarde illisible est absente de la liste du jeu,</strong> pour éviter que le jeu écrive par-dessus. Elle est toujours là.</li>
+<li><strong>Les sauvegardes que vous supprimez vous-même restent supprimées.</strong> Le jeu garde la dernière version des trois dernières sauvegardes supprimées en cas d’erreur.</li>
+</ul>
+<p>Nous avons essayé avec une carrière Road to the Show. À 20 reprises, la sauvegarde a été bloquée ou le jeu a été fermé de force pendant la sauvegarde. Aucune carrière n’a été perdue. Nous avons aussi essayé avec une Franchise, une fois en bloquant la sauvegarde et une fois en fermant le jeu de force. Elle est revenue aussi. Les autres sauvegardes bénéficient de la même protection, mais nous ne les avons pas encore testées. Diamond Dynasty est exclu. Sa progression est conservée dans un fichier distinct que cette bêta ne protège pas.</p>
+<h2>Nouveauté : le jeu vous dit ce qui s’est vraiment passé</h2>
+<p>Dans ces deux cas, le jeu lui-même donne une information erronée ou ne dit rien. Désormais, un encadré que nous avons ajouté apparaît par-dessus l’image. Appuyez sur le bouton de confirmation pour le fermer.</p>
+<ul>
+<li><strong>« Your career was not saved »</strong> (ou « Your franchise … »)<strong> :</strong> un autre programme utilise le fichier. Le jeu indique que votre sauvegarde est endommagée. Elle est intacte. Votre dernière sauvegarde est conservée. Réessayez de sauvegarder dans un instant.</li>
+<li><strong>« A save is missing here » :</strong> un autre programme utilise une de vos sauvegardes. Le jeu ouvre donc la suivante, qui peut être plus ancienne. Revenez au menu principal et réessayez dans un instant.</li>
+</ul>
+<p>Les encadrés sont en anglais, ou en espagnol si Windows est réglé sur une région hispanophone.</p>
+<p><strong>Le lanceur ne vous indique pas encore quand une sauvegarde a été restaurée.</strong> Ce sera possible dans une version ultérieure. En attendant :</p>
+<ul>
+<li><strong>Les versions conservées</strong> se trouvent dans le dossier du lanceur sous <code>show-pc\data\games\show26\run\_sd\kept</code>. Merci de ne rien y modifier.</li>
+<li><strong>Ce qui s’est passé</strong> figure dans le journal du jeu. Dans le lanceur, choisissez Assistance &gt; Enregistrer les journaux et cherchez dans <code>a-game.log</code> les lignes qui commencent par <code>[saves]</code>, par exemple « restored ».</li>
+</ul>
+<p><strong>Limites de cette protection :</strong> elle ne peut pas restaurer les sauvegardes perdues avant cette version et ne sert à rien si le disque entier tombe en panne. Nous n’avons pas testé une vraie coupure de courant. Le plus sûr reste de garder une copie de vos sauvegardes sur un autre disque.</p>
+<h2>Correction : une mise à jour pouvait rester sans confirmation en jouant en ligne</h2>
+<p>Après une mise à jour, le lanceur attend un signe que le jeu fonctionne. En ligne, un message sur Live Roster pouvait masquer ce signe jusqu’à ce que vous ouvriez un mode. Désormais, le menu principal suffit.</p>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires. Si vous venez de la version 0.1.18-beta.6, cela représente environ 188 Mo.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.18-beta.7.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.18-beta.7.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>cf39be5a1f6cbd329291db9efa38cedc3b5789def4d0b53113e1a311b4d70682</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.7.zip</code></td>
+<td align="right">530,011,395</td>
+<td><code>65299c9d99b4589a8f399bfe0519c094c0835107b5c1ad0250661b0362df246c</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.7.zip</code></td>
+<td align="right">187,615,305</td>
+<td><code>d2b499dd25d0720085d69b87b5b4a6f38af1cfbc4a8f6871d4f930eee8bb68f5</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>91a8a5983462efbfb2848c5c23dae5b4c61e0b5f611d93a7e252953680310369</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.7.zip</code></td>
+<td align="right">321,211,065</td>
+<td><code>4c1a296732ed0449cfb08d545852e4f7cc6b6979d5079a1be2717758c5717ba5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.7.zip</code></td>
+<td align="right">882,518</td>
+<td><code>fb931dcb00412779c4b3caf2cc64fea47888e32f1ed62ad268183b2643fe3647</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limites connues</h2>
+<ul>
+<li>Les limites connues de la version 0.1.18-beta.6 s’appliquent toujours.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>

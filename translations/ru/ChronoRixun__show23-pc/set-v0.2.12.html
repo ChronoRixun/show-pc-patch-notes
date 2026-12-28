@@ -1,0 +1,18 @@
+<p>Обновление движка и сервера 0.2.12 для MLB The Show 23 в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.0.0 и новее).</p>
+<h2>Что нового</h2>
+<ul>
+<li><strong>Своя форма правильно отображается на поле.</strong> Форма, которую вы создаёте в игре, больше не превращается в размазанную текстуру во время матча (<a href="https://github.com/ChronoRixun/show23-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show23-pc/issues/1/hovercard">#1</a>).</li>
+<li><strong>Уже сохранённая пустая форма исправляется автоматически.</strong> Если форма сохранилась с ошибкой, при следующем нажатии «Играть» повреждённая копия будет сохранена отдельно (файл <code>.blank-bak</code>), а игра создаст её заново. Ваши дизайны остаются прежними.</li>
+<li>Заметного влияния на частоту кадров нет. Чтобы отключить исправление для тестирования, задайте <code>BB_SHOW_UNIFORM_READBACK=0</code>.</li>
+</ul>
+<h2>Как обновиться</h2>
+<p>В лаунчере show-pc выберите <strong>Настройки &gt; Обновления &gt; Проверить обновления</strong>, затем <strong>Загрузить 0.2.12</strong> и <strong>Обновить файлы игры</strong>. Сохранения, прогресс в Diamond Dynasty, настройки и импортированные карточки останутся на месте.</p>
+<p>В бета-версии игры один на один это исправление появится в 0.3.0-beta.2 на канале «Бета».</p>
+<h2>Файлы</h2>
+<p>В <code>set.json</code> перечислены три компонента, которые загружает и проверяет лаунчер (игровой движок, локальный сервер и профиль игры). В <code>SHA256SUMS.txt</code> приведён полный список файлов для пользователей.</p>
+<p>Вопросы и сообщения о проблемах: <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community в Discord</a> или <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">формы для сообщений о проблемах</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio или MLB и не одобрен ими. Вам нужна собственная копия игры.</p>
+<h2>Исходный код</h2>
+<ul>
+<li>Игровой движок и сервер: этот репозиторий, тег v0.2.12 (<code>engine/</code>, GPL-2.0-or-later, и <code>server/</code>), ветка <code>stable-0.2</code>.</li>
+</ul>

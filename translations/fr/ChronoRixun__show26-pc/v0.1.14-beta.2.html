@@ -1,0 +1,84 @@
+<p>MLB The Show 26 0.1.14-beta.2 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. Le canal Stable reste sur la version 0.1.13.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Bêta (ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta). Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+<li><strong>Pour revenir en arrière :</strong> si vous passez simplement à Stable, la bêta reste installée. Utilisez Restaurer le paquet précédent (0.1.13) pour revenir en arrière.</li>
+</ul>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x (sur le canal Bêta) et les installations manuelles</strong> utilisent <code>show26-pc-0.1.14-beta.2.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.14-beta.2.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,008</td>
+<td><code>0d9c507308c90b00a39f62c22fc2e2b7e37563919a1e9600105c2c886bf51604</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.14-beta.2.zip</code></td>
+<td align="right">528,588,728</td>
+<td><code>5e0915011526d828b39e31882697b6a1e94cb5416373778b6fd588ca95318c5f</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.14-beta.2.zip</code></td>
+<td align="right">186,803,257</td>
+<td><code>226eb631f2b3c31aeba43f4a51af5446c18aa7396a1b6b8a739ccbb133a5b7df</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.10.zip</code></td>
+<td align="right">215,142</td>
+<td><code>ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.14-beta.2.zip</code></td>
+<td align="right">836,064</td>
+<td><code>c354fa697f8abcf66fd878e627895673cc23a0da5244516cc534c8e362dd6a14</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.14-beta.2.zip</code></td>
+<td align="right">320,692,096</td>
+<td><code>a245af78f62c21dd18d40d9732e32417169995c3fe0144af0b66e374c2df25c9</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>f77d1faca511992002176e6903164164fbc55bbf15f323fa4a40930394b30c48</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Nouveautés de cette bêta</h2>
+<ul>
+<li><strong>Ombres allégées sur les cartes graphiques de 6 Go.</strong> Sur les cartes avec 6 Go de mémoire vidéo ou moins, les deux plus grandes cartes d’ombres sont calculées à la moitié de leur taille. Cela économise environ 200 Mo de mémoire vidéo et les ombres sont légèrement plus douces. Désactivez cette fonction avec <code>KYTY_SHADOW_SCALE=0</code> ou activez-la sur les cartes plus grandes avec <code>KYTY_SHADOW_SCALE=2</code>. Une prochaine version du lanceur ajoutera le réglage « Ombres allégées (économise la mémoire vidéo) ». Le journal du jeu indique le choix sur une ligne <code>[kyty-shadow]</code>.</li>
+<li><strong>Moins de mémoire vidéo en réserve sur les cartes de 6 Go.</strong> Sur ces cartes, le jeu garde désormais moins de mémoire vidéo inutilisée en réserve pour la réutiliser. Il reste donc plus de place pour le jeu lui-même.</li>
+</ul>
+<h2>Également dans cette bêta</h2>
+<p>Ces changements de la version 0.1.14-beta.1 restent identiques :</p>
+<ul>
+<li><strong>Image plus nette à basse résolution de rendu.</strong> En 720p, 900p et 1080p, le jeu utilise désormais FSR 1 pour améliorer la netteté de l’image agrandie. Elle est nettement plus précise et nous n’avons mesuré aucune baisse du nombre d’images par seconde sur nos PC de test. Le réglage préserve l’aspect lisse de l’herbe et de la terre. Pour le désactiver, définissez <code>ANYPS5_UPSCALE=none</code> avant de lancer le jeu. Pour régler son intensité, définissez <code>ANYPS5_FSR_SHARPNESS</code> (0.0 = maximum, 0.5 par défaut). Le journal du jeu indique le mode actif sur une ligne <code>[present] upscale:</code>. Le rendu à pleine résolution reste identique.</li>
+</ul>
+<p>Tout le reste est identique à la version 0.1.13, y compris le jeu plus fluide grâce aux pauses moins fréquentes lors de la lecture des données graphiques (désactivez ce changement avec <code>KYTY_READBACK_WRITE_FOLLOWERS=0</code>).</p>
+<p>La section Controls du README explique comment réaffecter les boutons de la manette et les touches du clavier avec <code>anyps5-input.ini</code>. Le README explique aussi comment préparer les shaders à l’avance si vous le souhaitez. Si la préparation s’arrête aux premiers écrans de configuration d’une nouvelle sauvegarde, passez ces écrans une fois dans le jeu, puis réessayez.</p>
+<h2>Limites connues</h2>
+<ul>
+<li><strong>Les cartes graphiques de 6 Go</strong> peuvent encore ralentir sur le terrain, surtout si d’autres applications utilisent la mémoire vidéo. Essayez la résolution de rendu 720p et évaluez les performances après le premier match, une fois le cache graphique créé.</li>
+<li><strong>Saccades à la première utilisation et rendu des cheveux.</strong> La traduction des shaders en arrière-plan et l’autre option de rendu des cheveux sont expérimentales et désactivées par défaut. La traduction en arrière-plan peut masquer brièvement certaines parties d’une scène. L’option pour les cheveux peut provoquer une pause à la première utilisation d’un nouveau shader.</li>
+<li>Les boutons de collection Inning Boss du parcours XP sont toujours indisponibles. Les packs gagnés sur le parcours XP vont dans votre inventaire même si le panneau Rewards ne les affiche pas.</li>
+<li>Le multijoueur sur Internet et le Marketplace sont indisponibles.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>
+<p>Les licences et les crédits figurent dans <code>README.md</code> et <code>licenses/</code>. Le code source du moteur et celui de FFmpeg se trouvent dans le ZIP du code source et dans le ZIP complet.</p>

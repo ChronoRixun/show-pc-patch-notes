@@ -1,0 +1,94 @@
+<p>MLB The Show 26 0.1.18-beta.4 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. La version Stable est la 0.1.16.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Bêta (ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta). Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+<li><strong>Pour quitter la bêta :</strong> si vous choisissez Stable, vous gardez la version 0.1.18-beta.4 jusqu’à la sortie d’une version Stable plus récente. Pour retrouver votre version précédente, utilisez <strong>Restaurer le paquet précédent</strong> dans Paramètres &gt; Mises à jour tant que l’option est proposée.</li>
+</ul>
+<h2>Nouveauté : pause plus courte avant les lancers (expérimental)</h2>
+<p>À chaque lancer, le jeu recalcule l’éclairage du stade. Sur PC, tout se faisait sur une seule image et l’image se figeait souvent pendant environ une demi-seconde. La nouvelle option répartit ce travail sur de nombreuses images.</p>
+<ul>
+<li><strong>Elle est désactivée par défaut.</strong> Pour l’essayer, ouvrez <strong>Paramètres &gt; Jeu</strong> dans le lanceur, réglez <strong>Pause plus courte avant les lancers (expérimental)</strong> sur Activé et appuyez sur Jouer. Il faut le lanceur 1.9.16-beta.2 ou une version ultérieure, disponible sur le canal Bêta du lanceur lui-même. Dans <strong>Paramètres &gt; Mises à jour</strong>, choisissez Bêta pour le lanceur. Avec l’option désactivée, rien ne change.</li>
+<li>Sur notre RTX 5070 en 4K native, nous avons joué des matchs de test de 15 minutes avec et sans l’option. Les images qui prenaient plus d’un dixième de seconde ont totalisé 8 secondes au lieu d’environ 56. Le nombre moyen d’images par seconde est resté identique.</li>
+<li>Sur notre carte de 8 Go (RTX 5060 Ti, 1080p), la pause habituelle au lancer est passée de 440 à 51 millisecondes. En 15 minutes, les images de plus d’un dixième de seconde ont totalisé 4 secondes au lieu de 43.</li>
+<li>Nous avons aussi testé l’option sur neuf manches avec la carte de 8 Go, un match de nuit, un match dans le stade couvert de Tampa Bay, un match Road to the Show et Diamond Dynasty contre l’ordinateur.</li>
+</ul>
+<p><strong>Ce qui subsiste et ce que nous n’avons pas testé :</strong></p>
+<ul>
+<li>Le travail se répartit désormais sur les secondes qui suivent le passage à la vue du frappeur. Pendant ce temps, le nombre d’images par seconde peut être un peu plus bas que sans l’option. Sur notre carte de 8 Go, il était de 39 au lieu de 48 FPS pendant environ une seconde.</li>
+<li>Mise à jour : si vous lancez avec Pinpoint, les deux premières secondes après le changement de vue peuvent sembler moins fluides avec l’option activée, car c’est à ce moment que le jeu calcule l’éclairage. Si cela vous gêne, désactivez l’option pour l’instant. Nous travaillons à une meilleure version.</li>
+<li>Quand les équipes changent de côté, une pause d’environ une demi-seconde subsiste.</li>
+<li>Dans Road to the Show, une courte pause peut subsister au premier lancer quand le jeu passe directement à votre prochain tour.</li>
+<li>L’éclairage du stade peut changer avec quelques minutes de retard dans le jeu.</li>
+<li>Mise à jour : vers la fin d’un match complet, l’éclairage peut être incorrect au premier lancer à chaque frappeur, avec un décalage d’une heure ou plus dans le jeu. La pause peut alors revenir. Désactiver l’option évite ce problème. Nous avons trouvé la cause et la corrigerons dans la prochaine bêta.</li>
+<li>Nous n’avons pas testé l’option sur les cartes graphiques AMD ou Intel, dans les ralentis, sur les coups de circuit, sous la pluie, dans les stades à toit ouvrant ou quand le soleil est bas et que l’ombre a un bord net au marbre.</li>
+</ul>
+<p>Si quelque chose vous semble anormal, désactivez l’option et indiquez-nous sur Discord le stade et l’heure de la journée.</p>
+<p>Merci à 987G et sam110411 (Fastball) qui ont trouvé la solution.</p>
+<p>Rien d’autre n’a changé depuis la version 0.1.18-beta.3.</p>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires. Si vous venez de la version 0.1.18-beta.3, cela représente environ 188 Mo, car la partie du paquet qui contient les bibliothèques est nouvelle.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.18-beta.4.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.18-beta.4.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>395db5b849c951729fc0887eca7848a2036f689e4aa6fe2cda884b3115bae043</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.4.zip</code></td>
+<td align="right">529,712,745</td>
+<td><code>0e54252c2fd7f39cdcccc8b78d7a90f32143a5d7e66479d1ff284336b1fc10e1</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.4.zip</code></td>
+<td align="right">187,403,388</td>
+<td><code>75ccaf9efe8aac1b6df7be34701b764a052e10e10f82a6e61c2f7639db0ecc49</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>5c20fa0bf2a3be20f6b26351fd61488258cb8bc0d74b100709a484a92f0940a2</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.4.zip</code></td>
+<td align="right">321,125,996</td>
+<td><code>c0455a640ad6c6ffd7b8f1474072bad344fadcc4f0374f308a8b83f23def3a89</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.4.zip</code></td>
+<td align="right">880,865</td>
+<td><code>7f8aad77036ba4616177d6ccb7c300e57a1ce5337007c364dd7d1cf348b22490</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limites connues</h2>
+<ul>
+<li>Les limites connues de la version 0.1.18-beta.3 s’appliquent toujours.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>

@@ -1,0 +1,57 @@
+<p><strong>International Classic 0.1.5</strong> améliore l’affichage. Cette version corrige le problème d’une carte de joueur qui restait à l’écran, ainsi que les causes des fins triangles autour des joueurs et des joueurs qui paraissaient beaucoup trop sombres.</p>
+<h3>Nouveautés</h3>
+<ul>
+<li><strong>Carte de joueur.</strong> Après une belle action, une carte de joueur pouvait rester à l’écran plusieurs minutes. Elle disparaît désormais au bout de quelques secondes. Le jeu cherche une animation créée pour chaque équipe et nos 16 équipes n’en avaient aucune. Elles utilisent désormais les animations neutres du jeu.</li>
+<li><strong>Colombie.</strong> Pour la même raison, la Colombie affichait le logo des Rockies dans l’animation de présentation du match et la moitié réservée à l’autre équipe manquait. Chaque équipe a désormais une moitié neutre.</li>
+<li><strong>Triangles autour des joueurs.</strong> Correction des fins triangles qui pouvaient apparaître brièvement autour des casques et des bras des joueurs en gros plan. Ils venaient de la sueur sur la peau, parfois affichée avant la fin du calcul. Nous avons filmé un match entier avec cette correction et n’avons vu aucun triangle sur les joueurs.</li>
+<li><strong>Éclairage des joueurs trop sombre.</strong> Dans MLB The Show 24, sur lequel repose International Classic, les joueurs pouvaient paraître beaucoup trop sombres jusqu’à la fermeture du jeu. Une partie de l’éclairage du stade pouvait se perdre pendant le chargement du jeu. Nous avons corrigé cette cause et n’avons plus revu ce problème d’éclairage depuis.</li>
+<li><strong>Pour les créateurs de mods.</strong> Un pack peut fournir ses propres animations pour ces équipes. Elles sont prioritaires sur les animations neutres.</li>
+</ul>
+<p>Les équipes, les joueurs, les uniformes et les menus sont identiques à ceux de la version 0.1.4.</p>
+<h3>Comment nous avons testé</h3>
+<p>Avec cette version, nous avons joué un match de jour complet de neuf manches sur un portable équipé d’une NVIDIA RTX 5050. Nous l’avons filmé et avons examiné la vidéo. Le jeu a tourné à 42 FPS en moyenne sans plantage. Nous n’avons pas testé cette version précise de nuit ni avec une carte AMD. Si vous constatez encore l’un de ces problèmes, envoyez-nous une capture d’écran et vos journaux.</p>
+<h3>Comment mettre à jour</h3>
+<p>Dans le lanceur, ouvrez <strong>International Classic</strong> et choisissez <strong>Mettre à jour</strong>. Le premier démarrage recrée les fichiers de l’édition et prend donc un peu plus de temps. Vos sauvegardes restent telles quelles. Pour utiliser un dossier Show 24 avec des mods, il faut <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 ou une version ultérieure. Aucun fichier du jeu n’est inclus.</p>
+<h3>Limites connues</h3>
+<p>Cette démo non officielle est destinée à Exhibition hors ligne. À l’écran titre, fermez l’erreur réseau avec <strong>OK</strong>. C’est normal. Les autres modes peuvent encore apparaître dans les menus. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty et le jeu en ligne restent désactivés.</p>
+<p>Les autres modifications de votre dossier Show 24, comme les visages, les stades ou les sons, apparaissent encore dans International Classic. S’il manque des fichiers d’origine, le panneau <strong>Fichiers d’origine</strong> du lanceur vous indique quoi faire. Avec un lanceur antérieur à la version 1.9.15-beta.7, un fichier de menu modifié arrête le jeu avec un message d’erreur général qui ne précise pas le fichier.</p>
+<p>Les panneaux des stades et les commentaires peuvent encore utiliser les noms de la MLB. Certains équipements gardent les couleurs des clubs. Les numéros à l’arrière des casques peuvent être difficiles à lire. Un même portrait générique peut apparaître plusieurs fois. Les joueurs two-way jouent uniquement comme lanceurs. Des réglages comme la durée des manches peuvent se réinitialiser au redémarrage.</p>
+<h3>Fichiers et code source</h3>
+<p>Le <a href="https://github.com/ChronoRixun/show24IC-pc/tree/ef7e9a14c57b123c31f4b38fccabab758ab5464c">code source de l’édition</a> comprend les modifications apportées au <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">moteur de base</a>. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">Code source du serveur</a>. Les <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">sources tierces et les informations de compilation</a> sont disponibles séparément.</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>d5801974eeb2a7a17f27799dae927253b6e60d45211e1791d4f9f9f492f9044d</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>82d885e1d4b90feb8e69a40269f35918e11915effb6c898898fcca0efc15a3dd</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.5.zip</td>
+<td align="right">21,884,545</td>
+<td><code>ef4b01916ed43282d4366882181d0d2b993d653da37aeae1a20b11d8bc6d1f97</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.5.zip</td>
+<td align="right">14,015,213</td>
+<td><code>853324c019fa37d2dc5f1afd10c629b46306c78e94fc1b4acbbedf5ab316462b</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>Le fichier exécutable du moteur inclus dans le paquet fait 17 666 560 octets. Son SHA-256 est <code>a66aa682d2f14523140ab1d71af789a375eab55c69a6b8189601efadbed1257f</code>.</p>

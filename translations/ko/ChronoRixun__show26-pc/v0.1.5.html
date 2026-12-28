@@ -1,0 +1,35 @@
+<p>Windows용 MLB The Show 26 0.1.5 초기 릴리스입니다. 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행하며 Diamond Dynasty용 로컬 서버가 포함됩니다. 게임 파일은 전혀 포함되지 않습니다.</p>
+<p><strong>다운로드:</strong> <code>show26-pc-0.1.5.zip</code>, 527,999,367바이트<br>
+SHA-256 <code>bd1acf43aea2a065795954f20ab85c415cedaf6020628d18305c0d2ee9efd631</code></p>
+<p>show-pc 런처 1.2.1 이상에서는 Show 26 타일에서 다운로드와 설정을 자동으로 진행합니다.</p>
+<p><strong>0.1.5의 새로운 기능</strong></p>
+<ul>
+<li><strong>이제 PKG에서 추출한 게임도 설정할 수 있습니다.</strong> 보유한 게임의 <code>sce_module/libc.prx</code> 파일이 콘솔에서 추출한 파일과 다르면 설정을 거부하는 대신 런타임 자체 라이브러리를 사용합니다. 다른 파일이 일치하지 않으면 알기 쉬운 메시지로 파일명을 알려 줍니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a>).</li>
+<li><strong>진행 상황이 유지됩니다.</strong> 0.1.4에서 업데이트하면 저장 데이터와 Diamond Dynasty 진행 상황을 새 버전으로 복사합니다. 이전 버전에도 복사본이 남습니다.</li>
+<li><strong>Diamond Dynasty 콘텐츠가 대폭 늘었습니다.</strong>
+<ul>
+<li>99 OVR World Baseball Classic, All-Time Teams, MLB at Field of Dreams, Pack Palooza, 2026 All-Star Game과 2026 Home Run Derby 등 테마 프로그램 13개</li>
+<li>30개 구단의 Team Affinity와 <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6756506415" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/1/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/1">#1</a> Fan 프로그램</li>
+<li>Conquest 맵 39개, Showdown 12개, Mini Seasons 리그 16개, Moments 500개 초과, Diamond Quest 퀘스트 12개</li>
+<li>Turkey Bundle 등 Shop 판매 상품 추가</li>
+</ul>
+</li>
+<li><strong>수정 사항</strong>
+<ul>
+<li>플레이로 얻는 XP가 이제 게임에 표시되는 수치와 일치합니다.</li>
+<li>프로그램 보상에 선수 카드, 이름과 XP가 정확히 표시됩니다.</li>
+<li>화면 표시 문제를 여러 건 수정했습니다.</li>
+</ul>
+</li>
+<li><strong>모든 카드 잠금 해제:</strong> 실행 폴더에서 <code>{"unlock_all_cards":true}</code> 값을 <code>unlock-all-cards.json</code>에 설정하거나 <code>play26.py --unlock-all-cards online</code> 명령을 실행하세요.</li>
+</ul>
+<p><strong>알려진 제한 사항</strong></p>
+<ul>
+<li>Diamond Quest는 아직 테스트가 충분하지 않습니다. 구장 경기 완료와 Leave Safely는 테스트 항목에 포함되지만 실제 게임에서 끝까지 진행해 보지는 않았습니다.</li>
+<li>직접 만든 팀의 커스텀 유니폼이 번져 보입니다(<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>). 당분간 기본 유니폼을 사용하세요.</li>
+<li>아직 일대일 대전과 Marketplace는 지원하지 않습니다.</li>
+<li>게임 자체 박스 스코어에 구단명이 잘못 표시될 수 있습니다. 점수와 보상은 정확합니다.</li>
+<li>PC 1대에서 테스트했습니다. RTX 5070(드라이버 621.40), Ryzen 7 5700X, Windows 11 환경입니다. 다른 그래픽 카드에서의 결과도 알려 주세요.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>ZIP에는 런타임에 해당하는 전체 소스 코드(AnyKyty, GPL-2.0)와 FFmpeg 소스(LGPL-2.1-or-later)가 포함됩니다. 라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다.</p>

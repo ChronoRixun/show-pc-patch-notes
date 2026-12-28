@@ -1,0 +1,78 @@
+<p><strong>테스트 빌드(Beta)</strong> <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(1.1.0 이상)용 MLB The Show 24 게임 엔진 테스트 빌드입니다. Beta 채널을 선택한 플레이어에게만 제공됩니다. 나머지 플레이어는 Stable 버전을 계속 사용합니다.</p>
+<h2>새로운 기능</h2>
+<ul>
+<li><strong>타격 화면 성능 개선</strong> 큰 경기장에서 느려지던 타격 화면에서 엔진이 프레임마다 처리하는 작업을 줄였습니다.<br>
+RTX 5070 테스트에서 타격 화면의 프레임 시간은 그래픽 메모리를 평소대로 사용했을 때 6–16%,<br>
+6 GB로 제한했을 때 16–21% 줄었습니다(Oriole Park와 Yankee Stadium). 6 GB에서는<br>
+타격 화면의 대부분 프레임이 60 FPS에 도달했습니다. 투구 화면은 이미 60 FPS에 가까웠고 그대로입니다.<br>
+개선 사항 중 일부 GPU 대기 시간을 건너뛰는 기능은 현재 NVIDIA 카드에만 적용됩니다. AMD와 Intel 카드에는<br>
+나머지 개선 사항이 적용됩니다. 다른 카드와 경기장(예를 들어 Toronto)에서는 아직 측정하지 않았습니다.</li>
+<li><strong>GeForce GTX 10 시리즈 지원(테스트)</strong> GTX 10 시리즈 카드(예를 들어 GTX 1070)에서<br>
+경기를 불러올 때 그래픽 오류로 게임이 종료됐습니다. 이제 엔진이 이 카드에 없는 셰이더 기능을<br>
+처리합니다. 최신 카드에서 해당 기능이 없는 상황을 재현해 테스트했습니다. 실제<br>
+GTX 10 시리즈 카드에서는 아직 확인하지 못했습니다.</li>
+<li>GTX 16 시리즈에서 Swing Analysis나 경기장에서 게임이 튕기는 문제의 이전 테스트 수정 사항과 새 0.1.5<br>
+서버(Storylines 타일에서 게임이 튕기는 대신 메시지가 표시됩니다)가 포함됩니다.</li>
+</ul>
+<h2>시험해 보는 방법</h2>
+<ol>
+<li>런처에서 <strong>Settings → Updates</strong>를 여세요.</li>
+<li>MLB The Show 24 항목에서 채널을 <strong>Beta</strong>로 설정하세요.</li>
+<li>표시된 업데이트를 다운로드하고 설치하세요(약 21 MB).</li>
+</ol>
+<p>이전 버전으로 돌아가려면 같은 항목에서 <strong>Restore previous engine and server</strong>를 선택하고 채널을 다시 Stable로 바꾸세요.</p>
+<p>좋은 점이든 나쁜 점이든 확인한 내용을 그래픽 카드와 경기장 정보와 함께<br>
+<a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a> 버그 게시판에 알려 주세요.</p>
+<p>Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+또는 MLB Players Association과 제휴하거나 이들의 승인을 받은 프로젝트가 아닙니다. 게임 파일은 포함되지 않습니다. 합법적으로 구입하거나 입수한 본인 소유의 게임이 필요합니다.</p>
+<h2>파일</h2>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th>크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>780 bytes</td>
+<td><code>03742866b5e9cf489b4c42cce3090800cd957bcabe69c7470203245748ca245e</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.6-beta.1.zip</code></td>
+<td>21,787,048 bytes</td>
+<td><code>5f5db546dfa13ecf692652b91f5dfcfcd14fe5dce8de5772a4b5ed77189af95b</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.5.zip</code></td>
+<td>19,739,004 bytes</td>
+<td><code>8a146b362775597569570d8ca44b2d0f2ebeb5fd8ad9608646b925dc4941aa17</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>355 bytes</td>
+<td><code>447ec5927fbe045b5a6b649897107e7b2213e5344751c0379125c98b80654898</code></td>
+</tr>
+</tbody>
+</table>
+<h2>라이선스와 소스 코드</h2>
+<ul>
+<li><strong>게임 엔진</strong>(<code>show24-emulator-0.1.6-beta.1.zip</code>)에는 GNU General Public License 버전 2 또는 원하는 경우<br>
+이후 버전이 적용됩니다(ZIP의 <code>LICENSE</code>). 해당 소스 코드는 <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(show24-beta 브랜치, 커밋 <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/e90758384212172f64a1d013c8ff0afb55b604a7/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/e90758384212172f64a1d013c8ff0afb55b604a7"><tt>e907583</tt></a>)에 있습니다. ZIP의 <code>SOURCE.txt</code>에 정확한 내역이<br>
+나옵니다.</li>
+<li><strong>로컬 서버</strong>(<code>show24-server-0.1.5.zip</code>, set-v0.1.5와 동일)에는 MIT 라이선스가 적용됩니다(ZIP의 <code>LICENSE.txt</code>).<br>
+소스 코드는 같은 저장소의 <code>server/</code> 폴더에 있습니다(show24-local 브랜치, 커밋<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677"><tt>07df395</tt></a>).</li>
+</ul>
+<h2>제작진</h2>
+<p>이 포트는 victorgbd가 만든 <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>입니다.<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a>와 <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>를 기반으로 합니다.<br>
+전체 프로젝트 목록은 저장소의 README에서 확인할 수 있습니다.</p>

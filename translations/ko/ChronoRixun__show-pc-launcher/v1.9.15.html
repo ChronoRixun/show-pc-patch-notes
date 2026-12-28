@@ -1,0 +1,51 @@
+<p>1.9.15의 Beta 9개가 Stable에 적용됩니다. MLB The Show 24 International Classic이 추가되고 MLB The Show 20, 21과 22에서 Verify Files가 다시 작동합니다. 문제 발생 시 안내도 더 명확해졌습니다.</p>
+<h2>1.9.14 이후 새로운 기능</h2>
+<p><strong>MLB The Show 24 International Classic</strong></p>
+<ul>
+<li>16개 국가대표팀이 오프라인 Exhibition 경기를 치르는 새 타일입니다. 직접 보유한 MLB The Show 24 1.00의 압축을 푼 게임 폴더로 설정하세요. <strong>Use Show 24’s folder</strong>를 선택하면 이미 사용 중인 폴더를 지정합니다. 설치 위치, 설정과 저장 데이터는 별도입니다.</li>
+<li>필요한 Show 24 원본 파일 160개(약 370 MB)의 사본을 따로 보관하므로 Show 24 폴더에 모드가 있어도 작동합니다. 변경되거나 누락된 파일이 있으면 <strong>Original files</strong> 패널에서 알려 주고 원본이 있는 폴더를 선택할 수 있습니다.</li>
+<li>전용 <strong>Mods</strong> 페이지가 있습니다. 팩의 <code>pack.json</code>에 <code>"game": "show24intl"</code>이 있어야 합니다. Show 24 팩은 Show 24에 그대로 남습니다.</li>
+<li>타이틀 화면에서 네트워크 오류 메시지가 표시되면 <strong>OK</strong>를 선택해 계속하세요. Exhibition 데모이며 다른 모드는 비활성화되어 있습니다.</li>
+</ul>
+<p><strong>MLB The Show 20, 21과 22</strong></p>
+<ul>
+<li><strong>Verify Files</strong>가 다시 작동합니다. 모든 파일이 정상이어도 항상 “The server manifest does not cover olserver.py”가 표시되며 중단됐습니다.</li>
+<li><strong>MLB The Show 21과 22:</strong> 압축 해제 도구가 <code>param.sfo</code>를 다시 작성한 게임 폴더도 Set up에서 허용합니다. “sce_sys/param.sfo is 1,456 B; expected 2,028 B”가 표시됐다면 같은 폴더로 <strong>Set up</strong>을 다시 선택하세요.</li>
+</ul>
+<p><strong>MLB The Show 26</strong></p>
+<ul>
+<li><strong>Lighter shadows</strong>를 <strong>Auto</strong>로 설정하면 이제 그래픽 메모리가 8 GB 이하인 카드에서 켜집니다(이전에는 7 GB 이하). 그래픽 메모리를 덜 사용하고 물체 주변 그림자가 약간 부드러워집니다. <strong>On</strong> 또는 <strong>Off</strong>를 직접 선택했다면 달라지는 점이 없습니다.</li>
+<li>게임에서 파일 누락, 읽기 실패 또는 잘못된 크기를 보고하면 Play에 경고가 표시됩니다.</li>
+<li>새 <strong>Update cards</strong>와 <strong>Verify card files</strong> 버튼은 Show 26 0.1.17-beta.1 이상에서만 표시됩니다. Stable 버전인 0.1.16에는 아직 없습니다.</li>
+</ul>
+<p><strong>지원 및 테스트 패키지</strong></p>
+<ul>
+<li><strong>Support</strong>에 게임별 설정 상태, 업데이트 채널과 설치된 버전이 표시됩니다. <strong>Copy diagnostics</strong>에서도 같은 구분을 유지합니다.</li>
+<li>MLB The Show 20부터 24까지 또는 International Classic의 수정 사항 테스트를 요청받으면 <strong>Use a downloaded file…</strong>을 <strong>Settings &gt; Updates</strong>에서 선택해 서명된 패키지를 설치할 수 있습니다. <strong>Restore previous engine and server</strong>로 이전 버전으로 돌아갈 수 있습니다.</li>
+</ul>
+<p><strong>Steam Deck, Linux와 Proton(실험 기능)</strong></p>
+<ul>
+<li>MLB The Show 20부터 24까지는 Linux 드라이브(Z:)에 있는 게임, 설치 및 런처 폴더를 사용할 수 있습니다. Play는 로컬 서버를 최대 5분까지 기다립니다. Proton에서 MLB The Show 24를 타이틀 화면까지 실행해 봤습니다. 경기 전체는 테스트하지 않았습니다. MLB The Show 26은 Windows 전용입니다.</li>
+</ul>
+<p><strong>수정 사항</strong></p>
+<ul>
+<li><strong>Update engine and server</strong>를 실행한 뒤 Settings에서 업데이트를 다운로드하고 대기 중이라는 안내가 계속 표시되던 문제를 해결했습니다.</li>
+<li>잘못된 ZIP 파일을 선택하면 업데이트 배너에 메시지 전체가 표시됩니다.</li>
+<li>로스터 검사로 Play가 중단되면 런처 로그에 파일이나 폴더 이름이 기록됩니다.</li>
+<li>스페인어 인터페이스에서 <strong>Iniciador</strong>로 통일했습니다.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<ul>
+<li><strong>1.9.14 이하(0.2.0까지).</strong> 런처에서 1.9.15 업데이트를 안내합니다. 창 상단 표시줄의 <strong>Update</strong>를 누르세요. 설정, 설치 파일, 저장 데이터와 진행 상황은 그대로 유지됩니다.</li>
+<li><strong>1.9.15 Beta에서 업데이트할 때.</strong> 평소처럼 업데이트하세요. 1.9.15는 beta.9와 기능이 같습니다.</li>
+<li><strong>처음 사용한다면.</strong> <code>show-pc-1.9.15-win64-native-portable.zip</code>을 다운로드하고 <code>C:\show-pc</code>처럼 경로가 짧은 폴더에 ZIP 파일 전체를 푼 뒤 <code>show-pc.exe</code>를 실행하세요.</li>
+</ul>
+<p>1.9.14와 마찬가지로 MLB The Show 23 엔진과 서버 0.2.10이 포함됩니다. <strong>Settings &gt; Updates</strong>에서 새 버전을 제공합니다. 다른 게임은 각 게임의 릴리스에서 업데이트합니다.</p>
+<p>질문은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에 남겨 주세요.</p>
+<p>Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴하거나 공식 승인을 받은 프로젝트가 아닙니다. 직접 보유한 게임이 필요합니다.</p>
+<h2>소스</h2>
+<ul>
+<li>런처 v1.9.15는 이 저장소에서 제공됩니다.</li>
+<li>게임은 <a href="https://github.com/ChronoRixun/show20-pc/releases">MLB The Show 20</a>, <a href="https://github.com/ChronoRixun/show21-pc/releases">21</a>, <a href="https://github.com/ChronoRixun/show22-pc/releases">22</a>, <a href="https://github.com/ChronoRixun/show23-pc/releases">23</a>(<a href="https://github.com/ChronoRixun/show23-pc/tree/v0.2.10">기본 포함 소스 태그 v0.2.10</a>), <a href="https://github.com/ChronoRixun/show24-pc/releases">24</a>, <a href="https://github.com/ChronoRixun/show24IC-pc/releases">24 International Classic</a>과 <a href="https://github.com/ChronoRixun/show26-pc/releases">26</a>입니다.</li>
+<li><strong>외부 소스</strong>는 <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a>에서 확인하세요. MLB The Show 20, 21, 22와 International Classic에서 사용합니다(FFmpeg 9.1과 GNU libiconv 1.19.1, LGPL-2.1-or-later).</li>
+</ul>

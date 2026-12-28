@@ -1,0 +1,23 @@
+<p>Cette version corrige un problème au premier démarrage du lanceur.</p>
+<h2>Corrections</h2>
+<ul>
+<li><strong>Le lanceur ne reste plus bloqué après un premier démarrage lent.</strong> Dans la version 1.2.1, si vous fermiez le lanceur pendant la première vérification des fichiers, il pouvait refuser de s’ouvrir (« show-pc could not open ») tant que vous n’aviez pas supprimé certains fichiers à la main. Désormais, si le premier démarrage est interrompu, le lanceur vérifie simplement les fichiers à nouveau au prochain démarrage. Si plusieurs tentatives échouent, la fenêtre propose <strong>Réessayer</strong> et <strong>Launcher downloads</strong> (téléchargements du lanceur) pour vous débloquer. (<a href="https://github.com/ChronoRixun/show-pc-launcher/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show-pc-launcher/issues/1/hovercard">#1</a>)</li>
+<li><strong>La progression de la vérification s’affiche immédiatement.</strong> La fenêtre s’ouvre tout de suite avec un pourcentage et un nombre de fichiers. La lecture des fichiers est bien plus efficace. Tous les fichiers sont toujours vérifiés.</li>
+</ul>
+<p>Si votre lanceur 1.2.1 est déjà bloqué, ouvrez <code>show-pc\versions\</code> dans le dossier de la version portable. Déplacez <code>pointer.txt</code> et <code>pointer.bak</code> en lieu sûr, puis lancez <code>show-pc.exe</code> et laissez la vérification se terminer. Le lanceur vous proposera la version 1.2.2.</p>
+<p>Sur certains PC, le premier démarrage du lanceur tout juste décompressé peut encore prendre un peu de temps (Windows vérifie les nouveaux fichiers une fois). Les démarrages suivants sont rapides.</p>
+<h2>Mise à jour</h2>
+<ul>
+<li><strong>Si vous venez de la version 1.2.1, 1.2.0, 1.1.0 ou 1.0.0 :</strong> le lanceur propose lui-même la version 1.2.2 (Paramètres &gt; Mises à jour). Vos paramètres, installations, sauvegardes et votre progression restent en place.</li>
+<li><strong>Nouveaux joueurs :</strong> téléchargez <code>show-pc-1.2.2-win64-native-portable.zip</code> ci-dessous, décompressez tout le ZIP dans le dossier de votre choix et lancez <code>show-pc.exe</code>.</li>
+</ul>
+<p>Les jeux restent tels quels. Le moteur et le serveur 0.2.10 de MLB The Show 23 sont toujours inclus (la version 0.2.11 est proposée dans Paramètres &gt; Mises à jour). MLB The Show 24 et MLB The Show 26 se mettent à jour depuis leurs propres versions.</p>
+<p>Questions : <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté The Show PC sur Discord</a>.</p>
+<p>Aucun lien avec Sony Interactive Entertainment, San Diego Studio ou MLB. Aucune de ces entités ne soutient ce projet. Vous devez posséder vos propres copies des jeux.</p>
+<h2>Code source</h2>
+<ul>
+<li>Lanceur : ce dépôt, tag v1.2.2.</li>
+<li>Serveur et moteur de MLB The Show 23 : <a href="https://github.com/ChronoRixun/show23-pc">https://github.com/ChronoRixun/show23-pc</a>, tags v0.2.10 (inclus) et v0.2.11.</li>
+<li>MLB The Show 24 : <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a>, version set-v0.1.0.</li>
+<li>MLB The Show 26 : <a href="https://github.com/ChronoRixun/show26-pc">https://github.com/ChronoRixun/show26-pc</a>, version v0.1.4.</li>
+</ul>

@@ -1,0 +1,23 @@
+<p>Исправления для первого запуска лаунчера.</p>
+<h2>Что исправили</h2>
+<ul>
+<li><strong>После долгого первого запуска лаунчер больше не блокируется.</strong> В 1.2.1, если закрыть лаунчер во время первой проверки файлов, он мог перестать открываться и показывать «show-pc could not open». Приходилось удалять файлы вручную. Теперь, если прервать первый запуск, при следующем запуске проверка просто начнётся заново. Если запуск несколько раз подряд не удастся, в окне появятся кнопки <strong>Повторить</strong> и <strong>Launcher downloads (загрузки лаунчера)</strong>. (<a href="https://github.com/ChronoRixun/show-pc-launcher/issues/1" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show-pc-launcher/issues/1/hovercard">#1</a>)</li>
+<li><strong>Ход проверки файлов виден сразу.</strong> Окно проверки открывается сразу и показывает процент выполнения и количество файлов. Файлы читаются гораздо эффективнее. По-прежнему проверяется каждый файл.</li>
+</ul>
+<p>Если лаунчер 1.2.1 уже не открывается, в папке переносной версии откройте <code>show-pc\versions\</code>, перенесите <code>pointer.txt</code> и <code>pointer.bak</code> в безопасное место, затем запустите <code>show-pc.exe</code> и дождитесь окончания проверки. Лаунчер предложит 1.2.2.</p>
+<p>На некоторых ПК первый запуск только что распакованного лаунчера всё ещё может занять немного времени. Windows один раз проверяет новые файлы. Следующие запуски проходят быстро.</p>
+<h2>Обновление</h2>
+<ul>
+<li><strong>С версии 1.2.1, 1.2.0, 1.1.0 или 1.0.0:</strong> лаунчер сам предложит 1.2.2 (Настройки &gt; Обновления). Настройки, установленные игры, сохранения и прогресс останутся на месте.</li>
+<li><strong>Новым игрокам:</strong> скачайте <code>show-pc-1.2.2-win64-native-portable.zip</code> ниже, распакуйте весь ZIP-архив в любую папку и запустите <code>show-pc.exe</code>.</li>
+</ul>
+<p>Игры остались прежними. В комплекте движок и сервер MLB The Show 23 0.2.10 (версия 0.2.11 доступна в разделе «Настройки &gt; Обновления»). MLB The Show 24 и MLB The Show 26 обновляются из собственных выпусков.</p>
+<p>Вопросы: <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio или MLB и не одобрен ими. Вам нужны собственные копии игр.</p>
+<h2>Исходный код</h2>
+<ul>
+<li>Лаунчер: этот репозиторий, тег v1.2.2.</li>
+<li>Сервер и движок MLB The Show 23: <a href="https://github.com/ChronoRixun/show23-pc">https://github.com/ChronoRixun/show23-pc</a>, тег v0.2.10 (в комплекте) и v0.2.11.</li>
+<li>MLB The Show 24: <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a>, выпуск set-v0.1.0.</li>
+<li>MLB The Show 26: <a href="https://github.com/ChronoRixun/show26-pc">https://github.com/ChronoRixun/show26-pc</a>, выпуск v0.1.4.</li>
+</ul>

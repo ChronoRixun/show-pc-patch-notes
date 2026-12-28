@@ -1,0 +1,77 @@
+<p>Windows용 MLB The Show 26 0.1.9입니다. 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행하며 게임 파일은 전혀 포함되지 않습니다.</p>
+<p><strong>다운로드</strong></p>
+<ul>
+<li><strong>런처 1.4.0 이상:</strong> <code>set.json</code> 파일을 사용해 0.1.8 이후 변경된 부분만 다운로드합니다. 런타임, 서버와 도구를 합쳐 약 187 MB입니다. Python은 그대로 사용합니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치:</strong> <code>show26-pc-0.1.9.zip</code> 파일을 사용하세요(<code>show26-set.json</code> 포함).</li>
+<li><strong>소스:</strong> <code>show26-source-0.1.9.zip</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>444d258daf310f55f608e99333631f9b0d84760fab779cb1576dd8c498672510</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.9.zip</code></td>
+<td align="right">186,339,151</td>
+<td><code>b4fdfbe4da5a755f9b7290220d10a225927eb13068aae2254c2c4c9a96915c21</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.9.zip</code></td>
+<td align="right">213,908</td>
+<td><code>b070a3cbfebbad98ed84a8914e1157839343f6aba18527207f7326631caec14a</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.9.zip</code></td>
+<td align="right">826,214</td>
+<td><code>e83f8a07ddecd675dfbbd8279674a91eddc619b9a41b4dc8f46fa968ce3032ec</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.9.zip</code></td>
+<td align="right">320,631,691</td>
+<td><code>2504b66462b7b8056872d3b8cf114dff359d25e6fcd1f5000c0e3801083422fc</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.9.zip</code></td>
+<td align="right">528,053,084</td>
+<td><code>577f467c6fc252d19b567d09a07aca8ee292de1bc321fb205bef2be9f7294697</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>579236025853245e47cae242c32a699f85fead7f6d564ae230df4f45cdc1d6b1</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>0.1.9의 새로운 기능</strong></p>
+<ul>
+<li><strong>Diamond Dynasty 홈의 회전식 목록.</strong> 홈 화면에 Shop의 무료 상품이 팩 이미지와 함께 빨간색 "Free in Shop" 타일로 표시됩니다. 타일을 선택하면 Shop의 팩 페이지가 열리고 무료 상품이 먼저 표시됩니다.</li>
+<li><strong>경기 후 보상.</strong> Play vs CPU와 Mini Seasons 경기 후 Rewards 패널에 "No Rewards" 대신 실제로 얻은 XP와 Stubs가 표시됩니다.</li>
+<li><strong>Mini Seasons 팀 이름.</strong> 홈과 원정 모두 점수 표시줄과 박스 스코어에 Mini Seasons 상대 구단명이 정확히 표시됩니다.</li>
+<li><strong>그래픽 메모리가 적은 카드의 렌더링 해상도.</strong> 경기장에서 플레이할 때 메뉴보다 훨씬 느리다면 그래픽 메모리가 부족한 것입니다. 작업 관리자에서 전용 GPU 메모리가 거의 가득 차고 공유 GPU 메모리 사용량이 늘어납니다. 더 낮은 렌더링 해상도를 선택하세요. 설정과 Play 양쪽에 <code>--render-1080p</code> 또는 새 실험 기능인 <code>--render-height 900</code>이나 <code>--render-height 720</code> 옵션을 지정하세요. Render size 설정이 있는 런처는 이를 자동으로 처리합니다. 테스트에서 720p로 설정하니 최대 그래픽 메모리 사용량이 약 5.3 GiB에서 4.7 GiB로 줄고 경기 중 속도가 빨라졌습니다. 첫 경기에서 셰이더 캐시가 만들어진 뒤 두 번째 경기에서 판단하세요. 6 GB 카드에서의 결과도 알려 주세요.</li>
+<li><strong>메모리 안내.</strong> README에는 잠정 최소 사양으로 그래픽 메모리 8 GB와 RAM 16 GB가 안내되어 있습니다.</li>
+</ul>
+<p><strong>알려진 제한 사항</strong></p>
+<ul>
+<li>XP 단계 보상으로 얻은 팩은 아직 Rewards 패널에 표시되지 않습니다. 팩은 소지품에 추가됩니다.</li>
+<li>별도의 DD 경기 요약에서 일부 구단에 임시 로고가 표시될 수 있습니다.</li>
+<li>홈의 회전식 목록에서 타일을 선택하면 해당 상품 대신 Shop의 팩 페이지가 열립니다.</li>
+<li>900p와 720p 렌더링 해상도는 실험 기능이며 실제 6 GB 카드에서는 아직 검증하지 않았습니다.</li>
+<li>Diamond Quest는 아직 테스트가 충분하지 않습니다. 구장 경기 완료와 Leave Safely는 테스트 항목에 포함되지만 실제 게임에서 끝까지 진행해 보지는 않았습니다.</li>
+<li>아직 일대일 대전과 Marketplace는 지원하지 않습니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>
+<p>라이선스와 기여자 목록은 <code>README.md</code>와 <code>licenses/</code>에 있습니다. 런타임 소스(AnyKyty, GPL-2.0)와 FFmpeg 소스(LGPL-2.1-or-later)는 <code>show26-source-0.1.9.zip</code> 파일과 <code>show26-pc-0.1.9.zip</code> 파일 안에 있습니다.</p>

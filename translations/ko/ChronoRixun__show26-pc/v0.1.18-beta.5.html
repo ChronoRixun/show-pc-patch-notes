@@ -1,0 +1,97 @@
+<p>Windows용 MLB The Show 26 0.1.18-beta.5는 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행합니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<p><strong>Beta 버전입니다.</strong> 런처의 Beta 채널에서만 제공합니다. Stable은 0.1.16입니다.</p>
+<ul>
+<li><strong>런처 1.9.16-beta.5 이상에서 받는 방법:</strong> MLB The Show 26 &gt; Settings &gt; Updates를 여세요.</li>
+<li><strong>이전 런처에서 받는 방법:</strong> Settings &gt; Updates를 열고 MLB The Show 26으로 이동하세요.</li>
+<li>여기서 Beta를 선택하세요. 런처 자체가 Beta 채널이라면 “Same as the launcher”를 선택해도 됩니다. 업데이트 후 Play를 한 번 눌러 확인하세요.</li>
+<li><strong>Beta를 그만 사용하는 방법:</strong> Stable을 선택하면 새 Stable 버전이 나올 때까지 0.1.18-beta.5가 유지됩니다. 이전에 사용하던 버전으로 돌아가려면 같은 위치에서 <strong>Restore previous package</strong>를 사용할 수 있을 때 선택하세요.</li>
+</ul>
+<h2>Shorter pause before pitches (experimental)의 구장 조명 문제 수정</h2>
+<ul>
+<li><strong>옵션을 켰을 때 풀 경기 후반에 구장 조명이 늦게 바뀔 수 있던 문제를 수정했습니다.</strong> 테스트에서는 게임 시간으로 최대 1시간 늦었습니다. 새 조명을 2가지 방법으로 확인했습니다. 9이닝 경기 2번에서 투수 화면으로 전환한 530회 모두 게임 자체가 알려 주는 조명 시간대가 늦어지지 않았습니다. 별도의 화면 테스트에서도 확인한 93번의 전환 직후마다 조명이 정확했습니다.</li>
+<li><strong>카메라 전환 직후가 더 부드러워졌습니다.</strong> 이제 투수가 화면에 보일 때는 조명 작업을 하지 않고 플레이가 끝난 뒤 다음 화면 전환 전까지만 처리합니다. 8 GB 카드(RTX 5060 Ti, 1080p)에서 풀 경기 중 화면 전환 후 1초 동안 프레임 속도가 beta.4의 49 FPS에서 53 FPS로 올랐습니다. 옵션을 끄면 55 FPS입니다.</li>
+<li>직접 투구할 때처럼 투구 사이에 시간이 충분하면 측정 결과 beta.4와 차이가 없었습니다.</li>
+<li>옵션은 여전히 기본 설정에서 꺼져 있으며 런처 1.9.16-beta.2 이상이 필요합니다. 1.9.16-beta.5 이상에서는 MLB The Show 26 &gt; Settings &gt; Graphics에서 <strong>Shorter pause before pitches (experimental)</strong>를 찾을 수 있습니다. 이전 버전에서는 Settings &gt; Game에 있습니다.</li>
+</ul>
+<p>AMD에서는 지금까지 플레이어 1명이 Radeon RX 7900 XTX로 Road to the Show에서 beta.4의 옵션을 사용해 봤습니다. 투구 사이 멈춤이 약 4분의 3 사라졌습니다. 이번 버전은 아직 AMD에서 테스트하지 않았습니다.</p>
+<p>직접 만든 구장 1곳에서도 저녁 경기를 확인했습니다. 옵션을 껐을 때와 게임 시간으로 거의 같은 시각에 구장이 낮에서 저녁으로 바뀌었습니다.</p>
+<p><strong>아직 테스트하지 않은 항목:</strong> 이번 버전에서의 AMD 및 Intel 그래픽 카드 사용, 다른 커스텀 구장, 마이너리그와 Mini Seasons 구장, 6월 이외의 달, 비와 개폐식 지붕이 있는 구장입니다. 프레임 속도는 구장 1곳에서 측정했습니다.</p>
+<h2>게임을 닫아도 계속 실행될 수 있던 문제 수정</h2>
+<p>X로 게임 창을 닫을 때 화면에 표시할 이미지가 아직 대기 중이면 게임이 멈춰 끝내 종료되지 않을 수 있었습니다. 이번 버전에서는 남은 작업을 버리고 종료합니다. 옵션을 켜거나 꺼도 적용됩니다. 여전히 발생하면 Discord로 알려 주세요.</p>
+<h2>한국어 커뮤니티 번역 관련 변경 사항</h2>
+<ul>
+<li><strong>선수 능력치 이름이 많이 비어 있던 문제를 수정했습니다.</strong> Road to the Show의 투수와 타자 페이지에서 발생했습니다. 문제를 찾아 제보해 주신 gunrimga님께 감사드립니다.</li>
+<li><strong>다른 짧은 문구가 비어 있거나 첫 글자만 표시되던 문제도 수정했습니다.</strong> “Complete”와 “Equipped” 배지, 선수단 내 포지션, 경기 후 “Win” 또는 “Loss” 등이 해당됩니다.</li>
+<li>투수와 타자 각 1명의 능력치 페이지에서 게임 내 결과를 확인했습니다. 다른 부분은 지금까지 계산으로만 확인했으므로 여전히 빈 곳이 있으면 알려 주세요.</li>
+<li><strong>이미 번역을 추가했다면</strong> 업데이트 후 다시 만드세요. 런처에서 MLB The Show 26 &gt; Mods를 열고 휴지통 버튼으로 한국어 팩을 삭제하세요. 런처 1.9.16-beta.5 이상에서는 <strong>Add mod (.zip)</strong>을 눌러 기존에 사용한 ZIP으로 다시 추가하세요. 이전 런처에서는 README에 나온 방법을 따르세요.</li>
+</ul>
+<p>가져오기 도구가 중단된 이유도 이제 런처가 읽을 수 있는 형식으로 알려 줍니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일을 사용해 필요한 부분만 다운로드합니다. 0.1.18-beta.4에서 업데이트하면 약 188 MB입니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.18-beta.5.zip</code> 파일과 <code>show26-set.json</code> 파일을 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.18-beta.5.zip</code>에 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>44da251065d06874768da2a02a790dc2490adbd9e8d3c73d87a3b6eeb539df89</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.5.zip</code></td>
+<td align="right">529,731,834</td>
+<td><code>8e67ddb1287b086ca92b946ecb3d7e6393593abfc3e73d008d63baf8d5b432f2</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.5.zip</code></td>
+<td align="right">187,409,311</td>
+<td><code>d8caec612b5b247fc62a60c1299c3a99571be07c95ffe5195243d4bb5017d4b1</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>0b1dfc5d14efe91be594764361c1529bf208face41a891ceb8b8add5b2e0d2df</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.5.zip</code></td>
+<td align="right">321,137,756</td>
+<td><code>b0bc656c410af46d9654c0090c94be98d7116d3b4d2c15e77956074062e96a69</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.5.zip</code></td>
+<td align="right">882,284</td>
+<td><code>a77800b8026455beb7bac138c066e82f225600e2ad0adecd8b38605a13c4ec1e</code></td>
+</tr>
+</tbody>
+</table>
+<h2>알려진 제한 사항</h2>
+<ul>
+<li>공수 교대 때 약 0.5초간 멈추는 현상은 남아 있습니다.</li>
+<li>Storylines는 아직 사용할 수 없습니다.</li>
+<li>0.1.18-beta.4의 알려진 제한 사항은 여전히 적용됩니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>

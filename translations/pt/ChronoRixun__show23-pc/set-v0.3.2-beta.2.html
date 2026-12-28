@@ -3,35 +3,35 @@
 <ul>
 <li><strong>March to October: mudar a opção Play online.</strong> Se você só tem campanhas iniciadas com a mesma configuração de <strong>Play online</strong>, o jogo já não marca uma campanha como “not eligible for Bonus XP” quando você muda a opção. O mesmo vale para jogar sem conexão de rede.</li>
 <li><strong>Ao fechar, o jogo espera terminar de salvar.</strong> Se você fechar a janela ou parar o jogo pelo launcher enquanto ele salva, o jogo termina de salvar primeiro, por até 12 segundos.</li>
-<li><strong>As configurações e o progresso fora dos arquivos salvos também ficam protegidos,</strong> como a lista de modos que você já abriu. Se outro programa estiver bloqueando um arquivo desse tipo, o jogo já não reinicia esse arquivo do zero.</li>
-<li><strong>Um arquivo salvo que ficou bloqueado só por um instante durante o carregamento pode ser salvo de novo.</strong> Na 0.3.1-beta.8 e na beta.9, em um caso raro, o jogo podia carregar seu arquivo salvo por completo, mas depois não conseguia salvá-lo de novo até você reiniciar o jogo. O jogo não avisava.</li>
+<li><strong>As configurações e o progresso fora dos saves também ficam protegidos,</strong> como a lista de modos que você já abriu. Se outro programa estiver bloqueando um arquivo desse tipo, o jogo já não reinicia esse arquivo do zero.</li>
+<li><strong>Um save que ficou bloqueado só por um instante durante o carregamento pode ser salvo de novo.</strong> Na 0.3.1-beta.8 e na beta.9, em um caso raro, o jogo podia carregar seu save por completo, mas depois não conseguia salvá-lo de novo até você reiniciar o jogo. Isso acontecia sem aviso.</li>
 <li><strong>A falta de um arquivo de mod já não desativa todos os seus mods.</strong> Só esse arquivo fica de fora.</li>
-<li><strong>Start over in Diamond Dynasty</strong> (a partir do launcher 1.9.16-beta.8) fica no menu do bloco do jogo. Suas cartas, Stubs, elencos e progresso nos programas voltam ao início, assim como o nível do seu perfil e seus registros online. As carreiras, os arquivos salvos de Franchise e as configurações são mantidos. Seu progresso anterior fica guardado junto do novo. Nada é apagado.</li>
+<li><strong>Start over in Diamond Dynasty</strong> (a partir do launcher 1.9.16-beta.8) fica no menu do bloco do jogo. Suas cartas, Stubs, elencos e progresso nos programas voltam ao início, assim como o nível do seu perfil e seus registros online. As carreiras, os saves de Franchise e as configurações são mantidos. Seu progresso anterior fica guardado junto do novo. Nada é apagado.</li>
 <li>Os pacotes que você abre antes de baixar as cartas especiais também entregam essas cartas depois.</li>
 </ul>
 <h2>Testes</h2>
-<p>Em dois PCs, com uma RTX 5070 e uma RTX 5060 Ti, sempre usando cópias dos arquivos salvos:</p>
+<p>Em dois PCs, com uma RTX 5070 e uma RTX 5060 Ti, sempre usando cópias dos saves:</p>
 <ul>
 <li>March to October: uma campanha iniciada no canal Stable e aberta com Play online ativado, e outra reaberta enquanto o mais recente dos arquivos pequenos dela estava bloqueado. Nenhuma mostrou a mensagem sobre Bonus XP.</li>
-<li>Fechamos o jogo enquanto ele salvava, três vezes. Em todas, o arquivo salvo ficou completo.</li>
+<li>Fechamos o jogo enquanto ele salvava, três vezes. Em todas, o save ficou completo.</li>
 <li>Uma lista de mods com um arquivo faltando. Os outros mods continuaram funcionando.</li>
 <li>Start over in Diamond Dynasty: o jogo pediu um novo time, sem nenhum vestígio do anterior. O novo time continuou lá depois de reiniciar.</li>
-<li>Uma partida completa de nove entradas, computador contra computador, com exatamente estes arquivos. O jogo não travou e todos os outros arquivos salvos continuaram iguais.</li>
-<li>O launcher atualizou Stable 0.3.1 e Beta 0.3.2-beta.1 para estes arquivos e manteve todos os arquivos salvos, o progresso no Diamond Dynasty, as imagens das cartas, as configurações e um mod. Start over funcionou pela própria página da opção.</li>
+<li>Uma partida completa de nove entradas, computador contra computador, com exatamente estes arquivos. O jogo não travou e todos os outros saves continuaram iguais.</li>
+<li>O launcher atualizou Stable 0.3.1 e Beta 0.3.2-beta.1 para estes arquivos e manteve todos os saves, o progresso no Diamond Dynasty, as imagens das cartas, as configurações e um mod. Start over funcionou pela própria página da opção.</li>
 </ul>
 <p>Só conseguimos testar algumas correções para arquivos bloqueados nos nossos próprios programas de teste. Ainda não jogamos uma partida de Diamond Dynasty com um novo time depois de usar Start over.</p>
 <h2>Problemas conhecidos</h2>
 <ul>
 <li><strong>March to October com uma campanha do canal Stable e outra de uma versão beta:</strong> cada uma só continua elegível para Bonus XP com a configuração de Play online usada ao iniciá-la. Não conseguimos resolver isso com segurança.</li>
-<li><strong>Os Reward Gates de March to October ainda não dão recompensas no Diamond Dynasty.</strong> O jogo informa o que você ganhou lá, mas nosso servidor local ainda não credita essas recompensas. A partir desta versão, ele registra o que o jogo informa para que uma versão futura possa entregar as recompensas.</li>
+<li><strong>Os Reward Gates de March to October ainda não dão recompensas no Diamond Dynasty.</strong> O jogo informa o que você ganhou lá, mas nosso servidor local ainda não credita essas recompensas. A partir de agora, ele registra o que o jogo informa para que uma versão futura possa entregar as recompensas.</li>
 <li>Uma campanha que já mostra a mensagem “can not be authenticated by this console” continua mostrando a mensagem.</li>
-<li>Em casos raros, se outro programa bloquear os dois pequenos arquivos de registro de March to October bem na hora em que o jogo inicia, o jogo marca a campanha como “not eligible for Bonus XP” em definitivo. Isso já acontecia. O arquivo salvo em si está bem.</li>
-<li>Se você copiar seus arquivos salvos desta versão para uma instalação com uma versão beta mais antiga, desative <strong>Play online</strong> nessa instalação antes de abrir uma campanha de March to October.</li>
-<li>Antes de restaurar um backup dos seus arquivos salvos de uma versão anterior, mova a pasta <strong>user</strong> inteira para outro lugar e depois copie o backup para o local original.</li>
-<li>Se o PC ficar sem energia ou travar, ou se o disco estiver cheio, bem na hora de gravar um arquivo salvo, você pode perder o arquivo anterior também. Estamos trabalhando nisso. Até lá, guarde uma cópia dos arquivos salvos importantes para você.</li>
-<li>Se o jogo não conseguir ler ou gravar um arquivo salvo, por enquanto muitas vezes você não verá nenhum aviso. O log registra os arquivos salvos que não podem ser lidos.</li>
-<li>Se outro programa bloquear qualquer arquivo na pasta de um arquivo salvo por mais de cerca de um segundo, o jogo considera o arquivo salvo inteiro ilegível até a próxima inicialização.</li>
-<li>Se March to October não conseguir gravar o arquivo salvo, o jogo pergunta se você quer <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Não escolha <strong>Delete Files</strong>. Feche o outro programa e escolha <strong>Save Progress &amp; Exit</strong> de novo.</li>
+<li>Em casos raros, se outro programa bloquear os dois pequenos arquivos de registro de March to October bem na hora em que o jogo inicia, o jogo marca a campanha como “not eligible for Bonus XP” em definitivo. Isso já acontecia. O save em si está bem.</li>
+<li>Se você copiar seus saves desta versão para uma instalação com uma beta mais antiga, desative <strong>Play online</strong> nessa instalação antes de abrir uma campanha de March to October.</li>
+<li>Antes de restaurar um backup dos seus saves de uma versão anterior, mova a pasta <strong>user</strong> inteira para outro lugar e depois copie o backup para o local original.</li>
+<li>Se o PC ficar sem energia ou travar, ou se o disco estiver cheio, bem na hora de gravar um save, você pode perder o save anterior também. Estamos trabalhando nisso. Até lá, guarde uma cópia dos saves importantes para você.</li>
+<li>Se o jogo não conseguir ler ou gravar um save, por enquanto muitas vezes você não verá nenhum aviso. O log registra os saves que não podem ser lidos.</li>
+<li>Se outro programa bloquear qualquer arquivo na pasta de um save por mais de cerca de um segundo, o jogo considera o save inteiro ilegível até a próxima inicialização.</li>
+<li>Se March to October não conseguir gravar o save, o jogo pergunta se você quer <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Não escolha <strong>Delete Files</strong>. Feche o outro programa e escolha <strong>Save Progress &amp; Exit</strong> de novo.</li>
 <li>Se Storylines não conseguir abrir, por exemplo, sem a atualização 1.21 ou com um mod que substitui os menus do jogo, o motivo aparece sob o título “NETWORK ERROR” do próprio jogo. Isso não tem nada a ver com sua rede.</li>
 <li>Se o download das imagens das cartas especiais parar antes do fim, o launcher mostra “The connection failed”. Suas cartas continuam lá. Clique em <strong>Download special cards</strong> de novo mais tarde para obter as imagens que faltam.</li>
 <li>Dois episódios de cada história não têm vídeo próprio. Eles são marcados como concluídos assim que você os abre.</li>
@@ -40,7 +40,7 @@
 <li>Os desafios de Diamond Dynasty não têm o botão <strong>Decline</strong>. Volte com <strong>Circle</strong> para sair do desafio.</li>
 </ul>
 <h2>Como atualizar</h2>
-<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo: <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores, <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.2-beta.2</strong> e <strong>Update engine and server</strong>. O download é de cerca de 41 MB. Seus arquivos salvos, progresso no Diamond Dynasty, configurações e cartas importadas ficam onde estão.</p>
+<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo: <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores, <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.2-beta.2</strong> e <strong>Update engine and server</strong>. O download é de cerca de 41 MB. Seus saves, progresso no Diamond Dynasty, configurações e cartas importadas ficam onde estão.</p>
 <p>Para adicionar a atualização 1.21 para Storylines e as imagens originais de Showdown, execute <strong>Set up</strong> de novo no launcher e escolha sua atualização <strong>1.21</strong>.</p>
 <h2>Arquivos</h2>
 <p><code>set.json</code> lista os arquivos do motor do jogo, do servidor local e do perfil que o launcher verifica. <code>SHA256SUMS.txt</code> lista os hashes desses arquivos.</p>

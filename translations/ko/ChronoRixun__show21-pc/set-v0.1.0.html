@@ -1,0 +1,53 @@
+<p><strong>MLB The Show 21</strong>용 엔진입니다. <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(1.9.14 이상)에서 사용합니다. 런처가 이 릴리스를 직접 다운로드합니다. 소유한 게임(CUSA25016, 기본 버전 01.00)의 압축을 풀고 해당 파일로 Show 21을 설정한 뒤 Play를 누르세요.</p>
+<p><strong>0.1.0은 기술 데모입니다.</strong> 오프라인으로 실행됩니다.</p>
+<ul>
+<li>Exhibition 경기를 컨트롤러로 직접 플레이하거나 CPU vs CPU로 최종 점수가 나올 때까지 관전할 수 있습니다.</li>
+<li>다음은 Diamond Dynasty입니다. 온라인 모드는 이용할 수 없습니다.</li>
+<li>메인 메뉴가 열리면 "Server could not be accessed"가 표시됩니다. OK를 누르세요. 오프라인에서는 정상입니다.</li>
+</ul>
+<p><strong>알려진 문제</strong></p>
+<ul>
+<li>설치 직후 몇 경기는 셰이더를 컴파일하느라 느립니다. 일부 긴 장면에서는 잠시 30 FPS 아래로 떨어질 수 있습니다.</li>
+<li>이 패키지에는 show20-pc의 로컬 서버 구성 요소(Diamond Dynasty 공용 서버 스크립트)가 포함됩니다. Show 21에서는 사용하지 않습니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다. 직접 소유한 게임이 필요합니다.</p>
+<p>이 저장소의 <code>engine/</code>에는 <code>show23-0.2.0</code> 태그(<a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>)에 적용할 엔진 변경 사항이 패치로 들어 있습니다. bb-probe.exe는 이 저장소의 <code>set-v0.1.0</code> 태그에서 빌드한 엔진에서 디버그 정보를 제거한 파일입니다(llvm-strip --strip-debug). 다른 파일은 빌드한 그대로입니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.0.zip</td>
+<td align="right">21,781,806</td>
+<td><code>ccb430eab791c0330ff5edfe447f4638ef454fca2af64ae0fc9d4c61180cdc52</code></td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>1da71535ffc504c8f8cbe2a3b839aa4b4ccb0da79bc009d0dc0c047488ded80b</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>7f6dee63c06bf10ef97f9a7f76e624b8dbf3b3a3e858f0077e690249c3c00fcb</code></td>
+</tr>
+</tbody>
+</table>
+<p>엔진 패키지에 들어 있는 bb-probe.exe는 17,697,792바이트이며 SHA-256은 <code>9f9d3ddc4af062ea42df477c90fcc5a448258a3bef255ffaf719b616bc1c2df3</code>입니다.</p>
+<p><strong>외부 소스 코드</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+함께 제공되는 나머지 라이브러리에는 허용 범위가 넓은 라이선스가 적용됩니다. 라이선스 전문은 엔진 패키지의 <code>licenses/</code>에 있습니다.</p>

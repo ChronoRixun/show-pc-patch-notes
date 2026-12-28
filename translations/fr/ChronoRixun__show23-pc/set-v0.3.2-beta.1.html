@@ -1,0 +1,49 @@
+<p>Mise à jour bêta 0.3.2-beta.1 pour MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.11 et versions ultérieures).</p>
+<h2>Nouveautés</h2>
+<p>Une petite mise à jour avec le même moteur de jeu que la nouvelle version Stable 0.3.1 et <strong>Jouer en ligne</strong> comme avant. Si vous êtes sur le canal Bêta, merci de l’installer.</p>
+<ul>
+<li><strong>March to October : changer le réglage Jouer en ligne.</strong> Si toutes vos campagnes ont commencé avec le même réglage <strong>Jouer en ligne</strong>, le jeu ne déclare plus une campagne « not eligible for Bonus XP » quand vous changez ce réglage. Il en va de même si vous jouez sans réseau ou si vous reprenez des campagnes de Stable.</li>
+<li><strong>Une sauvegarde verrouillée brièvement pendant le chargement peut à nouveau être sauvegardée.</strong> Dans les versions 0.3.1-beta.8 et beta.9, il arrivait rarement que le jeu charge entièrement votre sauvegarde mais ne puisse plus l’enregistrer avant un redémarrage, sans vous prévenir.</li>
+</ul>
+<h2>Tests effectués</h2>
+<p>Sur deux PC, avec une RTX 5070 et une RTX 5060 Ti, toujours sur des copies de sauvegardes :</p>
+<ul>
+<li>Campagnes March to October commencées sur Stable et dans une Bêta, avec <strong>Jouer en ligne</strong> activé et désactivé, cinq démarrages sur un PC. Chaque campagne s’est ouverte sans le message sur les Bonus XP et a pu être sauvegardée.</li>
+<li>Une campagne verrouillée par un autre programme pendant le chargement, sur les deux PC. Une fois le verrou levé, le jeu l’a chargée et sauvegardée correctement.</li>
+<li>Un match complet de neuf manches, ordinateur contre ordinateur, avec ce moteur et sans jeu en ligne. Aucun plantage et toutes les autres sauvegardes sont restées identiques.</li>
+<li>Le lanceur (1.9.15 et 1.9.16-beta.8) a mis à jour les versions 0.3.1-beta.9 et Stable 0.3.0 avec ces fichiers et a conservé toutes les sauvegardes, une campagne March to October, la progression dans Diamond Dynasty, les images des cartes, les paramètres et un mod. En partant de la beta.9, Jouer en ligne est resté activé.</li>
+<li>Diamond Dynasty avec une équipe existante, avec exactement ces fichiers. L’équipe, les Stubs, la composition et les cartes sont restés identiques.</li>
+</ul>
+<p>Nous n’avons pas encore joué de match en ligne avec cette version. Nous avons pu essayer certaines corrections pour les sauvegardes bloquées ou en échec uniquement dans nos propres programmes de test.</p>
+<h2>Problèmes connus</h2>
+<ul>
+<li><strong>March to October avec une campagne de Stable et une autre d’une Bêta :</strong> chacune reste éligible aux Bonus XP uniquement avec le réglage <strong>Jouer en ligne</strong> choisi au départ. Nous n’avons pas pu résoudre ce problème en toute sécurité.</li>
+<li><strong>Les Reward Gates de March to October ne rapportent encore rien dans Diamond Dynasty.</strong> Le jeu indique ce que vous avez gagné, mais notre serveur local ne l’ajoute pas pour l’instant. Ce problème existe déjà et nous travaillons dessus.</li>
+<li>Une campagne qui affiche déjà le message « can not be authenticated by this console » le garde. La campagne elle-même reste intacte.</li>
+<li>Si vous copiez vos sauvegardes de cette version dans une installation avec une ancienne Bêta, désactivez <strong>Jouer en ligne</strong> dans cette installation avant d’ouvrir une campagne March to October.</li>
+<li>Si un fichier d’un mod manque, aucun de vos mods n’est utilisé. Réinstallez le mod ou désactivez-le.</li>
+<li>Si le PC perd son alimentation ou se bloque, ou si le disque est plein, au moment précis où le jeu écrit une sauvegarde, vous pouvez aussi perdre l’ancienne sauvegarde. Nous travaillons sur ce problème. En attendant, gardez une copie des sauvegardes qui comptent pour vous.</li>
+<li>Si un autre programme verrouille un fichier du dossier d’une sauvegarde pendant plus d’une seconde environ, toute la sauvegarde est considérée comme illisible jusqu’au prochain démarrage.</li>
+<li>Si une sauvegarde ne peut pas être lue ou écrite, vous ne verrez souvent aucun message pour l’instant. Le journal signale les sauvegardes illisibles.</li>
+<li>Fermer la fenêtre ou arrêter le jeu dans le lanceur en pleine sauvegarde peut, dans de rares cas, vous faire perdre cette sauvegarde. Quittez avec <strong>Esc</strong> et <strong>Quit</strong> ou, à la manette, avec <strong>L3 + R3</strong> et <strong>Quit game</strong>. Le jeu attend alors jusqu’à 12 secondes que la sauvegarde se termine.</li>
+<li>Quelques petits fichiers en dehors des sauvegardes ne sont pas encore couverts, comme la liste des modes que vous avez déjà ouverts. Si Windows ne peut pas les lire, le jeu peut les recommencer à zéro.</li>
+<li>Si March to October ne peut pas écrire sa sauvegarde, le jeu vous propose <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Ne choisissez pas <strong>Delete Files</strong>. Fermez l’autre programme, puis choisissez à nouveau <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines ne s’ouvre pas, par exemple sans la mise à jour 1.21 ou avec un mod qui remplace les menus du jeu, la raison s’affiche sous le titre « NETWORK ERROR » du jeu. Cela n’a rien à voir avec votre réseau.</li>
+<li>Si le téléchargement des images des cartes spéciales s’interrompt, le lanceur indique « La connexion a échoué ». Vos cartes sont toujours là. Appuyez à nouveau sur <strong>Télécharger les cartes spéciales</strong> plus tard pour récupérer les images manquantes.</li>
+<li>Deux épisodes de chaque histoire n’ont pas de vidéo à eux. Ils sont cochés dès que vous les ouvrez.</li>
+<li>Le joueur qui accepte le défi voit un résumé de fin de match vide après un abandon. Le résultat est correctement sauvegardé.</li>
+<li>Les défis de Diamond Dynasty n’ont pas de bouton <strong>Decline</strong>. Revenez en arrière avec <strong>Circle</strong> pour quitter le défi.</li>
+</ul>
+<h2>Mise à jour</h2>
+<p>Dans le lanceur show-pc sur le canal <strong>Bêta</strong>, ouvrez les mises à jour du jeu dans <strong>MLB The Show 23 &gt; Paramètres &gt; Mises à jour</strong> à partir de la version 1.9.16-beta.5 du lanceur, ou dans <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.3.2-beta.1</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</p>
+<p>Si vous venez de Stable, <strong>Jouer en ligne</strong> est activé après la mise à jour. Vous pouvez le désactiver sur la page du jeu dans le lanceur.</p>
+<p>Pour ajouter la mise à jour 1.21, pour Storylines et les illustrations d’origine de Showdown, relancez <strong>Configurer</strong> dans le lanceur et choisissez votre <strong>mise à jour 1.21</strong>.</p>
+<h2>Fichiers</h2>
+<p><code>set.json</code> répertorie les fichiers du moteur du jeu, du serveur local et du profil que le lanceur vérifie. <code>SHA256SUMS.txt</code> donne leurs empreintes.</p>
+<p>Vos questions et signalements sont les bienvenus dans la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté Show PC sur Discord</a> ou via les <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulaires de signalement</a>.</p>
+<p>Il vous faut votre propre copie du jeu. Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations.</p>
+<h2>Source</h2>
+<ul>
+<li>Le code source du moteur du jeu se trouve dans le tag v0.3.2-beta.1, dans engine/ (GPL-2.0-or-later).</li>
+<li>Le code source du serveur se trouve dans le tag v0.3.2-beta.1, dans server/.</li>
+</ul>

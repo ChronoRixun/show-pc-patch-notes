@@ -1,0 +1,70 @@
+<p><strong>테스트 빌드(Beta)</strong> <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc 런처</a>(1.1.0 이상)용 MLB The Show 24 게임 엔진 테스트 빌드입니다. Beta 채널을 선택한 플레이어에게만 제공됩니다. 나머지 플레이어는 0.1.4를 계속 사용합니다.</p>
+<h2>테스트 내용</h2>
+<ul>
+<li><strong>GeForce GTX 16 및 10 시리즈 카드</strong>(예를 들어 GTX 1660 Ti 또는 GTX 1070)에서<br>
+<strong>Swing Analysis</strong> 화면이나 경기장에서 그래픽 오류로 게임이 종료되는 문제의 해결을 위한 수정입니다. 이제 엔진이<br>
+게임의 16비트 깊이 형식과 이 카드에서 대신 사용하는 형식 사이에서 깊이 데이터를 올바르게 변환합니다.</li>
+</ul>
+<p>이 카드에서 효과는 아직 확인하지 못했습니다. 이를 확인하기 위한 테스트 빌드입니다. 로컬 서버는<br>
+0.1.4와 같습니다.</p>
+<h2>시험해 보는 방법</h2>
+<ol>
+<li>런처에서 <strong>Settings → Updates</strong>를 여세요.</li>
+<li>MLB The Show 24 항목에서 채널을 <strong>Beta</strong>로 설정하세요.</li>
+<li>표시된 업데이트를 다운로드하고 설치하세요(약 21 MB).</li>
+</ol>
+<p>이전 버전으로 돌아가려면 같은 항목에서 <strong>Restore previous engine and server</strong>를 선택하고 채널을 다시 Stable로 바꾸세요.</p>
+<p>게임이 튕겼는지 여부와 그래픽 카드 정보를 함께<br>
+<a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a> 버그 게시판에 알려 주세요.</p>
+<p>Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+또는 MLB Players Association과 제휴하거나 이들의 승인을 받은 프로젝트가 아닙니다. 게임 파일은 포함되지 않습니다. 합법적으로 구입하거나 입수한 본인 소유의 게임이 필요합니다.</p>
+<h2>파일</h2>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th>크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>780 bytes</td>
+<td><code>7babf6e1ae8772a7d9adc1ed44d091a797cf31b04427fe57dd7374b735c79985</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.5-beta.1.zip</code></td>
+<td>21,777,136 bytes</td>
+<td><code>8633f043fa813f114ec979edf338dc5d94975a3ee8217d689b5b844d4309e8f6</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.4.zip</code></td>
+<td>19,738,896 bytes</td>
+<td><code>a1d31b953c7e3d0a45a2a186aaafc741e0098cf0fbf4143cd133f62a70a157f4</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>355 bytes</td>
+<td><code>f471c7ea286dff8713269c6df9fe16a178ac6434a9f1a328b72cd047f1bf25cc</code></td>
+</tr>
+</tbody>
+</table>
+<h2>라이선스와 소스 코드</h2>
+<ul>
+<li><strong>게임 엔진</strong>(<code>show24-emulator-0.1.5-beta.1.zip</code>)에는 GNU General Public License 버전 2 또는 원하는 경우<br>
+이후 버전이 적용됩니다(ZIP의 <code>LICENSE</code>). 해당 소스 코드는 <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(show24-beta 브랜치, 커밋 <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/1add9cbe17aff1a5b28384f12961b64061448ba4"><tt>1add9cb</tt></a>)에 있습니다. ZIP의 <code>SOURCE.txt</code>에 정확한 내역이<br>
+나옵니다. 깊이 변환은 <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>의 수정 방식을 따릅니다.</li>
+<li><strong>로컬 서버</strong>(<code>show24-server-0.1.4.zip</code>, 변경 없음)에는 MIT 라이선스가 적용됩니다(ZIP의 <code>LICENSE.txt</code>). 소스 코드는<br>
+같은 저장소의 <code>server/</code> 폴더에 있습니다(커밋 <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6"><tt>9886988</tt></a>).</li>
+</ul>
+<h2>제작진</h2>
+<p>이 포트는 victorgbd가 만든 <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>입니다.<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a>와 <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>를 기반으로 합니다.<br>
+전체 프로젝트 목록은 저장소의 README에서 확인할 수 있습니다.</p>

@@ -1,0 +1,67 @@
+<p>Исправление для игрового движка MLB The Show 24 в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.1.0 и новее). Локальный сервер не изменился.</p>
+<h2>Что исправили</h2>
+<ul>
+<li><strong>Road to the Show: при возвращении в раздевалку после Draft Combine игра больше не вылетает.</strong> Раньше при выборе<br>
+<strong>Return to Clubhouse</strong> на экране результатов Draft Combine игра закрывалась. Теперь открывается раздевалка.</li>
+</ul>
+<h2>Как обновиться</h2>
+<p>Лаунчер предлагает обновление в разделе <strong>Настройки → Обновления</strong> в группе MLB The Show 24. Обновился только движок,<br>
+поэтому лаунчер загрузит около 22 MB.</p>
+<p>Вопросы, сообщения об ошибках и советы — в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">сообществе The Show PC в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+или MLB Players Association и не одобрен ими. Игровые файлы не входят в комплект. Вам нужна собственная законно полученная копия игры.</p>
+<h2>Файлы</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>870992d7efa6e932ce237c8455d5bdb4b661c19b02f97ad54c70f1305a4d6d47</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.4.zip</code></td>
+<td>21,759,071 bytes</td>
+<td><code>e9732f335f6827e2e548bd57f0c188e69d1b411d80996a3fffd8ae76de439896</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.5.zip</code></td>
+<td>19,739,004 bytes</td>
+<td><code>8a146b362775597569570d8ca44b2d0f2ebeb5fd8ad9608646b925dc4941aa17</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>79e9a7c7a24f0e2dbecadcf7ee2acedb07a3de241adc17e9ac95f4ab8f139a18</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> описывает комплект для лаунчера. В <code>SHA256SUMS.txt</code> перечислены те же хеши. Файл сервера тот же,<br>
+что в set-v0.1.5, а файл профиля — как в set-v0.1.0.</p>
+<h2>Лицензии и исходный код</h2>
+<ul>
+<li><strong>Игровой движок</strong> (<code>show24-emulator-0.1.4.zip</code>): GNU General Public License версии 2 или<br>
+любой более поздней версии на ваш выбор (<code>LICENSE</code> в ZIP-архиве). Исходный код сборки — <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(ветка show24-local, коммит <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/3275debbcb08e0760237be31cdc35c2845e668c8/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/3275debbcb08e0760237be31cdc35c2845e668c8"><tt>3275deb</tt></a>). Точные сведения есть в <code>SOURCE.txt</code><br>
+в ZIP-архиве.</li>
+<li><strong>Локальный сервер</strong> (<code>show24-server-0.1.5.zip</code>, без изменений): лицензия MIT (<code>LICENSE.txt</code> в ZIP-архиве). Исходный код — <br>
+папка <code>server/</code> в <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (ветка show24-local, коммит<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677"><tt>07df395</tt></a>). В ZIP-архив также входят официальная встраиваемая версия Python 3.14.7 и<br>
+Pillow 13.0.0 со своими лицензиями.</li>
+</ul>
+<h2>Благодарности</h2>
+<p>Порт <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> создал victorgbd на основе<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> и <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+Полный список проектов есть в README репозитория. За основу локального сервера взяли сервер Show 23<br>
+из проекта show23-pc.</p>

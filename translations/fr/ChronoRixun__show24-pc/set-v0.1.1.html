@@ -1,0 +1,74 @@
+<p>Mise à jour du serveur local de MLB The Show 24 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.1.0 et versions ultérieures). Le moteur du jeu reste inchangé.</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Cartes spéciales du site officiel.</strong> Le serveur peut importer les cartes d’éditions spéciales et leurs<br>
+images depuis le site officiel de MLB The Show 24 et les utiliser avec les cartes du disque de votre jeu<br>
+dans les packs, les récompenses et votre collection. Les cartes Live Series de votre jeu restent telles quelles.</li>
+<li><strong>Débloquer toutes les cartes.</strong> Un bouton permet à votre équipe d’utiliser toutes les cartes du catalogue, même celles que vous ne possédez pas.<br>
+Les packs, les collections et les dépenses utilisent toujours les cartes que vous avez gagnées. Si vous désactivez l’option, vous retrouvez<br>
+votre composition habituelle la prochaine fois que vous appuyez sur Jouer. Cette version corrige aussi un plantage dans Manage Squad à la sélection d’une<br>
+carte que vous ne possédez pas.</li>
+<li>Les boutons <strong>Télécharger les cartes spéciales</strong> et <strong>Débloquer toutes les cartes</strong> apparaîtront sur la vignette Show 24 du lanceur dans une<br>
+prochaine mise à jour du lanceur (1.3.0).</li>
+</ul>
+<h2>Comment mettre à jour</h2>
+<p>Le lanceur propose cette mise à jour dans <strong>Paramètres → Mises à jour</strong>, dans la rubrique MLB The Show 24. Seul le serveur est nouveau,<br>
+le téléchargement fait donc environ 20 Mo.</p>
+<p>Questions, signalements de bugs et conseils : <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté The Show PC sur Discord</a>.</p>
+<p>Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ou la MLB Players Association, ni approuvé par ces organisations. Aucun fichier du jeu n’est inclus. Vous devez posséder votre propre copie du jeu obtenue légalement.</p>
+<h2>Fichiers</h2>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>355b4d0acbd98fa463de34b46359277561941c83d5525c1366832fbfa25b1cd5</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.0.zip</code></td>
+<td>21,752,521 bytes</td>
+<td><code>6297a99bd2516537fa8886bdcd1b9bdb4ec4cda1e22c68693e50b37d2d5185af</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.1.zip</code></td>
+<td>19,738,937 bytes</td>
+<td><code>2097379875c374a25e4db1fda3dd0747698ace22a67202afde06a1a0e20e435b</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>cd446ab5be484ff7ccccac4492c38d90af777d63cc93adb2d993785afbb779ce</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> décrit le paquet pour le lanceur. <code>SHA256SUMS.txt</code> liste les mêmes empreintes. Les fichiers du moteur et du profil<br>
+sont les mêmes que dans set-v0.1.0.</p>
+<h2>Licences et code source</h2>
+<ul>
+<li><strong>Moteur du jeu</strong> (<code>show24-emulator-0.1.0.zip</code>, inchangé) : GNU General Public License, version 2 ou toute version ultérieure<br>
+de votre choix (<code>LICENSE</code> dans le ZIP). Code source correspondant : <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(branche show24-local, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268"><tt>2b6ecc1</tt></a>). Le fichier <code>SOURCE.txt</code> dans le ZIP précise<br>
+lequel. FFmpeg et les autres bibliothèques sont documentés dans <code>licenses/</code> et <code>MANIFEST.tsv</code> comme dans set-v0.1.0.</li>
+<li><strong>Serveur local</strong> (<code>show24-server-0.1.1.zip</code>) : licence MIT (<code>LICENSE.txt</code> dans le ZIP). Code source : le dossier <code>server/</code><br>
+de <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (branche show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/005ee27b6df5a0cba26a082ce74f0d854e76197f/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/005ee27b6df5a0cba26a082ce74f0d854e76197f"><tt>005ee27</tt></a>). Le ZIP contient aussi la version officielle intégrée de Python 3.14.7 et Pillow 13.0.0 sous leurs propres<br>
+licences.</li>
+</ul>
+<h2>Crédits</h2>
+<p>Le portage est <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, basé sur<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> et <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+La liste complète des projets figure dans le README du dépôt. Le serveur local est dérivé du serveur local de Show 23<br>
+du projet show23-pc.</p>

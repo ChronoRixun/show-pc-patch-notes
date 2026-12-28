@@ -1,0 +1,32 @@
+<p>Un nouveau moteur de jeu. MLB The Show 23 utilise désormais un moteur natif à la place de la version avec émulateur. Le nombre d’images par seconde augmente en match et les triangles déformés sur les joueurs en gros plan sont corrigés.</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Moteur de jeu natif :</strong> basé sur le projet open source <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a>, avec des modifications pour Show 23. Les matchs tournent plus vite qu’avec la version utilisant l’émulateur.</li>
+<li><strong>Déformations en gros plan corrigées :</strong> les bandes fines et les pointes qui dépassaient des joueurs dans les plans de coupe ont disparu.</li>
+<li><strong>Fichier de progression mieux protégé :</strong> si votre fichier de progression dans Diamond Dynasty est illisible pendant un instant, le serveur le laisse désormais intact. Avant, un seul échec de lecture pouvait écraser votre progression.</li>
+<li><strong>Storylines :</strong> ce mode est indisponible sur le serveur local. Le jeu l’indique désormais et revient au menu. Avant, il plantait.</li>
+<li><strong>Téléchargement des bibliothèques du moteur plus léger :</strong> nous compilons désormais notre propre version de FFmpeg sous LGPL avec uniquement ce dont le jeu a besoin.</li>
+</ul>
+<h2>Installation : nouveau téléchargement nécessaire</h2>
+<ul>
+<li>Téléchargez <code>show23-pc-0.2.0-win64-native-portable.zip</code>, extrayez tout le ZIP dans un <strong>nouveau dossier</strong>, lancez <code>show23-pc.exe</code>, choisissez <strong>Configurer</strong> et sélectionnez un <strong>nouveau dossier d’installation</strong>. Vous pouvez indiquer les mêmes fichiers de jeu décompressés qu’avant.</li>
+<li>Les lanceurs 0.1.x ne peuvent pas passer à la version 0.2.0 par mise à jour sur place.</li>
+<li>Les sauvegardes et la progression dans Diamond Dynasty repartent de zéro et le jeu affiche à nouveau le tutoriel du premier démarrage.</li>
+<li>Le premier lancement prépare les fichiers du jeu et prend quelques minutes. Les shaders sont compilés à leur première utilisation. Les premières minutes de jeu peuvent donc présenter des saccades.</li>
+<li>Vous préférez l’ancien moteur ? Les versions 0.1.x restent disponibles ci-dessous.</li>
+</ul>
+<h2>Limites connues</h2>
+<ul>
+<li>Testé jusqu’ici sur un PC avec une carte graphique NVIDIA.</li>
+<li>Windows 10 ou 11 en 64 bits uniquement dans cette version.</li>
+<li>Storylines est indisponible. Il n’y a pas de jeu entre joueurs. Community Market reste désactivé.</li>
+<li>Les trophées ne sont pas pris en charge dans cette version.</li>
+<li>Les vidéos en jeu et l’importation facultative des cartes spéciales n’ont pas été testées à nouveau sur le nouveau moteur.</li>
+</ul>
+<p>Le projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations. Il vous faut votre propre copie du jeu.</p>
+<h2>Source</h2>
+<ul>
+<li>Lanceur : ce dépôt, tag v0.2.0.</li>
+<li>Serveur : <a href="https://github.com/ChronoRixun/show23-pc">https://github.com/ChronoRixun/show23-pc</a>, tag v0.2.0.</li>
+<li>Moteur du jeu : <a href="https://github.com/ChronoRixun/mlb_pc">https://github.com/ChronoRixun/mlb_pc</a>, branche <code>show23</code>, tag <code>show23-0.2.0</code> (GPL-2.0-or-later). Le dossier <code>LICENSES</code> du paquet et le dossier du moteur contiennent les notices des composants tiers, dont les détails de compilation des bibliothèques FFmpeg.</li>
+</ul>

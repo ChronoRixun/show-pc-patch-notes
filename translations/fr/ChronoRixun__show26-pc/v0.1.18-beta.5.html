@@ -1,0 +1,97 @@
+<p>MLB The Show 26 0.1.18-beta.5 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. La version Stable est la 0.1.16.</p>
+<ul>
+<li><strong>Pour l’obtenir avec le lanceur 1.9.16-beta.5 ou une version ultérieure :</strong> ouvrez MLB The Show 26 &gt; Paramètres &gt; Mises à jour.</li>
+<li><strong>Pour l’obtenir avec un lanceur plus ancien :</strong> ouvrez Paramètres &gt; Mises à jour et allez dans MLB The Show 26.</li>
+<li>Choisissez Bêta, ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta. Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+<li><strong>Pour quitter la bêta :</strong> si vous choisissez Stable, vous gardez la version 0.1.18-beta.5 jusqu’à la sortie d’une version Stable plus récente. Pour retrouver votre version précédente, utilisez <strong>Restaurer le paquet précédent</strong> au même endroit tant que l’option est proposée.</li>
+</ul>
+<h2>Pause plus courte avant les lancers (expérimental) : correction de l’éclairage du stade</h2>
+<ul>
+<li><strong>Correction : avec l’option activée, l’éclairage du stade pouvait prendre du retard vers la fin d’un match complet,</strong> jusqu’à une heure dans le jeu lors de notre test. Nous avons vérifié le nouvel éclairage de deux façons. Pendant deux matchs de neuf manches, l’heure de la journée correspondant à l’éclairage, telle que le jeu lui-même l’indique, n’a jamais pris de retard lors des 530 passages à la vue du lanceur de baseball. Lors d’un test visuel distinct, l’éclairage était correct après chacun des 93 changements vérifiés.</li>
+<li><strong>L’image est plus fluide juste après le changement de caméra.</strong> Le jeu calcule désormais l’éclairage uniquement entre la fin d’une action et le prochain changement de caméra, sans le faire quand le joueur qui lance est à l’écran. Sur notre carte de 8 Go (RTX 5060 Ti, 1080p), la seconde après le changement de caméra a atteint 53 FPS sur un match complet, au lieu de 49 avec la beta.4. Sans l’option, elle atteint 55 FPS.</li>
+<li>Quand il y a beaucoup de temps entre les lancers, par exemple quand vous lancez vous-même, nous n’avons mesuré aucune différence par rapport à la beta.4.</li>
+<li>L’option reste désactivée par défaut et nécessite le lanceur 1.9.16-beta.2 ou une version ultérieure. Avec la version 1.9.16-beta.5 ou une version ultérieure, vous trouverez <strong>Pause plus courte avant les lancers (expérimental)</strong> dans MLB The Show 26 &gt; Paramètres &gt; Graphismes. Avant cette version, elle se trouve dans Paramètres &gt; Jeu.</li>
+</ul>
+<p>Sur AMD, un joueur a essayé l’option dans la beta.4 jusqu’ici, sur une Radeon RX 7900 XTX dans Road to the Show. Environ trois quarts des pauses entre les lancers ont disparu. Cette version n’a pas encore été testée sur AMD.</p>
+<p>Nous avons aussi vérifié un match en soirée dans un stade créé. Le jeu est passé du jour au soir dans le stade à peu près à la même heure dans le jeu qu’avec l’option désactivée.</p>
+<p><strong>Tests encore à faire :</strong> cartes graphiques AMD et Intel avec cette version, autres stades créés, stades des ligues mineures et de Mini Seasons, autres mois que juin, pluie et stades à toit ouvrant. Les chiffres d’images par seconde viennent d’un seul stade.</p>
+<h2>Correction : le jeu pouvait rester ouvert après sa fermeture</h2>
+<p>Quand vous fermiez la fenêtre du jeu avec le X, le jeu pouvait se bloquer et ne jamais se terminer si une image attendait encore d’être affichée. Cette version abandonne ce travail en attente et se ferme. Cela fonctionne avec l’option activée ou désactivée. Si cela vous arrive encore, dites-le-nous sur Discord.</p>
+<h2>Pour la traduction de la communauté coréenne</h2>
+<ul>
+<li><strong>Correction : de nombreux noms d’attributs de joueurs restaient vides,</strong> sur les pages des lanceurs de baseball et des frappeurs de Road to the Show. Merci à gunrimga d’avoir trouvé et signalé ce problème.</li>
+<li><strong>Correction : certains autres textes courts étaient vides ou n’affichaient que leur premier caractère,</strong> par exemple les badges « Complete » et « Equipped », les positions dans l’équipe et « Win » ou « Loss » après un match.</li>
+<li>Nous l’avons constaté dans le jeu sur les pages d’attributs d’un lanceur de baseball et d’un frappeur. Pour les autres emplacements, nous avons seulement fait les calculs jusqu’ici. Dites-nous si quelque chose reste vide.</li>
+<li><strong>Si vous avez déjà ajouté la traduction,</strong> refaites-la après cette mise à jour. Dans le lanceur, ouvrez MLB The Show 26 &gt; Mods et supprimez le pack coréen avec le bouton en forme de poubelle. Ajoutez-le à nouveau avec <strong>Ajouter un mod (.zip)</strong> et le même ZIP (lanceur 1.9.16-beta.5 ou une version ultérieure), ou en suivant les étapes du README avec un lanceur plus ancien.</li>
+</ul>
+<p>L’outil d’importation indique désormais aussi la raison de son arrêt dans un format que le lanceur peut lire.</p>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires. Si vous venez de la version 0.1.18-beta.4, cela représente environ 188 Mo.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.18-beta.5.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.18-beta.5.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>44da251065d06874768da2a02a790dc2490adbd9e8d3c73d87a3b6eeb539df89</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.5.zip</code></td>
+<td align="right">529,731,834</td>
+<td><code>8e67ddb1287b086ca92b946ecb3d7e6393593abfc3e73d008d63baf8d5b432f2</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.5.zip</code></td>
+<td align="right">187,409,311</td>
+<td><code>d8caec612b5b247fc62a60c1299c3a99571be07c95ffe5195243d4bb5017d4b1</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>0b1dfc5d14efe91be594764361c1529bf208face41a891ceb8b8add5b2e0d2df</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.5.zip</code></td>
+<td align="right">321,137,756</td>
+<td><code>b0bc656c410af46d9654c0090c94be98d7116d3b4d2c15e77956074062e96a69</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.5.zip</code></td>
+<td align="right">882,284</td>
+<td><code>a77800b8026455beb7bac138c066e82f225600e2ad0adecd8b38605a13c4ec1e</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limites connues</h2>
+<ul>
+<li>Quand les équipes changent de côté, une pause d’environ une demi-seconde subsiste.</li>
+<li>Storylines n’est pas encore disponible.</li>
+<li>Les limites connues de la version 0.1.18-beta.4 s’appliquent toujours.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>

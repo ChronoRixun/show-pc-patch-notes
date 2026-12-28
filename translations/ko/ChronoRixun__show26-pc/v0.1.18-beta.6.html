@@ -1,0 +1,99 @@
+<p>Windows용 MLB The Show 26 0.1.18-beta.6은 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행합니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<p><strong>Beta 버전입니다.</strong> 런처의 Beta 채널에서만 제공합니다. Stable은 0.1.16입니다.</p>
+<ul>
+<li><strong>런처 1.9.16-beta.5 이상에서 받는 방법:</strong> MLB The Show 26 &gt; Settings &gt; Updates를 여세요.</li>
+<li><strong>이전 런처에서 받는 방법:</strong> Settings &gt; Updates를 열고 MLB The Show 26으로 이동하세요.</li>
+<li>여기서 Beta를 선택하세요. 런처 자체가 Beta 채널이라면 “Same as the launcher”를 선택해도 됩니다. 업데이트 후 평소처럼 플레이하세요. 플레이를 시작하면 런처가 자동으로 업데이트 적용을 확정합니다.</li>
+<li><strong>Beta를 그만 사용하는 방법:</strong> Stable을 선택하면 새 Stable 버전이 나올 때까지 0.1.18-beta.6이 유지됩니다. 이전에 사용하던 버전으로 돌아가려면 같은 위치에서 <strong>Restore previous package</strong>를 사용할 수 있을 때 선택하세요.</li>
+</ul>
+<p>안정적인 실행, 저장 데이터와 프레임 속도에 관한 소규모 업데이트입니다.</p>
+<p><strong>업데이트 후 첫 실행은 더 오래 걸립니다.</strong> 새 버전에 맞춰 그래픽을 다시 준비하기 때문입니다. 이후에는 이전만큼 빠릅니다.</p>
+<h2>게임이 더 이상 실행되지 않을 수 있던 문제 수정</h2>
+<p>실행할 때마다 <strong>"Shader preparation incomplete. Verify the game files and retry."</strong> 메시지가 떴다면 작은 파일 하나가 손상된 것입니다. 프로그램이 PC에 기록한 셰이더 목록입니다. 예를 들어 저장 중 PC 전원이 끊기면 이런 일이 생길 수 있습니다. 게임 파일은 정상이라 파일을 확인해도 소용이 없었습니다.</p>
+<ul>
+<li>이제는 그래도 게임이 시작됩니다. 손상된 목록은 따로 보관하고 플레이 중 새 목록을 기록합니다.</li>
+<li>전원이 끊겨도 손상될 가능성이 줄도록 목록을 더 안전하게 저장합니다.</li>
+<li>비어 있거나 중간에 잘렸거나 덮어쓴 목록과 다른 방식으로 손상된 목록으로 테스트했습니다.</li>
+<li>저장 데이터, 카드와 설정에는 처음부터 영향이 없었습니다.</li>
+</ul>
+<h2>읽을 수 없는 저장 데이터 하나 때문에 나머지가 모두 숨겨질 수 있던 문제 수정</h2>
+<p>Windows에서 저장 폴더의 항목 하나만 읽지 못해도 게임은 저장 데이터가 전혀 없는 것처럼 매번 새로 시작했습니다. 저장 데이터는 그대로 있었습니다.</p>
+<ul>
+<li>이제 나머지 저장 데이터는 표시됩니다. Windows가 읽을 수 없는 항목은 목록에서 빠지고 게임도 그대로 둡니다. 저장 데이터가 보이지 않으면 무엇이든 삭제하기 전에 로그를 보내 주세요.</li>
+<li>설정이 들어 있는 저장 데이터를 읽을 수 없으면 게임에서 새 설정을 만들고 이전 설정을 다시 읽을 수 있어도 새 설정을 계속 사용합니다.</li>
+<li>Windows에서 폴더의 일부만 읽을 수 있으면 이제 읽을 수 있는 부분이 표시됩니다.</li>
+<li><strong>아직 해결되지 않은 문제:</strong> 드라이브 고장 등의 이유로 저장 중에 더 이상 데이터를 기록할 수 없으면 게임이 해당 저장 데이터를 직접 삭제할 수 있습니다. 이를 방지하는 기능을 개발 중입니다. 그때까지는 다른 드라이브에 저장 데이터의 복사본을 두는 것이 가장 안전합니다.</li>
+</ul>
+<h2>남은 임시 파일 때문에 시작할 때 게임이 종료될 수 있던 문제 수정</h2>
+<p>게임의 임시 폴더를 비울 수 없으면 시작 중 게임이 종료됐습니다. 이제 남은 항목을 따로 보관하거나 다른 임시 폴더를 사용합니다.</p>
+<p>두 경우 모두 로그에 파일명과 정확한 Windows 오류가 표시됩니다. 게임이 삭제하거나 이름을 바꾼 저장 데이터도 모두 기록해 누락된 항목이 있을 때 더 빨리 도와드릴 수 있습니다.</p>
+<h2>창을 다른 모니터로 옮긴 뒤 30 FPS에 고정되던 문제 수정</h2>
+<p>게임 창을 120 Hz 미만 모니터로 옮기면 30 FPS로 떨어져 다시 옮겨도 그대로일 수 있었습니다. 이제 60 FPS로 돌아옵니다. PC 1대에서 180 Hz와 60 Hz 모니터로 테스트했습니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code> 파일을 사용해 필요한 부분만 다운로드합니다. 0.1.18-beta.5에서 업데이트하면 약 188 MB입니다.</li>
+<li><strong>런처 1.2.1~1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.18-beta.6.zip</code> 파일과 <code>show26-set.json</code> 파일을 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.18-beta.6.zip</code>에 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>27e8fd88a19a7823332c9894bca80fba0c808b706baa45110e9f4aab9925c264</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.6.zip</code></td>
+<td align="right">529,848,689</td>
+<td><code>fc16e33180e4f835670c988f3c1415bd2863766258a7aac0ea289efe14402c92</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.6.zip</code></td>
+<td align="right">187,515,668</td>
+<td><code>d330370aa6c16ab6f4aa62fbeb7198ef7cc40d2c6c68d22277cf65b9bf6a449b</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>cd6fbe7d426095d8768c0516091dd6d0402ba4908b0e4437b7ad8cdb96885a2c</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.6.zip</code></td>
+<td align="right">321,148,229</td>
+<td><code>1a67a1ea1a4c78186a6dc25b94e0c10b526eea3b9bde439b2c075e599508f862</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.6.zip</code></td>
+<td align="right">882,284</td>
+<td><code>bd6d0530c1a9f07ec876580f47ffc565cbe4d298a65654519e5b0cdfae843c29</code></td>
+</tr>
+</tbody>
+</table>
+<h2>알려진 제한 사항</h2>
+<ul>
+<li>Road to the Show에서 다음 타석으로 건너뛸 때는 <strong>Shorter pause before pitches (experimental)</strong>를 켜도 더 길게 멈추는 현상이 남을 수 있습니다.</li>
+<li>0.1.18-beta.5의 알려진 제한 사항은 여전히 적용됩니다.</li>
+</ul>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 The Show PC Community</a>에서 확인하세요.</p>

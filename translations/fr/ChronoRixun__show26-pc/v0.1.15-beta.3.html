@@ -1,0 +1,89 @@
+<p>MLB The Show 26 0.1.15-beta.3 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. Le canal Stable reste sur la version 0.1.14.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Bêta (ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta). Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+<li><strong>Pour quitter la bêta :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Stable. Vous gardez cette bêta jusqu’à la sortie d’une version Stable plus récente.</li>
+</ul>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x (sur le canal Bêta) et les installations manuelles</strong> utilisent <code>show26-pc-0.1.15-beta.3.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.15-beta.3.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,022</td>
+<td><code>a1824516be5cd9040474db17cedcb827198f3c04af394d91ef3bb432f8bbebe6</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.15-beta.3.zip</code></td>
+<td align="right">528,894,233</td>
+<td><code>0bc2533d60a222305b6d3d9d3c31c7c0ab9985e3c67712490f89a34a576509ce</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.15-beta.3.zip</code></td>
+<td align="right">187,076,724</td>
+<td><code>4b6866f9c86068ab350971b1083f232f4a08877c0f6d19b1bde71aac8b31a0e0</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.15-beta.3.zip</code></td>
+<td align="right">217,835</td>
+<td><code>953458c1e670c49e5144b3f50c12dcafada0c1de80ed25a4a0bcd3ec93ad3093</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.15-beta.3.zip</code></td>
+<td align="right">840,506</td>
+<td><code>2f917ae7363f76a5dbaf878f3cb1a63cad879c6df5a44edec95e7370087d830f</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.15-beta.3.zip</code></td>
+<td align="right">320,716,909</td>
+<td><code>4c550947f9c759227bb73de50f4b4e072dcd0f5e56697340e98125cb754e1962</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>5abbebb2aba3773ee3ce91986ad2dac95ea3867709345d80fe0ccc7495b3a5bc</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Nouveautés de cette bêta</h2>
+<ul>
+<li>
+<p><strong>Mods.</strong> Avec <strong>le lanceur 1.9.7 ou une version ultérieure</strong>, ouvrez la page Mods de la vignette Show 26 pour activer les packs. Ils peuvent remplacer ou ajouter des fichiers du jeu, notamment les textes à traduire, les tableaux d’effectifs Default et Live et les illustrations des cartes. Diamond Dynasty garde les effectifs d’origine. Sans pack activé, le jeu fonctionne exactement comme avant.</p>
+<p>Pour créer un pack, utilisez le format <code>pack.json</code> du lanceur avec <code>files</code> et <code>redirects</code>. Chaque pack Show 26 doit inclure <code>"game": "show26"</code>. Les chemins sont relatifs au dossier du jeu, par exemple <code>PS5/UI/FRONTEND/FRONTEND.LANG_EN</code>.</p>
+<p>Utilisez <code>tools/lang26.py</code> fourni pour exporter un fichier texte vers un tableau, recréer le fichier après modification et créer un pack. Les textures doivent déjà être au format PS5 du jeu. Aucun outil de traitement des textures n’est fourni. Partagez uniquement les fichiers que vous avez créés, jamais ceux du jeu.</p>
+</li>
+<li>
+<p><strong>Correction graphique facultative.</strong> Elle change la façon dont le jeu détermine quelles pages mémoire il doit relire sur la carte graphique. Elle reste désactivée sauf si vous l’activez avec <code>KYTY_FAULT_PARSER_BARRIERS=1</code>. Nous pourrions vous demander de l’essayer si des éléments graphiques manquent ou clignotent.</p>
+</li>
+</ul>
+<h2>Également dans cette bêta</h2>
+<ul>
+<li>Si le jeu plante alors qu’il écrit déjà un rapport de plantage, il termine désormais ce premier rapport et se ferme au lieu de se bloquer.</li>
+<li>Si la carte graphique rencontre une erreur, le journal du jeu contient désormais une ligne <code>[kyty-gpu-failure]</code> qui indique ce qui a échoué. Cela nous aide à identifier précisément les plantages du GPU. Cette bêta pourrait ne pas passer sur le canal Stable. Pour nous envoyer le journal, utilisez Enregistrer les journaux pour l’assistance dans le lanceur 1.9.4 ou une version ultérieure, qui inclut désormais le journal du jeu.</li>
+</ul>
+<p>La section Controls du README explique comment réaffecter les boutons de la manette et les touches du clavier avec <code>anyps5-input.ini</code>. Le README explique aussi comment préparer les shaders à l’avance si vous le souhaitez. Si la préparation s’arrête aux premiers écrans de configuration d’une nouvelle sauvegarde, passez ces écrans une fois dans le jeu, puis réessayez.</p>
+<h2>Limites connues</h2>
+<ul>
+<li><strong>Les cartes graphiques de 6 Go</strong> peuvent encore ralentir sur le terrain, surtout si d’autres applications utilisent la mémoire vidéo. Essayez la résolution de rendu 720p et évaluez les performances après le premier match, une fois le cache graphique créé.</li>
+<li><strong>Saccades à la première utilisation et rendu des cheveux.</strong> La traduction des shaders en arrière-plan et l’autre option de rendu des cheveux sont expérimentales et désactivées par défaut. La traduction en arrière-plan peut masquer brièvement certaines parties d’une scène. L’option pour les cheveux peut provoquer une pause à la première utilisation d’un nouveau shader.</li>
+<li>Les boutons de collection Inning Boss du parcours XP sont toujours indisponibles. Les packs gagnés sur le parcours XP vont dans votre inventaire même si le panneau Rewards ne les affiche pas.</li>
+<li>Le multijoueur sur Internet et le Marketplace sont indisponibles.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>
+<p>Les licences et les crédits figurent dans <code>README.md</code> et <code>licenses/</code>. Le code source du moteur et de ses bibliothèques multimédias se trouve dans le ZIP du code source et dans le ZIP complet.</p>

@@ -1,0 +1,47 @@
+<p>Mise à jour bêta 0.3.1-beta.9 pour MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.11 et versions ultérieures).</p>
+<h2>Nouveautés</h2>
+<p>Cette mise à jour concerne à nouveau vos sauvegardes. La façon de jouer reste la même.</p>
+<p><strong>Une liste de sauvegardes pleine pouvait vous faire perdre une autre sauvegarde.</strong> Le jeu garde jusqu’à 10 sauvegardes de Franchise. Si vous en aviez déjà 10 et que vous sauvegardiez manuellement, le jeu en remplaçait une sans vous le demander. Elle pouvait appartenir à une autre Franchise. Les versions précédentes faisaient de même. Désormais, une liste s’ouvre. Choisissez la sauvegarde à remplacer et confirmez, ou annulez pour ne rien sauvegarder. La liste s’ouvre aussi pour les autres types de sauvegardes quand il ne reste aucun emplacement libre.</p>
+<p>Autres nouveautés :</p>
+<ul>
+<li><strong>Le jeu retente une sauvegarde bloquée un instant.</strong> Si un autre programme, comme un logiciel de sauvegarde ou un antivirus, verrouillait une sauvegarde au moment où le jeu l’écrivait, le jeu passait cette sauvegarde sans rien dire.</li>
+<li><strong>Le jeu finit par arrêter les tentatives d’écriture qui échouent.</strong> Il essaie pendant dix secondes au maximum, puis s’arrête et indique la raison dans le journal. Avant, le jeu pouvait réessayer sans fin et cette sauvegarde restait inutilisable jusqu’au prochain démarrage.</li>
+<li><strong>Une sauvegarde illisible n’est pas supprimée pendant cette session.</strong> Si vous voulez la supprimer vous-même, relancez d’abord le jeu.</li>
+<li><strong>Quitter depuis le menu laisse plus de temps à la sauvegarde,</strong> jusqu’à 12 secondes.</li>
+<li><strong>Diamond Dynasty : votre copie de sauvegarde est conservée.</strong> Si votre fichier de progression manquait ou avait été remplacé et qu’une ancienne version avait créé une nouvelle équipe, le démarrage suivant pouvait remplacer votre bonne copie par cette équipe. Désormais, la copie est conservée à côté, avec sa date.</li>
+</ul>
+<p>Cette mise à jour ne peut pas récupérer une sauvegarde déjà remplacée. Si vous aviez 10 sauvegardes de Franchise et que l’une ne correspond pas à ce que vous attendiez, dites-le-nous.</p>
+<h2>Bon à savoir</h2>
+<p>Quittez March to October avec <strong>Exit</strong>, puis <strong>Save &amp; Exit</strong> et confirmez. Si vous fermez plusieurs fois la fenêtre en plein match, le jeu le comptabilise. Il demande d’abord si vous avez quitté le mode de manière anormale (« exited unnaturally »), puis vous avertit que vous ne gagnerez plus de Bonus XP dans cette campagne. C’est une règle du jeu lui-même, dans toutes les versions.</p>
+<h2>Tests effectués</h2>
+<p>Sur un PC avec une RTX 5070, sur des copies, nous avons annulé la sélection dans la liste avec 10 sauvegardes de Franchise (les dix sont restées identiques), puis choisi une sauvegarde (seule celle-ci a été remplacée, les neuf autres sont restées identiques). Avec 9 sauvegardes, le jeu en a créé une nouvelle comme avant. Nous avons sauvegardé une campagne March to October avec <strong>Save &amp; Exit</strong> puis l’avons rechargée. Aucun plantage. Le lanceur (1.9.15 et 1.9.16-beta.7) a mis à jour la version 0.3.1-beta.8 avec ces fichiers et conservé toutes les sauvegardes, la progression et les paramètres. La version 1.9.15 a fait de même depuis Stable 0.3.0.<br>
+Nous avons essayé la nouvelle liste uniquement avec des sauvegardes de Franchise. Nous avons testé les écritures bloquées et les échecs d’écriture dans nos propres programmes de test, en dehors du jeu. Nous n’avons pas encore joué de match complet avec cette version ni essayé cette version sur une carte graphique AMD ou Intel.</p>
+<h2>Problèmes connus</h2>
+<ul>
+<li><strong>Avant de reprendre une campagne March to October depuis Stable :</strong> faites d’abord la mise à jour, mais n’appuyez pas encore sur <strong>Jouer</strong>. L’option n’apparaît qu’après la mise à jour. Désactivez <strong>Jouer en ligne</strong> sur la page du jeu dans le lanceur (<strong>MLB The Show 23 &gt; Jeu en ligne &gt; Jouer en ligne</strong>), puis lancez le jeu et ouvrez votre campagne. Sinon, le jeu indique que la campagne « can not be authenticated by this console » et, selon ses propres mots, « will not be eligible for Bonus XP at Reward Gates ». C’est irréversible, mais la campagne elle-même reste intacte. Avec Jouer en ligne désactivé, vous ne pouvez pas jouer contre d’autres personnes depuis les menus du jeu.</li>
+<li><strong>Si vous avez commencé votre campagne March to October dans une Bêta,</strong> laissez Jouer en ligne activé et n’ouvrez pas la campagne sans réseau ni en Mode hors ligne dans le lanceur. Selon la même règle, elle perdrait très probablement ses Bonus XP. Nous ne l’avons pas essayé.</li>
+<li>Si le PC perd son alimentation ou se bloque, ou si le disque est plein, au moment précis où le jeu écrit une sauvegarde, vous pouvez aussi perdre l’ancienne sauvegarde. Nous travaillons sur ce problème. En attendant, gardez une copie des sauvegardes qui comptent pour vous.</li>
+<li>Si un autre programme verrouille un fichier du dossier d’une sauvegarde pendant plus d’une seconde environ, toute la sauvegarde est considérée comme illisible jusqu’au prochain démarrage.</li>
+<li>Si une sauvegarde ne peut pas être lue ou écrite, vous ne verrez souvent aucun message pour l’instant. Le journal signale les sauvegardes illisibles.</li>
+<li>Fermer la fenêtre ou arrêter le jeu dans le lanceur en pleine sauvegarde peut, dans de rares cas, vous faire perdre cette sauvegarde. Quittez avec <strong>Esc</strong> et <strong>Quit</strong> ou, à la manette, avec <strong>L3 + R3</strong> et <strong>Quit game</strong>. Le jeu attend alors jusqu’à 12 secondes que la sauvegarde se termine.</li>
+<li>Quelques petits fichiers en dehors des sauvegardes ne sont pas encore couverts, comme la liste des modes que vous avez déjà ouverts. Si Windows ne peut pas les lire, le jeu peut les recommencer à zéro.</li>
+<li>Si March to October ne peut pas écrire sa sauvegarde, le jeu vous propose <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Ne choisissez pas <strong>Delete Files</strong>. Fermez l’autre programme, puis choisissez à nouveau <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines ne s’ouvre pas, par exemple sans la mise à jour 1.21 ou avec un mod qui remplace les menus du jeu, la raison s’affiche sous le titre « NETWORK ERROR » du jeu. Cela n’a rien à voir avec votre réseau.</li>
+<li>Si le téléchargement des images des cartes spéciales s’interrompt, le lanceur indique « La connexion a échoué ». Vos cartes sont toujours là. Appuyez à nouveau sur <strong>Télécharger les cartes spéciales</strong> plus tard pour récupérer les images manquantes.</li>
+<li>Deux épisodes de chaque histoire n’ont pas de vidéo à eux. Ils sont cochés dès que vous les ouvrez.</li>
+<li>Nous n’avons pas encore joué de match en ligne entre deux PC avec cette version.</li>
+<li>Le joueur qui accepte le défi voit un résumé de fin de match vide après un abandon. Le résultat est correctement sauvegardé.</li>
+<li>Les défis de Diamond Dynasty n’ont pas de bouton <strong>Decline</strong>. Revenez en arrière avec <strong>Circle</strong> pour quitter le défi.</li>
+</ul>
+<h2>Mise à jour</h2>
+<p>Dans le lanceur show-pc sur le canal <strong>Bêta</strong>, ouvrez les mises à jour du jeu dans <strong>MLB The Show 23 &gt; Paramètres &gt; Mises à jour</strong> à partir de la version 1.9.16-beta.5 du lanceur, ou dans <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.3.1-beta.9</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</p>
+<p>Pour ajouter la mise à jour 1.21, pour Storylines et les illustrations d’origine de Showdown, relancez <strong>Configurer</strong> dans le lanceur et choisissez votre <strong>mise à jour 1.21</strong>.</p>
+<h2>Fichiers</h2>
+<p><code>set.json</code> répertorie les fichiers du moteur du jeu, du serveur local et du profil que le lanceur vérifie. <code>SHA256SUMS.txt</code> donne leurs empreintes.</p>
+<p>Vos questions et signalements sont les bienvenus dans la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté Show PC sur Discord</a> ou via les <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulaires de signalement</a>.</p>
+<p>Il vous faut votre propre copie du jeu. Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces organisations.</p>
+<h2>Source</h2>
+<ul>
+<li>Le code source du moteur du jeu se trouve dans le tag v0.3.1-beta.9, dans engine/ (GPL-2.0-or-later).</li>
+<li>Le code source du serveur se trouve dans le tag v0.3.1-beta.9, dans server/.</li>
+</ul>

@@ -1,0 +1,39 @@
+<p>MLB The Show 26 0.1.6 <strong>бета-версия</strong> для Windows. Запускает вашу копию игры для PS5 (<code>PPSA30630</code>, обновление <code>01.018.000</code>) и включает локальный сервер для Diamond Dynasty. В загрузке нет игровых файлов.</p>
+<p>Это бета-версия. На стабильном канале остаётся 0.1.5. Чтобы получить обновление, в лаунчере show-pc в разделе «Настройки &gt; Обновления» выберите <strong>Бета</strong> для Show 26.</p>
+<p><strong>Скачать:</strong> <code>show26-pc-0.1.6.zip</code>, 528,016,042 байт<br>
+SHA-256 <code>f9154819d0c2d7b923c3b66c336e40637a6dc580d7260aa4d7fd40e442c929b5</code></p>
+<p><strong>Что нового в 0.1.6</strong></p>
+<ul>
+<li><strong>Пользовательская форма отображается правильно (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6759523818" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/2" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/2/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/2">#2</a>).</strong> Форма созданных команд больше не выглядит размазанной. Если в прежней версии форма сохранилась пустой, при следующем запуске она будет создана заново. Рядом останется старая копия под именем <code>.blank-bak</code>. Чтобы отключить это, задайте <code>BB_SHOW_UNIFORM_READBACK=0</code>.</li>
+<li><strong>При обновлении карточки сохраняются.</strong> При обновлении с 0.1.5 список карточек и изображения переносятся, поэтому повторно скачивать их не нужно. На нашем тестовом ПК это заняло 23 секунды вместо 29 минут.</li>
+<li><strong>Первый вход в Diamond Dynasty стал быстрее.</strong> Локальный сервер помещает изображения карточек прямо в кэш игры. При первом входе ожидание Live Roster сократилось с примерно 3 минут до примерно 20 секунд.</li>
+<li><strong>Diamond Dynasty стал больше похож на оригинал:</strong>
+<ul>
+<li>цветные плитки Themed Programs и панели Team Affinity с изображениями из ваших игровых файлов;</li>
+<li>изображения для вариантов оформления бит WBC, открываемых предметов Spooky, стадиона Field of Dreams и набора Pipeline;</li>
+<li>на шкалах программ видны звёзды программ и символы Team Affinity вместо значков XP;</li>
+<li>в Diamond Quest видны реальные шансы, бонусы за отказ и за встречи, а на перках больше нет лишних значков;</li>
+<li>в Collections группы загружаются при первом входе, у Finest и G.O.A.T. есть обложки;</li>
+<li>на экране загрузки Play vs CPU видны логотипы обеих команд, стартовые питчеры и составы.</li>
+</ul>
+</li>
+<li><strong>Исправления:</strong>
+<ul>
+<li>При открытии набора с выбором оформления биты игра больше не зависает (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838460" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/3" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/3/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/3">#3</a>).</li>
+<li>У предметов формы в наборах видны изображения (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762838806" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/4" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/4/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/4">#4</a>).</li>
+<li>Игра может показывать ваше имя игрока вместо «Player» (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6762978666" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/5" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/5/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/5">#5</a>). Перед нажатием «Играть» задайте <code>BB_USER_NAME</code> (3–16 символов, буквы, цифры, <code>-</code> или <code>_</code>, первый символ — буква). В одном из следующих выпусков лаунчер будет передавать ваше имя.</li>
+<li>У наград Forever Moonshot видны настоящие обложки и названия наборов.</li>
+<li>При нажатии «Играть» запуск теперь ждёт локальный сервер, пока тот загружает большую коллекцию карточек. Раньше ожидание прерывалось через 30 секунд.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Известные ограничения</strong></p>
+<ul>
+<li>На главном экране Diamond Dynasty пока нет карусели наборов из оригинала.</li>
+<li>Diamond Quest проверен не полностью. Завершение матча на стадионе и Leave Safely покрыты тестами, но в самой игре их ещё не проходили.</li>
+<li>Игры один на один и Marketplace пока нет.</li>
+<li>Во встроенной статистике матча названия клубов могут быть неверными. Счёт и награды правильные.</li>
+<li>Проверили на одном ПК: RTX 5070 (драйвер 621.40), Ryzen 7 5700X, Windows 11. Сообщите нам, как игра работает на других видеокартах.</li>
+</ul>
+<p>Помощь и новости в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord сообщества The Show PC</a>.</p>
+<p>В ZIP есть полный соответствующий исходный код движка (AnyKyty, GPL-2.0) и исходный код FFmpeg (LGPL-2.1-or-later). Лицензии и сведения об авторах есть в <code>README.md</code> и <code>licenses/</code>.</p>

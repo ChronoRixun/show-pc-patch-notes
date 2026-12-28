@@ -1,0 +1,65 @@
+<p>MLB The Show 26 0.1.8 для Windows: небольшое исправление для 0.1.7. Запускает вашу копию игры для PS5 (<code>PPSA30630</code>, обновление <code>01.018.000</code>). В загрузке нет игровых файлов.</p>
+<p><strong>Загрузки</strong></p>
+<ul>
+<li><strong>Лаунчер 1.4.0 или новее:</strong> использует <code>set.json</code> и скачивает только то, что изменилось с 0.1.7 (движок и инструменты, около 187 MB; сервер и Python используются повторно из 0.1.7).</li>
+<li><strong>Для лаунчера 1.2.1–1.3.x и ручной установки:</strong> используйте <code>show26-pc-0.1.8.zip</code> (вместе с <code>show26-set.json</code>).</li>
+<li><strong>Исходный код:</strong> <code>show26-source-0.1.8.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th align="right">Байт</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">968</td>
+<td><code>7039681b2a07af33011239b4b9791874f55d81f88a0ce1cac2440b5334e45d9f</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.8.zip</code></td>
+<td align="right">186,333,992</td>
+<td><code>5e520de612593c90c6458c16172668db211ec281dba87044f2b42808e276929e</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.7.zip</code></td>
+<td align="right">212,744</td>
+<td><code>6924e7cd7278a0f6ede1850c4fd9617d1b68440a27d6e6557d5707289d404afb</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.8.zip</code></td>
+<td align="right">825,039</td>
+<td><code>63ddbd5c712946c4c0a3935e266d60f47981697244abfd7bbc7b7efd6368b614</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.8.zip</code></td>
+<td align="right">320,624,650</td>
+<td><code>fbd6dcbf62765a8df9597b37c5dd81f1b2f007d048a93f3dd33b18ac04fcc8d7</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.8.zip</code></td>
+<td align="right">528,038,544</td>
+<td><code>f3948480ca6554d5964b909f4f826b652182210af9c107ecd7f8747641f19437</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">269</td>
+<td><code>24a12c027ae7350d0547b52e5370eca877f62b14fa1ea9e98fde1832781e51fb</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Что исправили в 0.1.8</strong></p>
+<ul>
+<li><strong>Теперь можно играть в копии из PKG с одним блоком в таблице установки (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6768875577" data-permission-text="Title is private" data-url="https://github.com/ChronoRixun/show26-pc/issues/7" data-hovercard-type="issue" data-hovercard-url="/ChronoRixun/show26-pc/issues/7/hovercard" href="https://github.com/ChronoRixun/show26-pc/issues/7">#7</a>).</strong> Некоторые инструменты распаковки PKG создают <code>sce_sys/playgo-chunk.dat</code>, где указан один блок установки вместо двух. Теперь настройка принимает такой файл и добавляет его в список принятых отличий. Движок сообщает, что вся игра установлена. Поэтому Diamond Dynasty открывается как обычно, без начального матча, который игра предлагает, пока установка не завершена. Для копий, совпадающих с версией с консоли, всё по-прежнему.</li>
+</ul>
+<p>Всё остальное как в <a href="https://github.com/ChronoRixun/show26-pc/releases/tag/v0.1.7">0.1.7</a>, включая известные ограничения.</p>
+<p>Помощь и новости в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord сообщества The Show PC</a>.</p>
+<p>Лицензии и сведения об авторах есть в <code>README.md</code> и <code>licenses/</code>. Исходный код движка (AnyKyty, GPL-2.0) и FFmpeg (LGPL-2.1-or-later) есть в <code>show26-source-0.1.8.zip</code> и внутри <code>show26-pc-0.1.8.zip</code>.</p>

@@ -1,0 +1,82 @@
+<p><strong>Versão de teste (beta).</strong> Uma versão de teste do motor de MLB The Show 24 no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (<strong>1.5.0 e posteriores</strong>). Só quem escolhe o canal Beta recebe esta versão. Os demais continuam na versão estável.</p>
+<h2>Novidades</h2>
+<ul>
+<li><strong>Suporte a mods (novidade desta beta).</strong> Os pacotes de mods que você adiciona na página <strong>Mods</strong> do launcher para MLB The Show 24<br>
+agora carregam no jogo. Um pacote pode substituir arquivos de texto, texturas e menus, por exemplo. Qualquer arquivo que o pacote<br>
+não contenha continua vindo do seu jogo. Sem mods, o jogo funciona exatamente como antes. Se a lista de mods estiver com problemas ou<br>
+desatualizada, o jogo ignora a lista e usa seus próprios arquivos. Os mods ainda não podem mudar os elencos.</li>
+<li><strong>Câmera de rebatida mais fluida.</strong> O motor agora trabalha menos por quadro na câmera de rebatida, que ficava mais lenta nos estádios<br>
+grandes. Nos nossos testes com uma RTX 5070, cada quadro na rebatida levou de 6 a 16% menos tempo com a memória de vídeo normal<br>
+e de 16 a 21% menos com a memória limitada a 6 GB (Oriole Park e Yankee Stadium). Com 6 GB, a maioria dos<br>
+quadros na rebatida chegou a 60 FPS. A câmera de arremesso já ficava perto de 60 FPS e continua igual. Uma das<br>
+melhorias (pular algumas esperas pela GPU) só vale para placas NVIDIA por enquanto. As placas AMD e Intel recebem as<br>
+outras melhorias. Ainda não medimos os resultados em outras placas e outros estádios (por exemplo, Toronto).</li>
+<li><strong>Suporte às placas GeForce GTX da série 10 (teste).</strong> O jogo fechava com um erro de gráficos ao carregar uma<br>
+partida em placas GTX da série 10 (como a GTX 1070). Agora o motor lida com o recurso de shaders que essas placas<br>
+não têm. Testamos simulando a falta desse recurso em uma placa mais nova. Ainda não confirmamos a correção em uma<br>
+placa GTX da série 10 real.</li>
+<li>Inclui tudo da 0.1.6-beta.1: as mudanças na câmera de rebatida e nas placas GTX da série 10 descritas acima, a correção de teste anterior para falhas nas GTX da série 16 em Swing Analysis ou em campo e o novo servidor<br>
+0.1.5 (o bloco de Storylines mostra uma mensagem em vez de travar).</li>
+</ul>
+<h2>Como testar</h2>
+<ol>
+<li>No launcher, abra <strong>Settings → Updates</strong>.</li>
+<li>No grupo do MLB The Show 24, escolha o canal <strong>Beta</strong>.</li>
+<li>Baixe e instale a atualização oferecida (cerca de 21 MB).</li>
+</ol>
+<p>Para voltar, use <strong>Restore previous engine and server</strong> no mesmo grupo e volte ao canal Stable.</p>
+<p>Conte pra gente o que aconteceu, de bom ou ruim. Informe sua placa de vídeo e o estádio no fórum de problemas da<br>
+<a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Comunidade The Show PC no Discord</a>.</p>
+<p>Este projeto não tem vínculo com Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+ou MLB Players Association nem conta com o aval dessas organizações. O download não inclui arquivos do jogo. Você precisa da sua própria cópia obtida legalmente.</p>
+<h2>Arquivos</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>826 bytes</td>
+<td><code>e8977ddcfd38d07e57ab6902025575ee00541514014cc4722351e0dc78a70f20</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.6-beta.2.zip</code></td>
+<td>21,793,821 bytes</td>
+<td><code>7a7d176d4f3bceb77f66d25a5e9fe1f4b9bcc1e7db0c1c57bed5cb3be979bca5</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.5.zip</code></td>
+<td>19,739,004 bytes</td>
+<td><code>8a146b362775597569570d8ca44b2d0f2ebeb5fd8ad9608646b925dc4941aa17</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>355 bytes</td>
+<td><code>0ab5ee8259558fa3ecb84a66919b1bb522154b7f8bb0360c9c543bff90fd980f</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Licenças e código-fonte</h2>
+<ul>
+<li><strong>Motor do jogo</strong> (<code>show24-emulator-0.1.6-beta.2.zip</code>): GNU General Public License, versão 2 ou qualquer versão posterior,<br>
+à sua escolha (<code>LICENSE</code> no ZIP). Código-fonte correspondente: <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(branch show24-beta, commit <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/406ede23f568705e875aa6ff04ec8475c09a19aa/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/406ede23f568705e875aa6ff04ec8475c09a19aa"><tt>406ede2</tt></a>). O arquivo <code>SOURCE.txt</code> no ZIP informa exatamente<br>
+qual.</li>
+<li><strong>Servidor local</strong> (<code>show24-server-0.1.5.zip</code>, o mesmo de set-v0.1.5): licença MIT (<code>LICENSE.txt</code> no ZIP).<br>
+Código-fonte: a pasta <code>server/</code> do mesmo repositório (branch show24-local, commit<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/07df3955d9687e39bf9dda2e15bbb576ecd84677"><tt>07df395</tt></a>).</li>
+</ul>
+<h2>Créditos</h2>
+<p>O port é o <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> de victorgbd, baseado em<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> e <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+A lista completa de projetos está no README do repositório.</p>

@@ -1,0 +1,71 @@
+<p>Исправление для локального сервера MLB The Show 24 в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.1.0 и новее). Игровой движок не изменился.</p>
+<h2>Что исправили</h2>
+<ul>
+<li><strong>Тяжёлые игроки больше не выглядят худыми и вытянутыми.</strong> Для игроков весом больше 255 lb (например,<br>
+Rowdy Tellez) в игру передавался неверный вес. Поэтому фигура выглядела сплющенной, а детали формы<br>
+исчезали. Это затронуло около 40 игроков в Diamond Dynasty, Mini Seasons и других режимах,<br>
+где используются составы сервера.</li>
+<li>У особых карточек с официального сайта теперь тоже правильный вес.</li>
+</ul>
+<p>Ваши сохранения не изменятся. При следующем запуске сервер заново создаст данные составов.</p>
+<h2>Как обновиться</h2>
+<p>Лаунчер предлагает обновление в разделе <strong>Настройки → Обновления</strong> в группе MLB The Show 24. Обновился только сервер,<br>
+поэтому лаунчер загрузит около 20 MB.</p>
+<p>Вопросы, сообщения об ошибках и советы — в <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">сообществе The Show PC в Discord</a>.</p>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+или MLB Players Association и не одобрен ими. Игровые файлы не входят в комплект. Вам нужна собственная законно полученная копия игры.</p>
+<h2>Файлы</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>635de1aba5556bc4deb4c198cd9ae28b3c58a203282b5eb5c24df62ad3eca412</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.3.zip</code></td>
+<td>21,756,063 bytes</td>
+<td><code>fd81cf68e0986c6e868ff4b09b80206dedfa528c59c8a1ee5da65ccecbf5674e</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.4.zip</code></td>
+<td>19,738,896 bytes</td>
+<td><code>a1d31b953c7e3d0a45a2a186aaafc741e0098cf0fbf4143cd133f62a70a157f4</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>aedaf007c7e891b2424c67e995258a798339507e7a96228f116e5b007c409aac</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> описывает комплект для лаунчера. В <code>SHA256SUMS.txt</code> перечислены те же хеши. Файл движка тот же,<br>
+что в set-v0.1.3, а файл профиля — как в set-v0.1.0.</p>
+<h2>Лицензии и исходный код</h2>
+<ul>
+<li><strong>Игровой движок</strong> (<code>show24-emulator-0.1.3.zip</code>, без изменений): GNU General Public License версии 2 или<br>
+любой более поздней версии на ваш выбор (<code>LICENSE</code> в ZIP-архиве). Исходный код сборки — <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a><br>
+(ветка show24-local, коммит <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/6c51f0b2d13c4e6cb7266a27ad6bd79f9281b6c0"><tt>6c51f0b</tt></a>). Точные сведения есть в <code>SOURCE.txt</code><br>
+в ZIP-архиве.</li>
+<li><strong>Локальный сервер</strong> (<code>show24-server-0.1.4.zip</code>): лицензия MIT (<code>LICENSE.txt</code> в ZIP-архиве). Исходный код — папка <code>server/</code><br>
+в <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (ветка show24-local, коммит<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/9886988cdff21ab7e7bfdea8bb5d9b0c5df2cab6"><tt>9886988</tt></a>). В ZIP-архив также входят официальная встраиваемая версия Python 3.14.7 и Pillow 13.0.0 со своими<br>
+лицензиями.</li>
+</ul>
+<h2>Благодарности</h2>
+<p>Порт <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> создал victorgbd на основе<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> и <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+Полный список проектов есть в README репозитория. За основу локального сервера взяли сервер Show 23<br>
+из проекта show23-pc.</p>

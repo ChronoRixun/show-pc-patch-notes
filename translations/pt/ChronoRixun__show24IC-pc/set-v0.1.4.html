@@ -1,0 +1,53 @@
+<p><strong>International Classic 0.1.4</strong> corrige uma tela branca e uma falha na inicialização com algumas pastas do Show 24 com mods. Também corrige um erro no código de gráficos que podia fazer a placa de vídeo parar de responder.</p>
+<h3>O que mudou</h3>
+<ul>
+<li><strong>Arquivos de menu modificados.</strong> Se um arquivo de menu da sua pasta do Show 24 fosse menor ou maior que o original ou estivesse faltando, International Classic 0.1.3 podia ficar na tela branca ou travar. Uma tradução pode causar isso. A 0.1.4 sempre usa os arquivos de menu originais que guarda na própria instalação. Assim, você pode manter os mods na sua pasta.</li>
+<li><strong>Gráficos.</strong> Em casos raros, o motor podia calcular errado o tamanho de uma textura danificada ou que sobrou e gravar dados além do limite da memória reservada. Isso pode fazer a placa de vídeo parar de responder. Agora o motor ignora essas texturas. As falhas de gráficos também podem ter outras causas, então continue avisando a gente.</li>
+<li><strong>Encerramento sem falhas.</strong> Quando um arquivo necessário do jogo está errado, International Classic agora mostra a mensagem e fecha. Antes, também travava ao fechar e deixava um arquivo de falha.</li>
+</ul>
+<p>Nada mais mudou. As seleções, os jogadores, os uniformes e os menus são os mesmos da 0.1.3.</p>
+<h3>Como atualizar</h3>
+<p>No launcher, abra <strong>International Classic</strong> e atualize para 0.1.4. Na primeira vez, o launcher recria os arquivos da edição, então demora um pouco mais. O launcher usa de novo os arquivos originais que já copiou e seus saves continuam como estão. Para usar uma pasta do Show 24 com mods, você precisa do <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 ou posterior. O download não inclui arquivos do jogo.</p>
+<h3>Limitações conhecidas</h3>
+<p>Esta demo não oficial é para Exhibition offline. Feche a mensagem de erro de rede na tela de título com <strong>OK</strong>. Esse erro é esperado. Outros modos ainda podem aparecer nos menus. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty e o jogo online continuam desativados. Depois de uma grande jogada, a carta de um jogador pode ficar na tela por vários minutos. Triângulos finos também podem piscar por um instante ao redor dos jogadores. Os dois problemas já existiam antes da 0.1.4 e estamos trabalhando em correções. A Colômbia mostra o logo dos Rockies na animação do confronto e a parte da animação do outro time pode não aparecer. Estamos trabalhando em uma correção.</p>
+<p>Outras alterações na sua pasta do Show 24, como rostos, estádios ou sons, ainda aparecem em International Classic. Se faltarem arquivos originais, o painel <strong>Original files</strong> no launcher mostra o que fazer. Com um launcher anterior à 1.9.15-beta.7, um arquivo de menu alterado faz o jogo parar com uma mensagem de erro genérica, sem informar o nome do arquivo.</p>
+<p>Os letreiros nos estádios e a narração ainda podem usar nomes da MLB. Alguns equipamentos mantêm as cores dos clubes e pode ser difícil ler os números na parte de trás dos capacetes. Os retratos genéricos podem se repetir, os jogadores de dupla função só atuam como arremessadores e configurações como o número de entradas podem voltar ao padrão ao reiniciar.</p>
+<h3>Arquivos e código-fonte</h3>
+<p>O <a href="https://github.com/ChronoRixun/show24IC-pc/tree/c3297dc0790141f953c0c302776d7979e664f692">código-fonte da edição</a> inclui as alterações no <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">motor base</a>. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">Código-fonte do servidor</a>. O <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">código-fonte de terceiros e as informações de compilação</a> estão disponíveis separadamente.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>5c776fdabd25215a8d6fea9b03303891bf18715a71d7a8dd400d48507f274abd</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>f073514120441f5212c4a2d3a68ef88112920bf8030aaad568c53013d96f1115</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.4.zip</td>
+<td align="right">21,882,913</td>
+<td><code>d82ec075e92c0efaa54046ab4e1d2ddb3e6e10f3aabc58e60a4fb38b6a38d793</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.4.zip</td>
+<td align="right">14,015,213</td>
+<td><code>85b41915253821dd81449081c76a5c6d5fdd293f4c86bbf0b7f16c960c254202</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>O executável do motor no pacote tem 17.660.928 bytes. Seu SHA-256 é <code>2f1c3733c2e9b84e33d0a9db7e0c2f7bc1f9744f0fda13b43a6576da602b34c9</code>.</p>

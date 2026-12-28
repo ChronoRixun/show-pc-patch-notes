@@ -1,0 +1,100 @@
+<p>Первый движок и сервер для MLB The Show 24 в <a href="https://github.com/ChronoRixun/show-pc-launcher">лаунчере show-pc</a> (1.1.0 и новее).</p>
+<p>Теперь через плитку MLB The Show 24 в лаунчере можно запустить Diamond Dynasty без сети. Игра работает на<br>
+родном движке, а локальный сервер на вашем ПК заменяет сетевые службы игры. Вам нужна<br>
+собственная копия игры (распакованная базовая игра для PS4, версия 1.00).</p>
+<h2>Как получить</h2>
+<p>Скачивать эти файлы самостоятельно не нужно. В лаунчере (1.1.0 или новее) настройте плитку MLB The Show 24, указав<br>
+папку игры. Затем откройте <strong>Настройки → Обновления</strong> и нажмите <strong>Загрузить</strong> в группе MLB The Show 24.<br>
+Лаунчер загрузит около 41 MB, проверит каждый файл и установит всё, когда вы нажмёте <strong>Играть</strong>.</p>
+<h2>Что можно делать</h2>
+<ul>
+<li>Войти на локальный сервер и получить команду Diamond Dynasty из составов вашей игры (2,790 карточек Live).</li>
+<li>Менять состав, покупать и открывать наборы, играть против компьютера.</li>
+<li>Проходить 35 этапов сезона за XP с повторяющейся бонусной наградой.</li>
+<li>Играть в Team Affinity Season 1 за все шесть дивизионов. Вас ждут 24 этапа, выбор игроков и формы, ряды заданий и<br>
+Moments.</li>
+<li>Проходить другие Programs со своими этапами и Moments. Экран Moments доступен и вне Diamond Dynasty.</li>
+<li>Играть в девять Mini Seasons со своими целями и наградами в каждом.</li>
+<li>Играть в Conquest (три карты), Showdown (семь плиток и финал, драфт из 11 раундов) и Exchanges.</li>
+<li>Ваш прогресс хранится на вашем ПК в папке установки лаунчера.</li>
+</ul>
+<p>Этапы сезона, Team Affinity, Mini Seasons и Showdown устроены как в розничной версии игры. Карточки,<br>
+наборы и награды берутся с вашего диска с игрой, поэтому некоторые награды заменены (например, Stubs<br>
+вместо формы).</p>
+<h2>Известные ограничения</h2>
+<ul>
+<li>При первом запуске игра готовится к работе и компилирует шейдеры. До титульного экрана проходит<br>
+пара минут, а первые меню и матчи некоторое время подтормаживают. Следующие запуски быстрее.</li>
+<li>В новом профиле игра сначала задаёт обычные вопросы первого запуска. На вопрос про Options Explorer ответьте <strong>No</strong>, чтобы пропустить<br>
+тренировочный матч и сразу перейти в главное меню.</li>
+<li>Лаунчер запускает версию игры 1.00. Папку обновления 1.21 можно выбрать при настройке, но она пока не используется.</li>
+<li>Пока не проверили до конца полный проход Showdown на поле из семи плиток, обмен с набором<br>
+всей требуемой суммы и тематические Mini Seasons.</li>
+<li>При выборе бонусов в Showdown отображаются бонусы Bronze (в игре есть изображения только для семи бонусов).<br>
+Раунды выбора бонусов заканчиваются примерно через три плитки.</li>
+<li>Нет сетевой игры с другими людьми, предложений в Marketplace (без сети он пуст) и Storylines.</li>
+<li>Трофеи отключены.</li>
+</ul>
+<p>Проект не связан с Sony Interactive Entertainment, San Diego Studio, Major League Baseball<br>
+или MLB Players Association и не одобрен ими. Игровые файлы не входят в комплект. Вам нужна собственная законно полученная копия игры.</p>
+<h2>Файлы</h2>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Размер</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td>761 bytes</td>
+<td><code>ffee4721ed528d15502f6b92dc9d26c2386bff27683bad8d25f2e2f34e85d015</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.0.zip</code></td>
+<td>21,752,521 bytes</td>
+<td><code>6297a99bd2516537fa8886bdcd1b9bdb4ec4cda1e22c68693e50b37d2d5185af</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.0.zip</code></td>
+<td>19,741,161 bytes</td>
+<td><code>260a27f07abd2d7b21777fb060f45be3cca1021f48e3e2f0c7291999c4691e5b</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td>169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td>348 bytes</td>
+<td><code>c959d7ec9d8bb2809be4cdff1317466c1cf462e51888586732794c9fafc643e0</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>set.json</code> описывает комплект для лаунчера. В <code>SHA256SUMS.txt</code> перечислены те же хеши.</p>
+<h2>Лицензии и исходный код</h2>
+<ul>
+<li><strong>Игровой движок</strong> (<code>show24-emulator-0.1.0.zip</code>): <code>bb-probe.exe</code> и скрипты подготовки<br>
+распространяются по GNU General Public License версии 2 или любой более поздней версии на ваш выбор<br>
+(<code>LICENSE</code> в ZIP-архиве). Исходный код сборки, патчи и инструкции по сборке:<br>
+<a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (ветка show24-local, коммит <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/2b6ecc1744dfd0dce096c413165a109d20e12268"><tt>2b6ecc1</tt></a>). Это<br>
+порт с открытым исходным кодом <a href="https://github.com/victorgbd/mlb_pc">victorgbd/mlb_pc</a> 0.4.5 с изменениями этой<br>
+ветки проекта. Их точный список есть в <code>SOURCE.txt</code> в ZIP-архиве.</li>
+<li><strong>FFmpeg:</strong> пять библиотек FFmpeg собраны из официального исходного кода FFmpeg 9.1 по лицензии LGPL-2.1-or-later.<br>
+В <code>licenses/FFMPEG-BUILD.txt</code> указаны адрес исходного кода, контрольная сумма и параметры configure, а в<br>
+<code>licenses/FFMPEG-build-recipe.sh</code> находится скрипт сборки. Это отдельные DLL, которые можно заменить<br>
+своей сборкой той же версии. Лицензии других библиотек находятся в <code>licenses/</code>, а в<br>
+<code>MANIFEST.tsv</code> указан пакет каждого файла.</li>
+<li><strong>Локальный сервер</strong> (<code>show24-server-0.1.0.zip</code>): лицензия MIT (<code>LICENSE.txt</code> в ZIP-архиве). Исходный код:<br>
+папка <code>server/</code> в <a href="https://github.com/ChronoRixun/show24-pc">https://github.com/ChronoRixun/show24-pc</a> (ветка show24-local, коммит<br>
+<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/ChronoRixun/show24-pc/commit/e46801121b670af6c52ba764b108f94a8737cc2c/hovercard" href="https://github.com/ChronoRixun/show24-pc/commit/e46801121b670af6c52ba764b108f94a8737cc2c"><tt>e468011</tt></a>). В ZIP-архив также входят официальная встраиваемая версия Python 3.14.7 и<br>
+Pillow 13.0.0 со своими лицензиями.</li>
+</ul>
+<h2>Благодарности</h2>
+<p>Порт <a href="https://github.com/victorgbd/mlb_pc">mlb_pc</a> создал victorgbd на основе<br>
+<a href="https://github.com/deadinside28/bloodborne_pc">bloodborne_pc</a> и <a href="https://github.com/shadps4-emu/shadPS4">shadPS4</a>.<br>
+Полный список проектов есть в README репозитория. За основу локального сервера взяли сервер Show 23<br>
+из проекта show23-pc.</p>

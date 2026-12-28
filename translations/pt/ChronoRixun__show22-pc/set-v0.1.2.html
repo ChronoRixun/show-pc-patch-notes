@@ -3,17 +3,17 @@
 <ul>
 <li><strong>Correção de uma falha que fazia a placa de vídeo parar de responder durante o carregamento de uma partida.</strong> Encontramos e corrigimos um erro que podia fazer a placa de vídeo parar de responder durante o carregamento de uma partida em placas como as da série RTX 50. Essas placas armazenam um tipo de imagem de profundidade em um formato mais largo. O motor copiava a imagem para um espaço dimensionado para o formato mais estreito. Vimos isso uma vez nos nossos testes, enquanto uma partida à noite carregava em uma RTX 5070.</li>
 </ul>
-<p>Nada mais muda. Suas configurações e seus arquivos salvos continuam como estão. Ainda é uma demonstração técnica offline. Você pode jogar partidas de Exhibition com um controle ou assistir a CPU vs CPU. Diamond Dynasty está em desenvolvimento e não faz parte desta versão.</p>
+<p>Nada mais muda. Suas configurações e seus saves continuam como estão. Ainda é uma demonstração técnica offline. Você pode jogar partidas de Exhibition com um controle ou assistir a CPU vs CPU. Diamond Dynasty está em desenvolvimento e não faz parte desta versão.</p>
 <p>Testamos no Windows 11 com uma RTX 5060 Ti. Foram quatro partidas de uma entrada em CPU vs CPU, alternando entre 0.1.2 e 0.1.1 no mesmo PC, e uma partida de três entradas de cerca de 33 minutos na 0.1.2, sem travar. A taxa de quadros é a mesma da versão 0.1.1.</p>
 <p><strong>Problemas conhecidos</strong></p>
 <ul>
 <li>Em casos raros, o jogo pode travar na imagem de carregamento inicial. Feche e abra o jogo de novo.</li>
-<li>Se outro programa estiver bloqueando seus jogadores salvos enquanto o jogo inicia, o jogo pode substituí-los por novos jogadores padrão sem avisar. A correção vem na próxima versão. Até lá, vale a pena guardar uma cópia dos seus arquivos salvos.</li>
+<li>Se outro programa estiver bloqueando seus jogadores salvos enquanto o jogo inicia, o jogo pode substituí-los por novos jogadores padrão sem avisar. A correção vem na próxima versão. Até lá, vale a pena guardar uma cópia dos seus saves.</li>
 <li>O menu principal abre com a mensagem “NETWORK ERROR: The Online features of MLB The Show are disabled”. Pressione OK. Esta versão só funciona offline.</li>
 <li>Na primeira execução, o jogo compila os shaders, então os primeiros carregamentos demoram mais.</li>
 <li>Até agora, só testamos as placas NVIDIA RTX 5070 e RTX 5060 Ti.</li>
 </ul>
-<p>Nenhum arquivo do jogo está incluído. Você precisa da sua própria cópia do jogo (CUSA29733, versão base 1.00).</p>
+<p>O download não inclui arquivos do jogo. Você precisa da sua própria cópia (CUSA29733, versão base 1.00).</p>
 <table>
 <thead>
 <tr>
@@ -50,7 +50,7 @@
 </tr>
 </tbody>
 </table>
-<p>Os componentes do servidor e do perfil são os mesmos arquivos da versão 0.1.0. bb-probe.exe dentro do pacote do motor: 17,746,432 bytes, SHA-256 <code>b929d1d8d38882e0850ac5b44dc28273bf19d5b653661abe98f7a57652a17d16</code>.</p>
+<p>Os componentes do servidor e do perfil são os mesmos arquivos da versão 0.1.0. bb-probe.exe dentro do pacote do motor: 17.746.432 bytes, SHA-256 <code>b929d1d8d38882e0850ac5b44dc28273bf19d5b653661abe98f7a57652a17d16</code>.</p>
 <p>Código-fonte: <code>engine/</code> neste repositório contém as alterações do motor como patches sobre a tag <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe é a versão compilada do motor sem as informações de depuração (llvm-strip --strip-debug) da tag <code>set-v0.1.2</code> deste repositório. Os outros arquivos estão como foram compilados.</p>
 <p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
 As demais bibliotecas incluídas usam licenças permissivas. Os textos das licenças estão em <code>licenses/</code> dentro do pacote do motor.</p>

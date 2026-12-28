@@ -1,0 +1,130 @@
+<p>MLB The Show 26 0.1.15-beta.7 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. Le canal Stable reste sur la version 0.1.14.</p>
+<ul>
+<li><strong>Pour l’obtenir :</strong> dans le lanceur, ouvrez Paramètres &gt; Mises à jour &gt; MLB The Show 26 et choisissez Bêta (ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta). Après la mise à jour, appuyez une fois sur Jouer pour la confirmer.</li>
+</ul>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x (sur le canal Bêta) et les installations manuelles</strong> utilisent <code>show26-pc-0.1.15-beta.7.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.15-beta.7.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>eee2e7e3874f226d3de330ab1706f0c8b7c3750696d38b52f0ca4490977c454e</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.15-beta.7.zip</code></td>
+<td align="right">529,621,430</td>
+<td><code>16159da958d732661c4b56d7ab6db82d5fc09f4ec4339455581b010a2d1fdb06</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.15-beta.7.zip</code></td>
+<td align="right">187,388,121</td>
+<td><code>cc68ce5db3e8a5d2bc80b2890a3d094c554ea56952b0b1621a9454152fb61c66</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.15-beta.7.zip</code></td>
+<td align="right">219,997</td>
+<td><code>95250c0f4378e16a1e52edf885bb493bb017520f9923d16fe86e4593ce577370</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.15-beta.7.zip</code></td>
+<td align="right">854,181</td>
+<td><code>18ea1c6ed724226d8b914e6bf95177eed242f9236130f0cff040387dee5517fe</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.15-beta.7.zip</code></td>
+<td align="right">321,087,374</td>
+<td><code>0da394c74e48708309a9ef7c4829872259310837a24761f2ebb457e7bac279f8</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>e417b8f6311a5eef1bc18a4cc0ee2212f83dd1bd6a6cd1c34297b85df98251a6</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Nouveautés de cette bêta</h2>
+<ul>
+<li>
+<p><strong>Préparation des shaders avant l’écran titre.</strong> Au premier lancement après l’installation, un écran de progression indique le temps restant estimé pendant que le jeu prépare les graphismes. Le titre de la fenêtre affiche aussi le temps restant. Sur nos PC de test, cela a pris entre environ 40 secondes et un peu plus d’une minute. Les lancements suivants du même mode ne prennent généralement qu’un instant, puis l’écran ne s’affiche plus du tout. Un changement de mode peut demander une préparation supplémentaire. L’écran et le titre de la fenêtre suivent la langue du jeu, anglais ou espagnol. Lors de nos tests, au premier match après une nouvelle installation, le jeu a dû créer 7 programmes graphiques pendant la partie au lieu d’environ 1 400 avec la bêta précédente. Il a omis d’afficher un élément 14 fois au lieu d’environ 10 000. Cela réduit fortement les saccades dans les menus et pendant vos premiers matchs.</p>
+</li>
+<li>
+<p><strong>Saccades légèrement plus courtes entre les lancers.</strong> Le jeu envoie désormais les tâches graphiques à la carte par lots plus importants au lieu de les envoyer par petits morceaux. Lors de nos tests, la brève saccade perceptible entre les lancers était un peu plus courte qu’avec la bêta précédente. Cela ne garantit pas 60 images par seconde constantes. Les saccades à l’arrivée des frappeurs et aux changements de caméra restent identiques pour l’instant.</p>
+</li>
+<li>
+<p><strong>Le jeu mémorise les nouvelles scènes.</strong> La liste fournie couvre tout ce que nous avons vu jusqu’ici. Une scène rare peut encore demander un instant de préparation la première fois que vous la voyez sur votre PC. Si le jeu doit omettre un élément d’une image pendant la préparation, il retient ce qui manquait. Dans les deux cas, il s’en occupe avant l’écran titre dès le lancement suivant.</p>
+</li>
+<li>
+<p><strong>Première configuration.</strong> La préparation automatique facultative passe désormais l’invite du tutoriel sur une nouvelle sauvegarde.</p>
+</li>
+<li>
+<p><strong>Licences.</strong> Nous avons complété le code source et les mentions de licence pour chaque partie du téléchargement. Le ZIP complet et le ZIP séparé du code source incluent le code correspondant et les instructions de compilation.</p>
+</li>
+</ul>
+<h2>Également dans cette bêta</h2>
+<ul>
+<li>
+<p><strong>Préparation du statut Discord.</strong> Quand vous jouez (sauf avec <strong>Jouer hors ligne</strong>), le jeu écrit désormais un petit fichier <code>presence.json</code> dans son dossier d’exécution qui indique ce que vous faites : menus, Diamond Dynasty ou match Exhibition contre le CPU. Il enregistre uniquement le mode, un nom d’activité fixe (par exemple un match Exhibition contre le CPU) et l’heure de début. Il ne contient jamais de noms ni de données de compte. Rien ne change encore à l’écran. Une prochaine mise à jour du lanceur utilisera ce fichier pour afficher votre mode dans Discord.</p>
+</li>
+<li>
+<p><strong>Correction : le jeu ne se ferme plus à Great American Ball Park (Cincinnati).</strong></p>
+</li>
+<li>
+<p><strong>Récompenses de Mini Seasons.</strong> Six saisons vous donnent désormais aussi le joueur affiché sur leur couverture. Toutes les récompenses précédentes sont conservées.</p>
+</li>
+<li>
+<p><strong>Détails des cartes de récompense.</strong> Même si les données de ces cartes n’ont pas été téléchargées, leur page de détails affiche désormais le nom, la position et le maillot du joueur. Les notes restent vides jusqu’au téléchargement des données de la carte.</p>
+</li>
+<li>
+<p><strong>Dossiers d’installation très imbriqués.</strong> Préparer le jeu fonctionne désormais quand le dossier du jeu ou d’installation se trouve au fond de nombreux sous-dossiers. Avant, l’opération échouait si le chemin dépassait la limite de 260 caractères de Windows. Si vos dossiers sont aussi imbriqués, utilisez <strong>le lanceur 1.9.9 ou une version ultérieure</strong> pour qu’il continue à nettoyer les anciens dossiers de configuration.</p>
+</li>
+<li>
+<p><strong>Images de Diamond Dynasty.</strong> Mini Seasons affiche la couverture de chaque saison à l’écran de sélection. Multiplayer Forever affiche l’habillage de la batte pour les récompenses de battes. Les packs DD Starter, Silver et Gold topper, Exchange et 91+ Live Series affichent chacun leur propre illustration. Les lots de 10, 20 et 50 packs de Shop affichent chacun leur propre boîte.</p>
+</li>
+<li>
+<p><strong>Mods.</strong> Avec <strong>le lanceur 1.9.7 ou une version ultérieure</strong>, ouvrez la page Mods de la vignette Show 26 pour activer les packs. Ils peuvent remplacer ou ajouter des fichiers du jeu, notamment les textes à traduire, les tableaux d’effectifs Default et Live et les illustrations des cartes. Diamond Dynasty garde les effectifs d’origine. Sans pack activé, le jeu fonctionne exactement comme avant.</p>
+<p>Pour créer un pack, utilisez le format <code>pack.json</code> du lanceur avec <code>files</code> et <code>redirects</code>. Chaque pack Show 26 doit inclure <code>"game": "show26"</code>. Les chemins sont relatifs au dossier du jeu, par exemple <code>PS5/UI/FRONTEND/FRONTEND.LANG_EN</code>.</p>
+<p>Utilisez le script d’édition de texte fourni pour exporter un fichier texte vers un tableau, recréer le fichier après modification et créer un pack. Les textures doivent déjà être au format PS5 du jeu. Aucun outil de traitement des textures n’est fourni. Partagez uniquement les fichiers que vous avez créés, jamais ceux du jeu.</p>
+</li>
+<li>
+<p><strong>Correction graphique facultative.</strong> Elle change la façon dont le jeu détermine quelles pages mémoire il doit relire sur la carte graphique. Elle reste désactivée sauf si vous l’activez avec <code>KYTY_FAULT_PARSER_BARRIERS=1</code>. Nous pourrions vous demander de l’essayer si des éléments graphiques manquent ou clignotent.</p>
+</li>
+<li>
+<p>Si le jeu plante alors qu’il écrit déjà un rapport de plantage, il termine désormais ce premier rapport et se ferme au lieu de se bloquer.</p>
+</li>
+<li>
+<p>Si la carte graphique rencontre une erreur, le journal du jeu contient désormais une ligne <code>[kyty-gpu-failure]</code> qui indique ce qui a échoué. Cela nous aide à identifier précisément les plantages du GPU. Cette bêta pourrait ne pas passer sur le canal Stable. Pour nous envoyer le journal, utilisez Enregistrer les journaux pour l’assistance dans le lanceur 1.9.4 ou une version ultérieure, qui inclut désormais le journal du jeu.</p>
+</li>
+</ul>
+<p>La section Controls du README explique comment réaffecter les boutons de la manette et les touches du clavier avec <code>anyps5-input.ini</code>. Le README explique aussi la préparation automatique des shaders.</p>
+<h2>Limites connues</h2>
+<ul>
+<li><strong>Les cartes graphiques de 6 Go</strong> peuvent encore ralentir sur le terrain, surtout si d’autres applications utilisent la mémoire vidéo. Essayez la résolution de rendu 720p et évaluez les performances après le premier match, une fois le cache graphique créé.</li>
+<li><strong>Saccades à la première utilisation et rendu des cheveux.</strong> La traduction des shaders en arrière-plan et l’autre option de rendu des cheveux sont expérimentales et désactivées par défaut. La traduction en arrière-plan peut masquer brièvement certaines parties d’une scène. L’option pour les cheveux peut provoquer une pause à la première utilisation d’un nouveau shader.</li>
+<li>Les boutons de collection Inning Boss du parcours XP sont toujours indisponibles. Les packs gagnés sur le parcours XP vont dans votre inventaire même si le panneau Rewards ne les affiche pas.</li>
+<li>Le multijoueur sur Internet et le Marketplace sont indisponibles.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>
+<p>Les licences et les crédits figurent dans <code>README.md</code> et <code>licenses/</code>. Le code source du moteur et de ses bibliothèques multimédias se trouve dans le ZIP du code source et dans le ZIP complet.</p>

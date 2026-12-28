@@ -1,0 +1,53 @@
+<p>O motor do <strong>MLB The Show 21</strong> no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.14 e posteriores). O próprio launcher baixa esta versão. Configure o Show 21 com sua própria cópia extraída do jogo (CUSA25016, versão base 01.00) e pressione Play.</p>
+<p><strong>A 0.1.0 é uma demonstração técnica.</strong> Ela funciona offline:</p>
+<ul>
+<li>Você pode jogar partidas de Exhibition com um controle ou assistir a CPU vs CPU até o placar final.</li>
+<li>Diamond Dynasty é o próximo passo. Os modos online não estão disponíveis.</li>
+<li>O menu principal mostra "Server could not be accessed" ao abrir. Pressione OK. Isso é esperado no modo offline.</li>
+</ul>
+<p><strong>Problemas conhecidos:</strong></p>
+<ul>
+<li>As primeiras partidas depois da instalação ficam mais lentas enquanto o jogo compila os shaders. Em algumas cenas longas, a taxa pode cair por um instante para menos de 30 FPS.</li>
+<li>O conjunto inclui o servidor local do show20-pc (os scripts compartilhados do servidor de Diamond Dynasty). O Show 21 não usa esse servidor.</li>
+</ul>
+<p>O download não inclui arquivos do jogo. Você precisa da sua própria cópia.</p>
+<p>Código-fonte: <code>engine/</code> neste repositório contém as alterações do motor como patches sobre a tag <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe é a versão compilada do motor sem as informações de depuração (llvm-strip --strip-debug) da tag <code>set-v0.1.0</code> deste repositório. Os outros arquivos estão como foram compilados.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.0.zip</td>
+<td align="right">21,781,806</td>
+<td><code>ccb430eab791c0330ff5edfe447f4638ef454fca2af64ae0fc9d4c61180cdc52</code></td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>1da71535ffc504c8f8cbe2a3b839aa4b4ccb0da79bc009d0dc0c047488ded80b</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>7f6dee63c06bf10ef97f9a7f76e624b8dbf3b3a3e858f0077e690249c3c00fcb</code></td>
+</tr>
+</tbody>
+</table>
+<p>bb-probe.exe dentro do pacote do motor: 17.697.792 bytes, SHA-256 <code>9f9d3ddc4af062ea42df477c90fcc5a448258a3bef255ffaf719b616bc1c2df3</code>.</p>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+As demais bibliotecas incluídas usam licenças permissivas. Os textos das licenças estão em <code>licenses/</code> dentro do pacote do motor.</p>

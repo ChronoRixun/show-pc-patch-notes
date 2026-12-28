@@ -1,0 +1,99 @@
+<p>MLB The Show 26 0.1.18-beta.6 pour Windows fait tourner votre propre copie PS5 (<code>PPSA30630</code>, mise à jour <code>01.018.000</code>). Le téléchargement ne contient aucun fichier du jeu.</p>
+<p><strong>Cette version est une bêta.</strong> Elle est proposée uniquement sur le canal Bêta du lanceur. La version Stable est la 0.1.16.</p>
+<ul>
+<li><strong>Pour l’obtenir avec le lanceur 1.9.16-beta.5 ou une version ultérieure :</strong> ouvrez MLB The Show 26 &gt; Paramètres &gt; Mises à jour.</li>
+<li><strong>Pour l’obtenir avec un lanceur plus ancien :</strong> ouvrez Paramètres &gt; Mises à jour et allez dans MLB The Show 26.</li>
+<li>Choisissez Bêta, ou « Comme le lanceur » si le lanceur lui-même est sur le canal Bêta. Après la mise à jour, jouez comme d’habitude. Le lanceur confirme la mise à jour automatiquement dès que vous jouez.</li>
+<li><strong>Pour quitter la bêta :</strong> si vous choisissez Stable, vous gardez la version 0.1.18-beta.6 jusqu’à la sortie d’une version Stable plus récente. Pour retrouver votre version précédente, utilisez <strong>Restaurer le paquet précédent</strong> au même endroit tant que l’option est proposée.</li>
+</ul>
+<p>Cette petite mise à jour concerne la fiabilité du démarrage, vos sauvegardes et le nombre d’images par seconde.</p>
+<p><strong>Le premier lancement après la mise à jour prend plus de temps,</strong> car les graphismes sont préparés à nouveau pour la nouvelle version. Ensuite, le lancement est aussi rapide qu’avant.</p>
+<h2>Correction : le jeu pouvait ne plus démarrer</h2>
+<p>Si le message <strong>« Shader preparation incomplete. Verify the game files and retry. »</strong> apparaissait à chaque démarrage, un petit fichier était endommagé : la liste des shaders enregistrés par le programme sur votre PC. Cela peut arriver par exemple si le PC perd son alimentation pendant l’enregistrement du fichier. Vérifier les fichiers du jeu ne servait à rien, car ils étaient en bon état.</p>
+<ul>
+<li>Désormais, le jeu démarre quand même. La liste endommagée est mise de côté et une nouvelle liste est enregistrée pendant que vous jouez.</li>
+<li>La liste est aussi enregistrée de façon plus sûre pour réduire le risque de dégâts en cas de coupure de courant.</li>
+<li>Nous avons testé cette correction avec des listes vides, tronquées, écrasées ou endommagées autrement.</li>
+<li>Vos sauvegardes, vos cartes et vos paramètres n’ont jamais été touchés.</li>
+</ul>
+<h2>Correction : une seule sauvegarde illisible pouvait masquer toutes les autres</h2>
+<p>Si Windows ne pouvait pas lire un seul élément du dossier de sauvegarde, le jeu se comportait comme si aucune sauvegarde n’existait et en créait de nouvelles à chaque fois. Les sauvegardes étaient toujours là.</p>
+<ul>
+<li>Désormais, les autres sauvegardes restent visibles. Celle que Windows ne peut pas lire est absente de la liste et le jeu n’y touche pas. Si une sauvegarde vous manque, envoyez-nous votre journal avant de supprimer quoi que ce soit.</li>
+<li>Si la sauvegarde de vos paramètres est illisible, le jeu crée de nouveaux paramètres et continue de les utiliser même quand les anciens redeviennent lisibles.</li>
+<li>Si Windows ne peut lire qu’une partie du dossier, le jeu affiche désormais cette partie au lieu de ne rien afficher.</li>
+<li><strong>Problème encore en cours :</strong> si le jeu ne peut plus écrire dans une sauvegarde pendant l’enregistrement, par exemple à cause d’un défaut du disque, il peut supprimer lui-même cette sauvegarde. Nous travaillons à une protection contre ce problème. En attendant, le plus sûr est de garder une copie de vos sauvegardes sur un autre disque.</li>
+</ul>
+<h2>Correction : un fichier temporaire restant pouvait fermer le jeu au démarrage</h2>
+<p>Si le dossier temporaire du jeu ne pouvait pas être vidé, le jeu se fermait au démarrage. Désormais, le fichier restant est mis de côté ou le jeu utilise un autre dossier temporaire.</p>
+<p>Dans les deux cas, le journal indique désormais le nom du fichier et l’erreur Windows exacte. Il note aussi chaque sauvegarde que le jeu supprime ou renomme pour que nous puissions vous aider plus vite si quelque chose manque.</p>
+<h2>Correction : jeu bloqué à 30 FPS après le déplacement de la fenêtre vers un autre écran</h2>
+<p>Si vous déplaciez la fenêtre du jeu vers un écran de moins de 120 Hz, le jeu pouvait tomber à 30 FPS et y rester même après avoir remis la fenêtre sur l’écran d’origine. Désormais, il revient à 60. Nous l’avons testé avec un écran de 180 Hz et un écran de 60 Hz sur un même PC.</p>
+<h2>Téléchargements</h2>
+<ul>
+<li><strong>Le lanceur 1.4.0 ou une version ultérieure</strong> utilise <code>set.json</code> et télécharge uniquement les composants nécessaires. Si vous venez de la version 0.1.18-beta.5, cela représente environ 188 Mo.</li>
+<li><strong>Le lanceur 1.2.1–1.3.x et les installations manuelles</strong> utilisent <code>show26-pc-0.1.18-beta.6.zip</code> avec <code>show26-set.json</code>.</li>
+<li>Le <strong>code source</strong> est disponible dans <code>show26-source-0.1.18-beta.6.zip</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Octets</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>27e8fd88a19a7823332c9894bca80fba0c808b706baa45110e9f4aab9925c264</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.18-beta.6.zip</code></td>
+<td align="right">529,848,689</td>
+<td><code>fc16e33180e4f835670c988f3c1415bd2863766258a7aac0ea289efe14402c92</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.18-beta.6.zip</code></td>
+<td align="right">187,515,668</td>
+<td><code>d330370aa6c16ab6f4aa62fbeb7198ef7cc40d2c6c68d22277cf65b9bf6a449b</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.18-beta.2.zip</code></td>
+<td align="right">230,721</td>
+<td><code>39dfac4303c5425d5f64ff31cc9b699e325745f8583bf33102e11c7082d25392</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>cd6fbe7d426095d8768c0516091dd6d0402ba4908b0e4437b7ad8cdb96885a2c</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.18-beta.6.zip</code></td>
+<td align="right">321,148,229</td>
+<td><code>1a67a1ea1a4c78186a6dc25b94e0c10b526eea3b9bde439b2c075e599508f862</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.18-beta.6.zip</code></td>
+<td align="right">882,284</td>
+<td><code>bd6d0530c1a9f07ec876580f47ffc565cbe4d298a65654519e5b0cdfae843c29</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Limites connues</h2>
+<ul>
+<li>Dans Road to the Show, une pause plus longue peut subsister quand le jeu passe directement à votre prochain passage au bâton, même avec <strong>Pause plus courte avant les lancers (expérimental)</strong> activée.</li>
+<li>Les limites connues de la version 0.1.18-beta.5 s’appliquent toujours.</li>
+</ul>
+<p>Aide et actualités sur le <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord de la communauté The Show PC</a>.</p>
