@@ -1,0 +1,47 @@
+<p>Actualización beta 0.3.2-beta.3 de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">iniciador show-pc</a> (1.9.11 o más reciente).</p>
+<h2>Novedades</h2>
+<ul>
+<li><strong>Tu partida anterior se conserva hasta que la nueva está completa.</strong> Hasta ahora, el juego escribía directamente sobre tu partida anterior. Si en ese momento se iba la luz o el PC se bloqueaba, se podían perder las dos. Ahora la partida nueva se escribe al lado de la anterior y solo ocupa su lugar cuando está completa. Vale para carreras, Franquicia, March to October, Postemporada, tu jugador, plantillas, controles deslizantes y ajustes.</li>
+<li><strong>Un aviso cuando una partida no se puede leer o guardar.</strong> Hasta ahora, el juego seguía sin decírtelo. Ahora un cuadro dice de qué partida se trata y qué puedes hacer, por ejemplo: "No crees una partida nueva. [...] tu partida sigue ahí."</li>
+<li><strong>Las puertas de recompensa de March to October pagan en Diamond Dynasty.</strong> Lo que ganas en una puerta se suma al programa de Team Affinity de tu equipo, Temporada 5. Las puertas que pasaste con la 0.3.2-beta.2 también deberían pagarse después, porque esa versión las anotó.</li>
+<li><strong>Los sobres a elegir muestran lo que contienen.</strong> Pulsa <strong>Triángulo</strong> en un sobre a elegir que tengas para ver sus cartas. Antes la lista estaba vacía. Si las cartas del sobre aún no están descargadas, lo sigue estando.</li>
+<li><strong>Abrir un sobre a elegir después de un partido ya no te saca de Diamond Dynasty.</strong> Si las cartas del sobre no estaban instaladas, el juego mostraba "NETWORK ERROR" y volvía al menú principal. Ahora el mensaje aparece en la misma página y te quedas ahí. El sobre nunca se perdía.</li>
+<li><strong>Los datos de textura dañados ya no detienen el juego.</strong> Así terminó el juego de un jugador de MLB The Show 24, y MLB The Show 23 tenía el mismo punto débil. Ahora se omite esa textura.</li>
+</ul>
+<h2>Probado</h2>
+<p>En dos PC, con una RTX 5070 y una RTX 5060 Ti, siempre con copias de las partidas:</p>
+<ul>
+<li>Guardar: una carrera, una partida de Franquicia, una campaña de March to October y los ajustes, todos anteriores, se reemplazaron y se volvieron a abrir. Una plantilla, controles deslizantes y una Postemporada se guardaron y se volvieron a abrir. Después no faltaba nada.</li>
+<li>El aviso: bloqueamos los ajustes a propósito. Apareció el cuadro, se cerró con una pulsación y la partida quedó intacta.</li>
+<li>La primera puerta de recompensa: 7,500 de Team Affinity ganados, pagados una sola vez y visibles en Diamond Dynasty. Para llegar rápido, nos saltamos los momentos clave con un archivo de prueba.</li>
+<li>El público en un estadio: todas las texturas siguen ahí, y al bate el juego va tan rápido como antes.</li>
+<li>Diamond Dynasty: abrimos sobres a elegir antes y después de un partido, un equipo nuevo compró y abrió un sobre, y un partido contra la computadora se terminó y pagó sus recompensas. Acortamos ese partido a una entrada.</li>
+<li>Un partido completo de nueve entradas, computadora contra computadora, con exactamente estos archivos: ningún cierre inesperado, y todas las demás partidas quedaron igual.</li>
+<li>El iniciador actualizó la versión estable 0.3.1 y la beta 0.3.2-beta.2 a estos archivos y conservó todas las partidas, el progreso de Diamond Dynasty, las imágenes de las cartas, los ajustes y un mod.</li>
+</ul>
+<p>Un guardado que se corta a la mitad, un disco lleno y las puertas pagadas después solo pudimos probarlos en nuestros propios programas de prueba.</p>
+<h2>Problemas conocidos</h2>
+<ul>
+<li><strong>March to October con una campaña de la versión estable y otra de una Beta:</strong> cada una sigue teniendo derecho al XP adicional solo con el ajuste de Jugar en línea con el que se empezó. No pudimos resolverlo de forma segura.</li>
+<li><strong>Las puertas de recompensa de March to October:</strong> vimos en el juego cómo paga la primera puerta, pero todavía no las siguientes. Es posible que la página del juego siga diciendo que las recompensas se pueden canjear al conectarse en línea. Aun así, se suman enseguida.</li>
+<li>Después de un partido de Diamond Dynasty, la barra de nivel de la página <strong>Rewards</strong> (recompensas) puede mostrar un nivel anterior o quedarse vacía. Aun así, recibes todo tu XP y tus recompensas. No es nuevo.</li>
+<li>En la lista de un sobre a elegir, todas las cartas dicen "x1", aunque no las tengas. Al abrir el sobre, el número es correcto.</li>
+<li>Una campaña que ya muestra el mensaje "can not be authenticated by this console" (esta consola no puede autenticarla) lo conserva.</li>
+<li>En casos raros, si otro programa tiene bloqueados los dos pequeños archivos de registro de March to October justo mientras se inicia el juego, el juego declara esa campaña sin derecho al XP adicional para siempre. No es nuevo. La partida en sí está bien.</li>
+<li>Si copias tus partidas guardadas de esta versión a una instalación con una Beta anterior, desactiva allí <strong>Jugar en línea</strong> antes de abrir una campaña de March to October.</li>
+<li>Antes de recuperar una copia de seguridad de tus partidas de una versión anterior, aparta la carpeta <strong>user</strong> completa y luego copia dentro la copia de seguridad.</li>
+<li>Probamos la nueva forma de guardar con partidas reales en el juego, pero no hemos cortado la corriente de un PC real en pleno guardado. Guarda una copia de las partidas que te importan.</li>
+<li>El aviso sobre un guardado fallido es nuevo. Si alguna vez aparece aunque tu partida esté bien, cuéntanoslo, por favor.</li>
+<li>Si otro programa bloquea durante más de un segundo, aproximadamente, cualquier archivo de la carpeta de una partida guardada, toda la partida cuenta como ilegible hasta el próximo inicio.</li>
+<li>Si March to October no puede escribir su partida, el juego pregunta <strong>Save Progress &amp; Exit</strong> o <strong>Delete Files</strong>. No elijas <strong>Delete Files</strong>. Cierra el otro programa y vuelve a elegir <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines no puede abrirse, por ejemplo sin la actualización 1.21 o con un mod que reemplaza los menús del juego, el motivo aparece bajo el título "NETWORK ERROR" del propio juego. No tiene nada que ver con tu red.</li>
+<li>Si la descarga de las imágenes de las cartas especiales se interrumpe, el iniciador muestra "Falló la conexión". Tus cartas siguen ahí. Pulsa <strong>Descargar cartas especiales</strong> más tarde para obtener las imágenes que faltan.</li>
+<li>Dos episodios de cada historia no tienen video propio. Se marcan como vistos en cuanto los abres.</li>
+<li>Todavía no hemos jugado un partido en línea entre dos PC con esta versión.</li>
+<li>El jugador que acepta el desafío ve un resumen en blanco después del partido si alguien abandona. El resultado se guarda correctamente.</li>
+<li>Los desafíos de Diamond Dynasty no tienen un botón <strong>Decline</strong> (rechazar). Pulsa <strong>Círculo</strong> para salir.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<p>En el iniciador, en el canal <strong>Beta</strong>, abre las actualizaciones del juego: <strong>MLB The Show 23 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.3.2-beta.3</strong> y <strong>Actualizar archivos del juego</strong>. La descarga ocupa unos 40 MB. Las partidas guardadas, el progreso de Diamond Dynasty, los ajustes y las cartas importadas se conservan.</p>
+<p>Para añadir la actualización 1.21, para Storylines y las imágenes originales de los Showdowns, vuelve a abrir <strong>Configurar</strong> en el iniciador y elige tu <strong>Actualización 1.21</strong>.</p>
+<p>Necesitas tu propia copia del juego. Este proyecto no está afiliado a Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo.</p>
