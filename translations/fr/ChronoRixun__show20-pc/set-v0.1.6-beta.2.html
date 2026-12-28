@@ -1,0 +1,70 @@
+<p>Deuxième <strong>bêta</strong> de la version 0.1.6 du moteur et du serveur local de <strong>MLB The Show 20</strong> dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a>. Veuillez d’abord mettre à jour le lanceur vers la version 1.9.16. Sur la page MLB The Show 20 du lanceur, choisissez <strong>Paramètres &gt; Mises à jour</strong> et réglez <strong>Canal de mise à jour</strong> sur <strong>Bêta</strong>. Choisissez ensuite <strong>Rechercher des mises à jour</strong>, <strong>Télécharger 0.1.6-beta.2</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. La version stable reste la 0.1.5. Vos sauvegardes et votre progression dans Diamond Dynasty restent en place.</p>
+<p><strong>Retour à la version précédente :</strong> <strong>Restaurer le moteur et le serveur précédents</strong> fonctionne uniquement jusqu’à votre premier clic sur Jouer avec cette bêta. Ensuite, le lanceur bloque cette option pour protéger votre progression. Dans les lanceurs antérieurs à la version 1.9.16-beta.8, le bouton <strong>Mettre à jour les fichiers du jeu</strong> reste affiché après cela. N’appuyez pas dessus : il réinstallerait la bêta.</p>
+<h2>Nouveautés depuis la version 0.1.6-beta.1</h2>
+<p><strong>Gants, battes et chaussures des joueurs</strong></p>
+<ul>
+<li>Les joueurs portaient le mauvais équipement : gants de frappeur gris-bleu, battes marron et chaussures marron, et receveurs en équipement gris uni. Ils portent désormais leurs vraies couleurs, par exemple les gants rouges, le poignet noir et les chaussures blanches d’un frappeur des Red Sox, et l’équipement noir et orange du receveur des Orioles. Ce problème existait jusqu’ici dans toutes les versions de Show 20. Les uniformes, les casques et les visages n’ont pas changé.</li>
+</ul>
+<p><strong>Sauvegardes et paramètres, quand un autre programme utilise un fichier</strong> (logiciel de sauvegarde, antivirus, outil de synchronisation)</p>
+<ul>
+<li><strong>Plus rien n’est perdu au démarrage :</strong> auparavant, votre temps de jeu et vos statistiques (présences au bâton, coups sûrs, manches lancées, etc.) pouvaient revenir à zéro, et des chansons que vous aviez retirées du juke-box pouvaient être réactivées, simplement parce qu’un tel programme consultait le fichier pendant le démarrage du jeu. Désormais, le jeu laisse tel quel un fichier qu’il ne peut pas lire jusqu’au prochain lancement, et le journal du jeu indique de quel fichier il s’agit.</li>
+<li><strong>Road to the Show :</strong> si votre sauvegarde de carrière ne peut pas être lue, le jeu affiche un message et revient au menu ; rien n’est écrit dans la sauvegarde.</li>
+<li><strong>Une sauvegarde occupée un instant :</strong> si un programme retient une sauvegarde pendant que le jeu la lit et la libère avant que le jeu ait terminé, la sauvegarde est lue en entier et reste utilisée.</li>
+<li><strong>Chargement avec plusieurs sauvegardes :</strong> Data Utility &gt; Load Data affiche désormais la liste de vos sauvegardes pour que vous choisissiez ; Cercle ne charge rien. Auparavant, le jeu en chargeait une de lui-même.</li>
+</ul>
+<p><strong>Également dans cette version, vérifié par nos tests mais pas encore observé dans le jeu</strong></p>
+<ul>
+<li>Une sauvegarde qui échoue est retentée pendant 10 secondes au maximum ; ensuite, le jeu reçoit sa propre réponse « not enough space » au lieu d’attendre indéfiniment. À la fermeture, le jeu attend jusqu’à 12 secondes la fin d’une sauvegarde encore en cours d’écriture.</li>
+<li>Diamond Dynasty : la copie de sauvegarde de votre progression reste à jour même quand d’autres parties du fichier changent.</li>
+<li>Importation de cartes : une importation ne se termine plus par « failed » quand un autre programme (le lanceur qui affiche la progression de l’importation, un antivirus) lit un de ses fichiers au mauvais moment. Auparavant, un nouvel appui sur le bouton la reprenait.</li>
+</ul>
+<h2>Non testé</h2>
+<ul>
+<li>Une liste de sauvegardes pleine : il restait de la place avec 12 sauvegardes d’effectif et avec 10 de Franchise, nous n’avons donc pas pu l’atteindre. Nous n’avons pas essayé de sauvegarder une Franchise à la main avec autant de sauvegardes ; si le jeu y affiche une liste, choisissez la sauvegarde à remplacer.</li>
+<li>Un match complet de neuf manches avec cette bêta. Cinq manches se sont déroulées sans problème.</li>
+<li>Un fichier retenu par un autre programme seulement un court instant pendant que vous jouez. Les fichiers retenus pendant toute la session et les fichiers retenus au démarrage ont été testés.</li>
+</ul>
+<h2>Problèmes connus</h2>
+<ul>
+<li>Si un autre programme bloque une copie de votre profil de jeu pendant toute une session, le temps de jeu de cette session n’est pas enregistré. S’il la libère pendant la session, c’est le temps de jeu de la session précédente qui peut être perdu à la place.</li>
+<li>Si le serveur local s’arrête et ne redémarre pas pendant que vous jouez, Diamond Dynasty affiche une erreur réseau jusqu’au redémarrage du jeu.</li>
+<li>Dans la version 1.00 sans les images de la mise à jour 1.08, tous les packs Headliners affichent la même image de disque, celle d’un ancien pack « Topps Standard ».</li>
+<li>Dans Conquest, Run It Back n’a ni couverture ni aperçu de la carte dans le menu de sélection. Les fichiers du jeu ne contiennent aucune image pour cette campagne.</li>
+<li>Pour neuf cartes de récompense dont l’édition 2020 manque dans les archives, le jeu utilise la carte du même joueur issue de vos fichiers de jeu. Ces cartes sont signalées comme des remplacements. Il s’agit de Patrick Corbin et Tyler Glasnow (avril), Hector Neris, Alex Wood et Carlos Correa (mai), Chipper Jones et Shane Victorino (3rd Inning), la carte Rookie d’Andre Dawson et Hanley Ramírez (2nd Inning).</li>
+<li>Les Moments Topps Now de septembre affichent « All Rewards Earned » dans le panneau des récompenses avant même que vous y jouiez. La récompense est le pack de la série qui permet de choisir trois cartes.</li>
+<li>La carte de Conquest n’a pas d’image de fond.</li>
+<li>Les nouveaux profils voient les tutoriels du jeu à la première ouverture de Conquest et de Showdown.</li>
+<li>Dans Showdown, Run It Back utilise l’image d’une autre campagne dans le menu de sélection.</li>
+<li>Dans Play vs CPU, le frappeur désigné ne passe pas au bâton. Le lanceur frappe en neuvième position. Ohtani passe au bâton quand il joue au champ extérieur.</li>
+<li>La composition d’équipe avant le match affiche les cartes de lanceurs sous le nom Random Pitcher, même pour un joueur two-way (lanceur et frappeur) placé sur le terrain.</li>
+<li>La mise à jour 1.08 sert uniquement pour les images. Le jeu fonctionne en version 1.00.</li>
+<li>Les Player Programs de Kaline, Hernandez et Dawson affichent une image générique (le jeu n’en a aucune pour eux). Sans les images de la mise à jour 1.08, c’est aussi le cas pour Granderson, Gibson et Posada.</li>
+</ul>
+<p>Aucun fichier du jeu n’est inclus. Merci de respecter les conditions d’utilisation d’Internet Archive et de showzone.gg. Code source : <code>server/</code> et <code>engine/</code> dans ce dépôt.</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.6-beta.2.zip</td>
+<td align="right">21,842,403</td>
+<td><code>807511a455044f20027a945fe6a654629796e7f532de6a1cf2c1ad8e7b221cb3</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.6-beta.2.zip</td>
+<td align="right">13,862,752</td>
+<td><code>cb6268c5823437a3ab41225f48ac476d901b8f721ea2c3e1effc7b05ade82eea</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (inchangé)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later, mêmes fichiers de bibliothèques que dans la version 0.1.5)</p>

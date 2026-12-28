@@ -1,0 +1,70 @@
+<p>A segunda versão <strong>beta</strong> da atualização 0.1.6 do motor e do servidor local do <strong>MLB The Show 20</strong> no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a>. Primeiro, atualize o launcher para a versão 1.9.16. Na página do MLB The Show 20 no launcher, escolha <strong>Settings &gt; Updates</strong> e mude <strong>Update channel</strong> para <strong>Beta</strong>. Depois, escolha <strong>Check for updates</strong>, <strong>Download 0.1.6-beta.2</strong> e <strong>Update engine and server</strong>. O conjunto estável continua na versão 0.1.5. Seus saves e seu progresso no Diamond Dynasty ficam onde estão.</p>
+<p><strong>Como voltar à versão anterior:</strong> <strong>Restore previous engine and server</strong> só funciona até você clicar em Play pela primeira vez nesta beta. Depois disso, o launcher bloqueia a opção para proteger seu progresso. Nas versões do launcher anteriores à 1.9.16-beta.8, o botão <strong>Update engine and server</strong> continua aparecendo depois disso. Não clique nele, pois isso instalaria a beta de novo.</p>
+<h2>Novidades desde a versão 0.1.6-beta.1</h2>
+<p><strong>Luvas, tacos e chuteiras dos jogadores</strong></p>
+<ul>
+<li>Os jogadores usavam equipamentos com as cores erradas. As luvas de rebatida eram azul-acinzentadas, os tacos e as chuteiras eram marrons e o equipamento dos catchers era todo cinza. Agora os jogadores usam as cores reais. Por exemplo, um rebatedor do Red Sox usa luvas vermelhas, munhequeira preta e chuteiras brancas, e o catcher do Orioles usa equipamento preto e laranja. Esse problema existia em todas as versões do Show 20 até agora. Os uniformes, os capacetes e os rostos continuam com a mesma aparência.</li>
+</ul>
+<p><strong>Saves e configurações quando outro programa bloqueia um arquivo</strong> (um programa de backup, um antivírus ou uma ferramenta de sincronização)</p>
+<ul>
+<li><strong>Você já não perde nada ao iniciar o jogo:</strong> antes, bastava um desses programas estar lendo o arquivo na hora de abrir o jogo para que seu tempo de jogo e suas estatísticas (vezes ao bastão, rebatidas, entradas arremessadas e assim por diante) pudessem voltar a zero. As músicas que você tinha tirado da jukebox também podiam voltar a tocar. Agora, se o jogo não conseguir ler um arquivo, ele deixa o arquivo como está até a próxima vez que você abrir o jogo. O log do jogo informa qual foi o arquivo.</li>
+<li><strong>Road to the Show:</strong> se o jogo não conseguir ler o save da sua carreira, ele mostra uma mensagem e volta ao menu. Nada é gravado no save.</li>
+<li><strong>Save bloqueado por alguns instantes:</strong> se outro programa bloquear um save enquanto o jogo estiver lendo o arquivo e liberar o save antes de a leitura terminar, o jogo lê o save inteiro e continua a usá-lo.</li>
+<li><strong>Como carregar um save quando você tem vários:</strong> Data Utility &gt; Load Data agora mostra a lista dos seus saves para você escolher. O botão Circle não carrega nenhum. Antes, o jogo carregava um deles sozinho.</li>
+</ul>
+<p><strong>Outras mudanças desta versão que confirmamos nos testes, mas ainda não vimos no jogo</strong></p>
+<ul>
+<li>Se a gravação de um save falhar, o jogo tenta de novo por até 10 segundos. Depois disso, recebe a própria resposta de “espaço insuficiente” em vez de esperar para sempre. Ao fechar, o jogo espera até 12 segundos pela conclusão de uma gravação em andamento.</li>
+<li>Diamond Dynasty: a cópia de segurança do seu progresso continua atualizada mesmo quando outras partes do arquivo mudam.</li>
+<li>Importação de cartas: a importação já não termina com a mensagem “failed” quando outro programa lê um dos arquivos da importação na hora errada. Pode ser o launcher mostrando o progresso da importação ou um antivírus. Antes, bastava apertar de novo para a importação continuar.</li>
+</ul>
+<h2>O que não foi testado</h2>
+<ul>
+<li>Uma lista de saves cheia. Ainda havia espaço com 12 saves de elenco e 10 de Franchise, então não conseguimos encher a lista. Não tentamos salvar uma Franchise manualmente com tantos saves. Se o jogo mostrar uma lista nessa hora, escolha o save que você quer substituir.</li>
+<li>Uma partida completa de nove entradas com esta beta. Jogamos cinco entradas sem problemas.</li>
+<li>Um arquivo bloqueado por outro programa por apenas alguns instantes enquanto você joga. Testamos arquivos bloqueados durante a sessão inteira e arquivos bloqueados na hora de iniciar o jogo.</li>
+</ul>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li>Se outro programa bloquear uma das cópias do seu perfil de jogo durante a sessão inteira, o tempo de jogo dessa sessão não fica salvo. Se o programa liberar a cópia durante a sessão, o que pode se perder é o tempo de jogo da sessão anterior.</li>
+<li>Se o servidor local parar e não voltar enquanto você joga, Diamond Dynasty mostra um erro de rede até você reiniciar o jogo.</li>
+<li>Na versão 1.00 sem as imagens da 1.08, todos os pacotes de Headliners exibem a mesma imagem de pacote presente no disco, de um pacote antigo “Topps Standard”.</li>
+<li>Run It Back de Conquest não tem capa nem prévia do mapa na tela de seleção. Os arquivos do jogo não têm imagens para essa campanha.</li>
+<li>Nove cartas de recompensa cuja edição de 2020 não está no acervo usam a carta do mesmo jogador dos seus arquivos do jogo, marcada como substituta. São Patrick Corbin e Tyler Glasnow (abril), Hector Neris, Alex Wood e Carlos Correa (maio), Chipper Jones e Shane Victorino (3rd Inning), a carta Rookie de Andre Dawson e Hanley Ramírez (2nd Inning).</li>
+<li>Os Moments de setembro de Topps Now mostram “All Rewards Earned” no painel de recompensas antes de você jogar. A recompensa é o pacote do conjunto em que você escolhe três cartas.</li>
+<li>O mapa de Conquest não tem imagem de fundo.</li>
+<li>Os perfis novos veem os tutoriais do jogo na primeira vez que abrem Conquest e Showdown.</li>
+<li>Run It Back de Showdown usa a imagem de outra campanha na tela de seleção.</li>
+<li>Em Play vs CPU, o rebatedor designado não rebate. O arremessador é o nono na ordem de rebatida. Ohtani rebate quando joga no campo externo.</li>
+<li>A escalação antes da partida mostra as cartas de arremessadores como Random Pitcher, inclusive a de um jogador de duas funções (arremessador e rebatedor) que está em campo.</li>
+<li>A atualização 1.08 só é usada para as imagens. O jogo roda na versão 1.00.</li>
+<li>Os Player Programs de Kaline, Hernandez e Dawson exibem uma imagem genérica (o jogo não tem imagens para eles). Sem as imagens da versão 1.08, o mesmo acontece com Granderson, Gibson e Posada.</li>
+</ul>
+<p>Nenhum arquivo do jogo está incluído. Respeite os termos do Internet Archive e do showzone.gg. Código-fonte: <code>server/</code> e <code>engine/</code> neste repositório.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.6-beta.2.zip</td>
+<td align="right">21,842,403</td>
+<td><code>807511a455044f20027a945fe6a654629796e7f532de6a1cf2c1ad8e7b221cb3</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.6-beta.2.zip</td>
+<td align="right">13,862,752</td>
+<td><code>cb6268c5823437a3ab41225f48ac476d901b8f721ea2c3e1effc7b05ade82eea</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later, os mesmos arquivos de biblioteca da versão 0.1.5)</p>
