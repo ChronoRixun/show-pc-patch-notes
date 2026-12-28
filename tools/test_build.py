@@ -208,6 +208,8 @@ class I18nTests(unittest.TestCase):
         self.assertEqual(tables["fr"].date("2026-12-01"), "1er décembre 2026")
         self.assertEqual(tables["ru"].date("2026-12-06"), "6 декабря 2026 г.")
         self.assertEqual(tables["ko"].date("2026-12-06"), "2026년 12월 6일")
+        self.assertEqual(tables["pt"].date("2026-12-06"), "6 de dezembro de 2026")
+        self.assertEqual(tables["pt"].date("2026-12-01"), "1º de dezembro de 2026")
 
     def test_short_dates_add_the_year_only_when_needed(self):
         tables = build.load_i18n(I18N, LANGS)
@@ -218,6 +220,8 @@ class I18nTests(unittest.TestCase):
         self.assertEqual(tables["ru"].short_date("2026-12-06", 2026), "6 дек.")
         self.assertEqual(tables["ko"].short_date("2026-12-06", 2026), "12월 6일")
         self.assertEqual(tables["ko"].short_date("2025-12-06", 2026), "2025년 12월 6일")
+        self.assertEqual(tables["pt"].short_date("2026-12-06", 2026), "6 de dez")
+        self.assertEqual(tables["pt"].short_date("2025-12-06", 2026), "6 de dez de 2025")
 
     def test_start_page_uses_launcher_labels(self):
         # Labels as the launcher's own UI shows them (show-pc-launcher i18n.js).
@@ -225,7 +229,8 @@ class I18nTests(unittest.TestCase):
         expected = {"es": ("Configurar", "Gestionar actualizaciones"),
                     "fr": ("Configurer", "Gérer les mises à jour"),
                     "ru": ("«Настроить»", "Управление обновлениями"),
-                    "ko": ("(Set up)", "Manage updates")}
+                    "ko": ("(Set up)", "Manage updates"),
+                    "pt": ("(Set up)", "Manage updates")}
         for lang, (setup, updates) in expected.items():
             self.assertIn(setup, tables[lang].raw("start_step2_body"), lang)
             self.assertIn(updates, tables[lang].raw("start_step4_body"), lang)
@@ -257,6 +262,12 @@ class I18nTests(unittest.TestCase):
             self.assertIn(faces, tables[lang].raw("online_step4_body"), lang)
         self.assertIn("Play online", tables["ko"].raw("online_step2_body"))
         self.assertIn("Save logs for support", tables["ko"].raw("online_step5_body"))
+        pt = tables["pt"]
+        for step, labels in ((2, ("Play online", "Online play", "Offline mode", "Play")),
+                             (3, ("Settings",)), (4, ("Mods → Import faces",)),
+                             (5, ("Support", "Save logs for support"))):
+            for label in labels:
+                self.assertIn(label, pt.raw(f"online_step{step}_body"))
 
 
 class ReleaseTranslationTests(unittest.TestCase):
@@ -285,10 +296,64 @@ class ReleaseTranslationTests(unittest.TestCase):
             self.assertEqual(text.count("Puede ir lento."), 2 if page == "show26.html" else 1)
             for unwanted in ("Show 26 change.", "unsafe()", 'class="lang-note"'):
                 self.assertNotIn(unwanted, card)
-            for lang in ("", "fr", "ru", "ko"):
+            for lang in ("", *LANGS[2:]):
                 other = (self.out / lang / page).read_text(encoding="utf-8")
                 self.assertIn("Show 26 change.", other)
                 self.assertNotIn("Cambio de Show 26.", other)
+
+    def test_french_preview_and_per_card_fallback(self):
+        self.assertEqual(run_build(self.out), 0)
+        spanish = (self.out / "es/show26.html").read_bytes()
+        directory = self.directory.parent.parent / "fr" / self.directory.name
+        directory.mkdir(parents=True)
+        (directory / self.translation.name).write_text(
+            "<h2>Fichiers</h2><p>Archive.</p><h2>Nouveautés</h2><p>Changement.</p>"
+            "<script>unsafe()</script><h2>Problèmes connus</h2><p>Retard.</p>", encoding="utf-8")
+        self.assertEqual(run_build(self.out), 0)
+        self.assertEqual((self.out / "es/show26.html").read_bytes(), spanish)
+        page = (self.out / "fr/show26.html").read_text(encoding="utf-8")
+        card = page.split('id="show26-0.1.2"', 1)[1].split("</article>", 1)[0]
+        preview, details = card.split("<details", 1)
+        self.assertIn('class="notes" lang="fr"', preview)
+        self.assertIn("Changement.", preview)
+        self.assertIn("Archive.", details)
+        self.assertIn('class="issues-body" lang="fr"', card)
+        self.assertNotIn("unsafe()", card)
+        self.assertNotIn('class="lang-note"', card)
+        self.assertEqual(page.count('class="lang-note"'), 1)
+        missing = page.split('id="show26-0.1.1"', 1)[1].split("</article>", 1)[0]
+        self.assertIn('class="lang-note"', missing)
+        self.assertIn('<div class="notes" lang="en"><p>Old beta.</p>', missing)
+
+    def test_portuguese_preview_and_known_issues(self):
+        directory = self.directory.parent.parent / "pt" / self.directory.name
+        directory.mkdir(parents=True)
+        for changes, issues in (("Novidades", "Problemas conhecidos"),
+                                ("Correções", "Limitações conhecidas")):
+            with self.subTest(changes=changes, issues=issues):
+                (directory / self.translation.name).write_text(
+                    f"<h2>Arquivos</h2><p>Pacote.</p><h2>{changes}</h2><p>Mudança.</p>"
+                    f"<h2>{issues}</h2><p>Atraso.</p>", encoding="utf-8")
+                self.assertEqual(run_build(self.out), 0)
+                page = (self.out / "pt/show26.html").read_text(encoding="utf-8")
+                card = page.split('id="show26-0.1.2"', 1)[1].split("</article>", 1)[0]
+                preview, details = card.split("<details", 1)
+                self.assertIn("Mudança.", preview)
+                self.assertIn("Pacote.", details)
+                self.assertIn('class="issues-body" lang="pt"', card)
+                self.assertEqual(page.count("Atraso."), 2)
+                self.assertNotIn('class="lang-note"', card)
+                self.assertEqual(page.count('class="lang-note"'), 1)
+
+    def test_korean_known_issues(self):
+        directory = self.directory.parent.parent / "ko" / self.directory.name
+        directory.mkdir(parents=True)
+        (directory / self.translation.name).write_text(
+            "<h2>수정 사항</h2><p>수정.</p><h2>알려진 제한 사항</h2><p>지연.</p>", encoding="utf-8")
+        self.assertEqual(run_build(self.out), 0)
+        page = (self.out / "ko/show26.html").read_text(encoding="utf-8")
+        self.assertEqual(page.count('class="issues-body" lang="ko"'), 2)
+        self.assertEqual(page.count("지연."), 2)
 
     def test_spanish_fallback_only_on_missing_card(self):
         self.assertEqual(run_build(self.out), 0)
@@ -309,6 +374,15 @@ class ReleaseTranslationTests(unittest.TestCase):
         self.assertIn("ChronoRixun/show26-pc v0.1.1", output.getvalue())
         self.assertIn("ChronoRixun/show23-pc-launcher v0.2.0", output.getvalue())
         self.assertNotIn("ChronoRixun/show26-pc v0.1.2", output.getvalue())
+
+        self.assertRegex(output.getvalue(), r"\d+ missing Spanish translations\n$")
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            self.assertEqual(build.main(["--check-translations", "--language", "fr",
+                                         "--cache", str(FIXTURE_CACHE),
+                                         "--translations", str(self.root / "translations")]), 0)
+        self.assertIn("ChronoRixun/show26-pc v0.1.2", output.getvalue())
+        self.assertRegex(output.getvalue(), r"\d+ missing fr translations\n$")
 
     def test_hash_tables_are_identical(self):
         # Every table row with a SHA-256 has to be there, in the same order, with the same hash and the same numbers (version, size).
@@ -418,10 +492,14 @@ class OfflineBuildTests(unittest.TestCase):
         return (self.out / prefix / name).read_text(encoding="utf-8")
 
     def test_every_page_in_every_language(self):
+        self.assertEqual(LANGS, ["en", "es", "fr", "ru", "ko", "pt"])
+        self.assertEqual(self.tables["pt"].raw("html_lang"), "pt-BR")
+        self.assertEqual(self.tables["pt"].raw("og_locale"), "pt_BR")
         for lang in LANGS:
             for name in PAGES:
                 text = self.page(lang, name)
-                self.assertIn(f'<html lang="{lang}"', text)
+                self.assertIn(f'<html lang="{self.tables[lang].raw("html_lang")}"', text)
+                self.assertIn('data-langs="en es fr ru ko pt"', text)
                 self.assertIn(f'<meta property="og:locale" content="{self.tables[lang].raw("og_locale")}">', text)
         for name in ("style.css", "site.js"):
             self.assertTrue((self.out / name).exists())
@@ -430,20 +508,22 @@ class OfflineBuildTests(unittest.TestCase):
 
     def test_hreflang_links_complete(self):
         site = json.loads(CONFIG.read_text(encoding="utf-8"))["SITE_URL"]
+        locales = [self.tables[lang].raw("html_lang") for lang in LANGS]
         for lang in LANGS:
             for name in PAGES:
                 text = self.page(lang, name)
                 links = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', text))
-                self.assertEqual(sorted(links), sorted(LANGS + ["x-default"]), f"{lang}/{name}")
+                self.assertEqual(sorted(links), sorted(locales + ["x-default"]), f"{lang}/{name}")
                 tail = "" if name == "index.html" else name
                 for other in LANGS:
                     want = site + ("" if other == LANGS[0] else f"{other}/") + tail
-                    self.assertEqual(links[other], want)
-                self.assertEqual(links["x-default"], links[LANGS[0]])
+                    self.assertEqual(links[self.tables[other].raw("html_lang")], want)
+                self.assertEqual(links["x-default"], links[locales[0]])
                 # The visible selector links to the same page in each language.
-                sel = re.findall(r'<a href="([^"]+)" hreflang="(\w+)" lang="\w+" data-lang="\w+"', text)
-                self.assertEqual([h for _, h in sel], LANGS)
-                for href, other in sel:
+                sel = re.findall(r'<a href="([^"]+)" hreflang="([^"]+)" lang="\2" data-lang="(\w+)"', text)
+                self.assertEqual([h for _, h, _ in sel], locales)
+                self.assertEqual([code for _, _, code in sel], LANGS)
+                for href, _, other in sel:
                     target = (self.out / ("" if lang == LANGS[0] else lang) / href).resolve()
                     expected = (self.out / ("" if other == LANGS[0] else other) / name).resolve()
                     self.assertEqual(target, expected)
@@ -464,14 +544,13 @@ class OfflineBuildTests(unittest.TestCase):
                 self.assertIsNone(re.search(r"\{[a-z_]+\}", re.sub(r'data-status="[^"]*"', "", text)),
                                   f"unfilled placeholder in {lang}/{name}")
 
-    def test_translation_in_progress_once_per_page(self):
+    def test_notice_per_untranslated_card(self):
         for name in PAGES:
             self.assertNotIn('class="lang-note"', self.page("en", name))
-            for lang, phrase in (("fr", "traduction est en cours"), ("ru", "Работаем над переводом"),
-                                 ("ko", "번역을 진행 중입니다")):
+            for lang in LANGS[1:]:
                 text = self.page(lang, name)
-                self.assertEqual(text.count(self.tables[lang]("notes_in_english")), 1)
-                self.assertIn(phrase, text)
+                self.assertEqual(text.count(self.tables[lang]("notes_in_english")), text.count("<article"))
+                self.assertNotIn('class="lang-note"', re.sub(r"<article.*?</article>", "", text, flags=re.S))
 
     def test_unsafe_content_never_reaches_pages(self):
         for path in self.out.rglob("*.html"):

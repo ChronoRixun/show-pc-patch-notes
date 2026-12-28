@@ -90,8 +90,8 @@ add a colour for it to `design/tokens.css` and the `[data-game]` rules in
 
 ## Pages and languages
 
-Every page exists in English (the site root) and in `es/`, `fr/`, `ru/` and
-`ko/`:
+Every page exists in English (the site root) and in `es/`, `fr/`, `ru/`, `ko/`
+and `pt/` (Brazilian Portuguese):
 
 - `index.html`: all releases, newest first, grouped by month, with a filter bar.
   The game chips are links to the game pages, so they work without JavaScript.
@@ -103,32 +103,43 @@ Every page exists in English (the site root) and in `es/`, `fr/`, `ru/` and
 
 Site labels live in `i18n/<lang>.json`. `en.json` is the source, and every
 language file must have exactly the same keys and placeholders; the build stops
-on a missing key. Spanish pages use translated release notes when available.
-Each untranslated release shows a short notice and the English notes. French,
-Russian and Korean pages show the English notes with one translation notice per page.
+on a missing key. Each language after the first uses translated release notes
+when available. Each untranslated release shows a short notice and the English
+notes on its card.
 
 The language list in the header is a set of plain links to the same page in
 each language. `site.js` remembers a manual choice. On the very first visit to
 the English home page only, it picks a language from the browser settings, and
-never redirects again after that.
+never redirects again after that. Browser preferences such as `pt`, `pt-BR`
+and `pt-PT` all select `pt/`.
 
 ## Adding a translation
 
 1. With a populated cache, run `py -3.11 tools/build.py --check-translations`.
-   It lists missing Spanish translations by repository and tag, including the
-   archive, without fetching releases or writing the site.
+   It lists missing translations by repository and tag, including the archive,
+   without fetching releases or writing the site. The default is Spanish.
+   Pass `--language fr`, `--language ru`, `--language ko` or `--language pt` to check another language.
 2. Copy the release's decoded `body_html` from `cache/<owner>__<repo>.json`
-   into `translations/es/<owner>__<repo>/<tag>.html`, for example
+   into `translations/<lang>/<owner>__<repo>/<tag>.html`, for example
    `translations/es/ChronoRixun__show24-pc/set-v0.1.5.html`.
    Save the HTML fragment as UTF-8 with LF line endings. The build applies the
    same HTML cleanup as for English.
-3. Translate the prose and headings. Use `Novedades`, `Correcciones`,
-   `Problemas conocidos` or `Limitaciones conocidas` for the corresponding
-   sections. Keep the markup, links, code, filenames, versions and SHA-256
-   tables intact. Use the launcher's Spanish labels and keep game, mode and
-   overlay names in English.
+3. Translate the prose and headings. Use these headings for previews and known issues.
+
+   | Language | Changes | Known issues |
+   | --- | --- | --- |
+   | es | Novedades, Correcciones | Problemas conocidos, Limitaciones conocidas |
+   | fr | Nouveautés, Corrections | Problèmes connus, Limites connues |
+   | ru | Что нового, Исправления | Известные проблемы, Известные ограничения |
+   | ko | 새로운 기능, 수정 사항 | 알려진 문제, 알려진 제한 사항 |
+   | pt | Novidades, Correções | Problemas conhecidos, Limitações conhecidas |
+
+   Keep the markup, links, code, filenames, versions and SHA-256 tables intact.
+   Use the launcher's labels in the target language and keep game, mode and
+   overlay names in English. For Portuguese, use the English launcher labels
+   with a short explanation in Portuguese where helpful.
 4. Run the check again and build with `py -3.11 tools/build.py --offline`.
-   Review the card and known issues on the Spanish game page. To try another
+   Review the card and known issues on the translated game page. To try another
    translation folder, pass `--translations DIR` to either command.
 
 ## Design assets

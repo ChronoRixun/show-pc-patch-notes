@@ -1,0 +1,56 @@
+<p>O motor do <strong>MLB The Show 22</strong> (PS4, CUSA29733, versão 1.00) no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.14 e posteriores). O próprio launcher baixa esta versão.</p>
+<p><strong>Novidades da versão 0.1.2</strong></p>
+<ul>
+<li><strong>Correção de uma falha que fazia a placa de vídeo parar de responder durante o carregamento de uma partida.</strong> Encontramos e corrigimos um erro que podia fazer a placa de vídeo parar de responder durante o carregamento de uma partida em placas como as da série RTX 50. Essas placas armazenam um tipo de imagem de profundidade em um formato mais largo. O motor copiava a imagem para um espaço dimensionado para o formato mais estreito. Vimos isso uma vez nos nossos testes, enquanto uma partida à noite carregava em uma RTX 5070.</li>
+</ul>
+<p>Nada mais muda. Suas configurações e seus arquivos salvos continuam como estão. Ainda é uma demonstração técnica offline. Você pode jogar partidas de Exhibition com um controle ou assistir a CPU vs CPU. Diamond Dynasty está em desenvolvimento e não faz parte desta versão.</p>
+<p>Testamos no Windows 11 com uma RTX 5060 Ti. Foram quatro partidas de uma entrada em CPU vs CPU, alternando entre 0.1.2 e 0.1.1 no mesmo PC, e uma partida de três entradas de cerca de 33 minutos na 0.1.2, sem travar. A taxa de quadros é a mesma da versão 0.1.1.</p>
+<p><strong>Problemas conhecidos</strong></p>
+<ul>
+<li>Em casos raros, o jogo pode travar na imagem de carregamento inicial. Feche e abra o jogo de novo.</li>
+<li>Se outro programa estiver bloqueando seus jogadores salvos enquanto o jogo inicia, o jogo pode substituí-los por novos jogadores padrão sem avisar. A correção vem na próxima versão. Até lá, vale a pena guardar uma cópia dos seus arquivos salvos.</li>
+<li>O menu principal abre com a mensagem “NETWORK ERROR: The Online features of MLB The Show are disabled”. Pressione OK. Esta versão só funciona offline.</li>
+<li>Na primeira execução, o jogo compila os shaders, então os primeiros carregamentos demoram mais.</li>
+<li>Até agora, só testamos as placas NVIDIA RTX 5070 e RTX 5060 Ti.</li>
+</ul>
+<p>Nenhum arquivo do jogo está incluído. Você precisa da sua própria cópia do jogo (CUSA29733, versão base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.2.zip</td>
+<td align="right">22,449,300</td>
+<td><code>1a836c92e60f8ca9cc8e2fc38889304c4b569587c5d29956271ea6e95fce35dd</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>a3e4ea102e301d487af6b75e22a29571f804a85bf2ed14d2611135083561f281</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>09f355220010f86d4f08ffa5c045cdb39a57e26d080b2c0deef347921385d844</code></td>
+</tr>
+</tbody>
+</table>
+<p>Os componentes do servidor e do perfil são os mesmos arquivos da versão 0.1.0. bb-probe.exe dentro do pacote do motor: 17,746,432 bytes, SHA-256 <code>b929d1d8d38882e0850ac5b44dc28273bf19d5b653661abe98f7a57652a17d16</code>.</p>
+<p>Código-fonte: <code>engine/</code> neste repositório contém as alterações do motor como patches sobre a tag <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe é a versão compilada do motor sem as informações de depuração (llvm-strip --strip-debug) da tag <code>set-v0.1.2</code> deste repositório. Os outros arquivos estão como foram compilados.</p>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+As demais bibliotecas incluídas usam licenças permissivas. Os textos das licenças estão em <code>licenses/</code> dentro do pacote do motor.</p>

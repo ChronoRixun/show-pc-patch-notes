@@ -1,0 +1,61 @@
+<p><strong>Esta é uma versão beta.</strong> Ela protege melhor seus arquivos salvos. Se preferir esperar, continue na versão 0.1.2 do canal Stable. Seus arquivos salvos funcionam nela como antes.</p>
+<p><strong>Novidades</strong></p>
+<ul>
+<li><strong>Seus arquivos salvos estão mais seguros.</strong> Se outro programa (uma ferramenta de backup ou sincronização, um antivírus) bloquear um dos seus arquivos salvos enquanto o jogo inicia, o jogo já não o substitui por novos dados padrão. Esse arquivo simplesmente fica fechado até você abrir o jogo de novo. Aí ele volta a ser usado normalmente. Antes, isso causava perda de dados. Jogadores salvos podiam ser substituídos por novos jogadores padrão.</li>
+<li><strong>As configurações e a playlist do jukebox</strong> também ficam mais protegidas da mesma forma.</li>
+<li><strong>Lista dos seus arquivos salvos.</strong> Se você tiver vários arquivos salvos do mesmo tipo (por exemplo, elencos), ao carregar aparece uma lista para você escolher um. Com Circle, você não carrega nada. Quando todos os espaços de um tipo estão ocupados, a lista pergunta qual arquivo substituir e pede confirmação antes de substituir. Antes, o jogo escolhia por você.</li>
+<li><strong>Ao fechar o jogo durante a gravação</strong> (pelo X da janela, Alt+F4 ou pelo launcher), agora o jogo espera até 12 segundos para terminar de salvar. É uma precaução. Nos nossos testes, fechar o jogo nunca causou perda de arquivos salvos.</li>
+<li>Se um dos arquivos de gráficos já preparados estiver corrompido, o jogo já não precisa preparar todos de novo.</li>
+</ul>
+<p><strong>Problemas conhecidos</strong></p>
+<ul>
+<li>Um arquivo salvo ou de configurações que outro programa mantém bloqueado fica fechado até a próxima vez que você abrir o jogo. As alterações que você fizer nele nesse intervalo não são mantidas e o jogo não avisa.</li>
+<li>Se o jogo não conseguir ler March to October ao iniciar e você escolher Start New, ele cria uma nova campanha ao lado da antiga e passa a abrir a nova. A campanha antiga continua lá.</li>
+<li>Em casos raros, o jogo pode travar na imagem de carregamento inicial. Feche e abra o jogo de novo.</li>
+<li>O menu principal abre com a mensagem “NETWORK ERROR: The Online features of MLB The Show are disabled”. Pressione OK. Esta versão só funciona offline.</li>
+<li>Na primeira execução, o jogo compila os shaders, então os primeiros carregamentos demoram mais.</li>
+</ul>
+<p><strong>Testes:</strong> atualizamos da versão 0.1.2 com os launchers 1.9.15 e 1.9.16-beta.7. Todos os arquivos salvos e configurações foram mantidos. Voltar à versão 0.1.2 depois de jogar também funciona. Testamos em uma NVIDIA GeForce RTX 5070.</p>
+<p><strong>Ainda não testamos:</strong> carreiras de Franchise e Road to the Show com um arquivo salvo bloqueado, fechar o jogo enquanto ele salva no meio de uma partida, o Windows desligar enquanto o jogo salva e uma partida completa de nove entradas nesta versão.</p>
+<p><strong>Como voltar ao canal Stable:</strong> abra <strong>MLB The Show 22 &gt; Settings &gt; Updates</strong> (no launcher 1.9.15, use a opção do próprio launcher <strong>Settings &gt; Updates</strong>). Mude MLB The Show 22 para <strong>Stable</strong>, depois escolha <strong>Restore previous engine and server</strong>. Isso restaura a versão que você tinha antes da beta. O launcher ainda mostra <strong>Update engine and server</strong> depois disso. Não clique nessa opção, pois ela instalaria a versão beta de novo. Seus arquivos salvos funcionam com a 0.1.2 como antes. Se você configurou o jogo com a versão beta, não há versão anterior para restaurar.</p>
+<p>Nenhum arquivo do jogo está incluído. Você precisa da sua própria cópia do jogo (CUSA29733, versão base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.3-beta.1.zip</td>
+<td align="right">22,466,842</td>
+<td><code>a6dff0cdc7f015f0494e657c2e84ab625051fcb834059fd6195906ae53194790</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">828</td>
+<td><code>0395992b9ce45a8cdbabc91601550e3a08d80f7bd91325d30fb243efca8afe13</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">355</td>
+<td><code>5c0d2b6b1c6bea6e98a36e4474230294fa7be6c19ad4e7f3353c2b71b048abba</code></td>
+</tr>
+</tbody>
+</table>
+<p>Os componentes do servidor e do perfil são os mesmos arquivos da versão 0.1.0. bb-probe.exe dentro do pacote do motor: 17,781,760 bytes, SHA-256 <code>c314ce246831c6091a6b2bdec4c8d0fc4a1c008686989884dc60441628ed8a5f</code>.</p>
+<p>Código-fonte: <code>engine/</code> neste repositório contém as alterações do motor como patches sobre a tag <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe é a versão compilada do motor sem as informações de depuração (llvm-strip --strip-debug) da tag <code>set-v0.1.3-beta.1</code> deste repositório. Os outros arquivos estão como foram compilados.</p>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+As demais bibliotecas incluídas usam licenças permissivas. Os textos das licenças estão em <code>licenses/</code> dentro do pacote do motor.</p>

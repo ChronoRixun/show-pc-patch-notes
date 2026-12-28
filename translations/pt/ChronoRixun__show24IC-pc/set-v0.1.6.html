@@ -1,0 +1,58 @@
+<p><strong>International Classic 0.1.6</strong> trata das pessoas. Nossos jogadores finalmente têm cabelo, muitos têm um tom de pele melhor e cada país agora tem seu técnico e seus auxiliares reais.</p>
+<h3>O que mudou</h3>
+<ul>
+<li><strong>Cabelo.</strong> A maioria dos nossos jogadores era careca e tinha sobrancelhas vermelhas. Usamos rostos genéricos, e o cabelo fazia parte dos rostos escaneados que eles substituem. Agora todos os 416 jogadores têm cabelo e sobrancelhas escuras ou da mesma cor do cabelo. Alguns têm barba. Os estilos e as cores vêm dos jogadores fictícios do próprio jogo. O cabelo de cada jogador é o mesmo toda vez que você inicia o jogo.</li>
+<li><strong>Tons de pele.</strong> Nossos jogadores herdavam o tom de pele do jogador da MLB que substituíam. Por isso, muitos pareciam estranhos e alguns ficavam muito pálidos. Para 154 jogadores cuja cabeça real foi escaneada pelo Show 24, a edição agora usa o tom dos seus próprios arquivos do jogo (só o tom, sem o rosto). Para outros 15, escaneados em um Show anterior, a edição inclui uma lista curta de valores de tom de pele. Os outros 247 recebem o tom padrão do jogo. Não fazemos suposições com base em nomes, países ou fotos.</li>
+<li><strong>Técnicos e auxiliares.</strong> Até agora, os técnicos dos clubes da MLB ainda estavam no dugout. Cada país agora tem seu próprio técnico e quatro auxiliares do elenco de 2023. São 80 pessoas com seus nomes reais. Os rostos e cabelos são fictícios, como os dos nossos jogadores. Demos a quatro deles um número livre porque o número original não constava na lista ou um dos nossos jogadores já o usa.</li>
+<li><strong>Números.</strong> Os técnicos e auxiliares mantêm seus próprios números. Antes, o jogo pulava os números aposentados por algum clube da MLB, até para nossos países. No montinho, os técnicos costumam usar um agasalho, então nem sempre você vai ver o número.</li>
+<li><strong>Para quem cria mods.</strong> Agora o motor lê os códigos de três letras dos times no elenco do seu pacote. Um pacote com times próprios já não deixa uma carta de jogador presa na tela.</li>
+</ul>
+<p>Os times, uniformes, atributos e escalações são os mesmos da versão 0.1.5.</p>
+<h3>Como testamos</h3>
+<p>Jogamos uma partida diurna completa de nove entradas nesta versão em um notebook com uma NVIDIA RTX 5050, Colômbia na casa da Coreia, e filmamos a partida. A média foi de 43 FPS, mais ou menos igual à versão 0.1.5, e o jogo não travou. Conferimos as 70 apresentações dos rebatedores e não vimos triângulos em nenhum jogador nem jogadores escurecidos. As duas cartas de jogador sumiram em poucos segundos.</p>
+<p>Em quatro partidas curtas com uma versão de teste, os novos auxiliares foram ao montinho com as roupas do time certo. O jogo não carregou nenhum dos rostos reais escaneados que alguns deles têm no jogo. Os técnicos usaram agasalhos todas as vezes, então ainda não vimos o nome e o número de um deles na camisa. Não testamos esta versão à noite nem com uma placa AMD. Se algo parecer errado, envie uma captura de tela e seus logs para a gente.</p>
+<h3>Como atualizar</h3>
+<p>Na página de <strong>International Classic</strong> no launcher, escolha <strong>Check for updates</strong>. Depois, clique em <strong>Play</strong> e escolha <strong>Update and play</strong>. Na primeira inicialização, o jogo reconstrói os arquivos da edição, então demora um pouco mais. Seus arquivos salvos continuam como estão. Para usar uma pasta do Show 24 com mods, você precisa do <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 ou posterior. Nenhum arquivo do jogo está incluído.</p>
+<h3>Limitações conhecidas</h3>
+<p>Esta demonstração não oficial é para Exhibition offline. Feche o erro de rede esperado na tela de título com <strong>OK</strong>. Outros modos ainda podem aparecer nos menus. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty e jogo online continuam desativados.</p>
+<p>Outras alterações na sua pasta do Show 24, como rostos, estádios ou sons, ainda aparecem no International Classic. Se faltarem arquivos originais, o painel <strong>Original files</strong> do launcher mostra o que fazer. Com um launcher anterior à versão 1.9.15-beta.7, um arquivo de menu alterado impede o jogo de abrir e aparece uma mensagem de erro genérica sem indicar o arquivo.</p>
+<p>As placas dos estádios e a narração ainda podem usar nomes da MLB. Alguns equipamentos mantêm as cores dos clubes e os números na parte de trás dos capacetes podem ser difíceis de ler. Jogadores com o tom de pele padrão podem parecer diferentes da pessoa real, e você não pode mudar o tom dentro da edição. Retratos genéricos podem se repetir. Jogadores que atuam como arremessadores e rebatedores só arremessam. Configurações como a duração das entradas podem voltar ao padrão ao reiniciar.</p>
+<h3>Arquivos e código-fonte</h3>
+<p>O <a href="https://github.com/ChronoRixun/show24IC-pc/tree/9df1fdf5d02225c27e4caf608b25eb32680a4721">código-fonte da edição</a> inclui as alterações no <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">motor base</a>. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">Código-fonte do servidor</a>. <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">Código-fonte de terceiros e informações de compilação</a> estão disponíveis separadamente.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Bytes</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>fc96da54cf3cae3126daecc4750e739de10a9f20e823b8bc0ce74d39cdb5c84d</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>e639d55767310c6a0e627232a4f93863ef23bc6ddd65eb0c1e27094517399ded</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.6.zip</td>
+<td align="right">21,885,026</td>
+<td><code>4abb21dc48964aaa2a5832c9d548a78e6bf61814a4d1b91ed83361096c8362f2</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.6.zip</td>
+<td align="right">14,022,641</td>
+<td><code>dd31da988d53d92f0eaaf38764e935f361b5d368093a3caaefe81abaccfc4bb8</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>O executável do motor no pacote tem 17,667,584 bytes. O SHA-256 dele é <code>4f400cdff778ca09093633fca17c2d4c3d4d19ad291f9b9ba7d9ef796840bdb1</code>.</p>

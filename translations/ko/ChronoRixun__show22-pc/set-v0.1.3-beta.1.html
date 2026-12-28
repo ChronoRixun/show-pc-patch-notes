@@ -1,0 +1,61 @@
+<p><strong>베타 버전입니다.</strong> 저장 데이터를 더 안전하게 보호합니다. 기다리고 싶다면 Stable 0.1.2를 계속 사용하세요. 저장 데이터는 전과 같이 작동합니다.</p>
+<p><strong>변경 사항</strong></p>
+<ul>
+<li><strong>저장 데이터 보호 강화.</strong> 게임 시작 시 다른 프로그램(백업 또는 동기화 도구, 백신)이 저장 데이터 하나를 사용 중이어도 게임이 새 기본 데이터로 교체하지 않습니다. 해당 데이터는 게임을 다시 시작할 때까지 열리지 않으며 다음 실행부터 정상적으로 사용됩니다. 이전에는 저장한 선수가 새 기본 선수로 교체되어 실제로 데이터가 손실될 수 있었습니다.</li>
+<li><strong>설정과 주크박스 재생 목록</strong>도 같은 방식으로 더 안전하게 보호합니다.</li>
+<li><strong>저장 데이터 목록.</strong> 불러올 때 같은 종류의 저장 데이터(예를 들어 로스터)가 여러 개 있으면 목록에서 선택할 수 있습니다. Circle을 누르면 아무것도 불러오지 않습니다. 해당 종류의 저장 슬롯이 모두 차면 목록에서 교체할 데이터를 묻고 교체 전에 한 번 더 확인합니다. 이전에는 게임이 임의로 선택했습니다.</li>
+<li><strong>저장 중 게임을 종료할 때</strong> (창의 X, Alt+F4 또는 런처) 이제 저장이 끝날 때까지 최대 12초 기다립니다. 예방 차원의 조치입니다. 테스트에서는 종료로 인해 저장 데이터가 사라진 적이 없습니다.</li>
+<li>미리 준비한 그래픽 파일 하나가 손상되어도 게임이 모든 파일을 다시 준비할 필요가 없습니다.</li>
+</ul>
+<p><strong>알려진 문제</strong></p>
+<ul>
+<li>다른 프로그램이 계속 잠그고 있는 저장 데이터나 설정 파일은 다음 실행까지 열리지 않습니다. 그동안 변경한 내용은 저장되지 않으며 게임에서 알려 주지 않습니다.</li>
+<li>시작 시 March to October를 읽지 못한 상태에서 Start New를 선택하면 기존 캠페인과 별도로 새 캠페인을 만들고 이후에는 새 캠페인을 엽니다. 기존 캠페인은 그대로 남아 있습니다.</li>
+<li>드물게 시작 시 로딩 화면에서 게임이 멈출 수 있습니다. 종료하고 다시 시작하세요.</li>
+<li>메인 메뉴를 열면 "NETWORK ERROR: The Online features of MLB The Show are disabled"가 표시됩니다. OK를 누르세요. 이 버전은 오프라인 전용입니다.</li>
+<li>첫 실행 시 셰이더를 컴파일하므로 처음 몇 번은 로딩이 더 오래 걸립니다.</li>
+</ul>
+<p><strong>테스트 결과:</strong> 런처 1.9.15와 1.9.16-beta.7로 0.1.2에서 업데이트했으며 모든 저장 데이터와 설정이 유지되었습니다. 플레이한 뒤 0.1.2로 돌아가는 것도 가능합니다. NVIDIA GeForce RTX 5070에서 테스트했습니다.</p>
+<p><strong>아직 테스트하지 않은 항목:</strong> 저장 데이터가 잠긴 상태에서 Franchise와 Road to the Show 커리어 진행, 경기 도중 저장할 때 게임 종료, 게임 저장 중 Windows 종료, 이 버전에서 아홉 이닝 전체 경기 진행.</p>
+<p><strong>Stable로 돌아가기:</strong> <strong>MLB The Show 22 &gt; Settings &gt; Updates</strong>를 여세요(런처 1.9.15에서는 런처 자체의 <strong>Settings &gt; Updates</strong>). MLB The Show 22를 <strong>Stable</strong>로 설정한 뒤 <strong>Restore previous engine and server</strong>를 선택하세요. 베타 이전에 사용하던 버전으로 돌아갑니다. 이후에도 런처에 <strong>Update engine and server</strong>가 표시됩니다. 누르면 베타가 다시 설치되므로 누르지 마세요. 저장 데이터는 0.1.2에서도 전과 같이 작동합니다. 베타로 게임을 처음 설정했다면 돌아갈 이전 버전이 없습니다.</p>
+<p>게임 파일은 포함되지 않습니다. 직접 보유한 게임(CUSA29733, 기본 버전 1.00)이 필요합니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.3-beta.1.zip</td>
+<td align="right">22,466,842</td>
+<td><code>a6dff0cdc7f015f0494e657c2e84ab625051fcb834059fd6195906ae53194790</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">828</td>
+<td><code>0395992b9ce45a8cdbabc91601550e3a08d80f7bd91325d30fb243efca8afe13</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">355</td>
+<td><code>5c0d2b6b1c6bea6e98a36e4474230294fa7be6c19ad4e7f3353c2b71b048abba</code></td>
+</tr>
+</tbody>
+</table>
+<p>서버와 프로필 구성 요소는 0.1.0과 같은 파일입니다. 엔진 패키지의 bb-probe.exe는 17,781,760바이트이며 SHA-256은 <code>c314ce246831c6091a6b2bdec4c8d0fc4a1c008686989884dc60441628ed8a5f</code>입니다.</p>
+<p>소스는 이 저장소의 <code>engine/</code>에 있습니다. <code>show23-0.2.0</code> 태그(<a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>)에 적용하는 패치 형태로 엔진 변경 사항을 담았습니다. bb-probe.exe는 이 저장소의 <code>set-v0.1.3-beta.1</code> 태그에서 빌드한 엔진에서 디버그 정보를 제거한 버전입니다(llvm-strip --strip-debug). 다른 파일은 빌드 결과 그대로입니다.</p>
+<p><strong>외부 소스:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+함께 제공되는 다른 라이브러리에는 허용 범위가 넓은 라이선스가 적용됩니다. 라이선스 전문은 엔진 패키지의 <code>licenses/</code>에 있습니다.</p>

@@ -1,0 +1,96 @@
+<p><strong>Atualização beta do MLB The Show 24.</strong> Exige o Show PC Launcher <strong>1.8.0</strong> ou posterior e sua própria cópia do <strong>jogo base 1.00</strong>.</p>
+<p>Esta é a próxima versão beta depois da 0.1.8-beta.10. A nova versão 0.1.8 do canal Stable tem as mesmas correções do jogo que a beta.10, mas sem jogo online. Se você joga online, continue no canal <strong>Beta</strong>.</p>
+<h2>Novidades</h2>
+<p><strong>Travamentos breves antes de um arremesso: uma correção que você pode ativar</strong></p>
+<ul>
+<li>O jogo atualiza a iluminação do estádio várias vezes conforme o sol se move. Quando um novo rebatedor vai ao bastão, o jogo termina todo o trabalho de uma vez, logo antes do arremesso. É aquele travamento breve que você talvez conheça. Com a correção, o trabalho é distribuído por vários quadros.</li>
+<li>A correção vem desativada. Para experimentar, abra o menu dentro do jogo (<strong>Insert</strong> ou pressione os dois analógicos), vá até <strong>Testing</strong> e marque <strong>Fix the short freeze before a pitch (restart needed)</strong>. Depois, reinicie o jogo.</li>
+<li>Medimos o seguinte em partidas curtas em um notebook com uma RTX 5050, em três estádios. Sem a correção, 78 de 503 intervalos de cinco segundos tiveram um travamento de mais de 0.3 segundos. Com a correção, nenhum dos 497 intervalos teve esse problema.</li>
+<li>O custo é de cerca de 3 a 6 FPS nos primeiros dois segundos depois que a câmera corta para o home plate. Às vezes, você também pode ver a iluminação mudar. Depois do primeiro arremesso para um novo rebatedor, as sombras perto do home plate podem se mover um pouco, uma única vez. Sem a correção, isso também acontece, mas fica escondido pelo corte da câmera.</li>
+<li>A taxa de quadros ao longo de uma partida inteira ficou igual na nossa comparação. Foram sete partidas curtas nesse notebook, com a beta.10 e com esta versão, com a correção ativada e desativada.</li>
+<li>A correção não é usada em partidas contra outros jogadores, mesmo quando está marcada.</li>
+<li>Também jogamos uma partida completa de nove entradas com a correção nesse notebook. Em 2 de 602 intervalos de cinco segundos, houve um travamento de mais de 0.3 segundos. Na mesma partida com a 0.1.8-beta.10, foram 113 de 526. Nenhum dos dois travamentos veio da iluminação do estádio. Em um deles, o motor preparava gráficos de que precisava pela primeira vez. O outro veio logo depois do último arremesso, na transição para os resultados. A beta.10 também tem esse último travamento.</li>
+<li>Uma partida curta ao pôr do sol em Baltimore e uma partida curta à noite sob os refletores em Nova York não tiveram nenhum travamento de mais de 0.3 segundos.</li>
+<li>Ao pôr do sol, a luz nos prédios pode parecer laranja ou amarela. Vimos as duas cores sem a correção, mas até agora só vimos amarelo com ela. Foram quatro partidas curtas em cada caso, então pode ser coincidência.</li>
+<li>Ainda não verificamos chuva, Road to the Show nem placas de vídeo AMD ou Intel. Se a iluminação parecer errada, avise a gente com uma captura de tela e seus logs.</li>
+</ul>
+<p><strong>Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Exchanges mantém o que você já entregou.</strong> Agora você pode trocar algumas cartas por vez. A barra mostra seu progresso mesmo depois que você sai da página e volta. O jogo não mostra mensagem após uma troca parcial, só a barra avança. “Exchange complete” aparece quando a barra fica cheia.</li>
+<li><strong>Sua última carta pode ultrapassar a meta.</strong> A troca só é recusada se você atingir a meta mesmo sem a carta de maior valor.</li>
+<li><strong>Você pode abrir a recompensa de Ranked ao atingir a classificação 600.</strong> Agora é um Gold Player Pack. Se você já tem um Equipment Pack que não abria, agora ele também abre como Gold Player Pack.</li>
+</ul>
+<p><strong>Arquivos de log</strong></p>
+<ul>
+<li>Durante uma partida online, o jogo gravava a mesma linha no log de erros dezenas de milhares de vezes. Agora grava uma vez.</li>
+</ul>
+<h2>Antes de atualizar</h2>
+<ul>
+<li><strong>Jogo online:</strong> os dois jogadores precisam desta versão exata. Não é possível jogar contra alguém na versão 0.1.8-beta.10 ou anterior.</li>
+<li><strong>Como voltar à versão anterior:</strong> depois que você jogar nesta versão, o launcher não volta para uma versão anterior. Seu progresso passa para a nova versão.</li>
+</ul>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li><strong>Se você começou uma campanha de March to October na versão do canal Stable:</strong> atualize primeiro, mas ainda não clique em <strong>Play</strong>. Depois da atualização, a página do jogo no launcher tem uma nova seção, <strong>Online play</strong>. Desative <strong>Play online</strong> nessa seção, depois abra o jogo e sua campanha. Se você abrir a campanha com Play online ativado, mesmo uma única vez, o jogo diz que a campanha “can not be authenticated by this console” e deixa de conceder Bonus XP por ela. Isso é irreversível, mas você pode continuar jogando a campanha. Com Play online desativado, você não pode jogar contra outras pessoas pelos menus do jogo. Se você iniciou a campanha em uma versão beta com Play online ativado, deixe a opção ativada.</li>
+<li><strong>Salvar manualmente quando todos os espaços de um tipo estão ocupados.</strong> O jogo guarda até 10 arquivos salvos de Franchise, 10 carreiras, 10 conjuntos de sliders, 9 elencos e 5 arquivos salvos de cada modo, March to October e Postseason. Se você estiver no limite, salvar manualmente pode substituir o arquivo mais recente desse tipo sem perguntar, mesmo que seja de outro Franchise. Por enquanto, fique abaixo desses limites. Estamos trabalhando em uma correção.</li>
+<li><strong>Suas configurações e sua playlist podem voltar ao padrão.</strong> Se outro programa, como uma ferramenta de backup ou sincronização, estiver usando esses arquivos enquanto o jogo inicia, o jogo pode substituí-los pelos padrões. As carreiras não foram afetadas nos nossos testes. Feche esses programas antes de abrir o jogo. Estamos trabalhando em uma correção.</li>
+<li><strong>Travamentos breves antes de um arremesso</strong> continuam acontecendo enquanto a correção está desativada e em partidas contra outros jogadores.</li>
+<li><strong>PCs com 16 GB de memória</strong> podem chegar bem perto do limite durante partidas longas. Feche outros programas, como o navegador, antes de jogar.</li>
+<li><strong>Depois de uma partida online entre dois times com o mesmo nome,</strong> a página de resumo não mostra as corridas por entrada nem os erros. O placar final está correto.</li>
+</ul>
+<p><strong>Como atualizar</strong></p>
+<ul>
+<li>No launcher 1.9.16-beta.5 ou posterior, abra <strong>MLB The Show 24 &gt; Settings &gt; Updates</strong>. Em versões anteriores do launcher, abra <strong>Settings &gt; Updates</strong> e vá até MLB The Show 24.</li>
+<li>Escolha o canal <strong>Beta</strong> e pressione <strong>Check for updates</strong>, depois <strong>Download</strong>.</li>
+<li>Quando o download terminar, escolha <strong>Update engine and server</strong> na página do Show 24.</li>
+</ul>
+<h2>Arquivos</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">933 bytes</td>
+<td><code>c445bc3acd77cd70a26b84fa5d0767b228b5b20f047606a5ac68ac420f21d52d</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.9-beta.1.zip</code></td>
+<td align="right">21,885,128 bytes</td>
+<td><code>b4d872ce770f9bea8d3eedd882c692618fc98cc88f613a86a6a5e6c66feefb48</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.9-beta.1.zip</code></td>
+<td align="right">19,871,538 bytes</td>
+<td><code>f0804e07bd2452725aaa391343192d7f181fdc34463732f728457cae27f4e8f0</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td align="right">169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td align="right">362 bytes</td>
+<td><code>227249b54944ad8b4000fc52cf8bb26f297e561b7a47710f500dec6bbbb18614</code></td>
+</tr>
+</tbody>
+</table>
+<p>O componente do perfil é o mesmo arquivo da versão 0.1.8-beta.10.</p>
+<h2>Alterações técnicas</h2>
+<ul>
+<li>Iluminação do estádio: o jogo já atualiza a iluminação aos poucos depois de cada jogada. Mas quando o próximo rebatedor ia ao bastão, o jogo exigia a iluminação pronta de uma vez e executava todas as etapas restantes em um único quadro. Com a correção, o rebatedor recebe a iluminação que já está pronta e a próxima atualização acontece aos poucos. A iluminação fica cerca de um arremesso atrasada. Se o atraso fosse de mais de um quarto de hora no tempo de jogo, tudo ainda aconteceria em um único quadro, como antes. Quem descobriu que o jogo não precisa exigir isso foi a dupla <strong>987G</strong> e <strong>sam110411</strong>, na versão de Switch do Show 26 (<a href="https://github.com/sam110411/fastball">Fastball</a>). Obrigado!</li>
+<li><code>light_spread=1</code> em <code>bbport.ini</code> é a configuração salva.</li>
+<li><code>sceNetGetSockInfo</code>, que ainda não foi implementado, agora é registrado no log uma vez por inicialização.</li>
+</ul>
+<h2>Licenças e código-fonte</h2>
+<ul>
+<li><strong>Motor do jogo.</strong> GNU General Public License, versão 2 ou posterior. Veja <code>LICENSE</code> dentro do ZIP. Código-fonte: commit do motor <code>8881e57a57cd6fc531e4cc5fb8e4b340f929d921</code> em <code>pvp-beta</code>. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+<li><strong>Servidor local.</strong> Licença MIT. Veja <code>LICENSE.txt</code> dentro do ZIP. Código-fonte: commit <code>358b637b5444e67fd57175d6bb0dea0d29840d70</code> em <code>show24-beta</code>, pasta <code>server/</code>. As dependências incluídas têm suas próprias licenças. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+</ul>
+<p>Projeto independente. Você precisa da sua própria cópia de MLB The Show 24 obtida legalmente.</p>

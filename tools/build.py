@@ -179,9 +179,14 @@ def sanitize(fragment: str) -> str:
 # Sections, previews and known issues
 # ---------------------------------------------------------------------------
 
-KNOWN_RE = re.compile(r"^(?:known|problemas conocidos|limitaciones conocidas)\b", re.IGNORECASE)
+KNOWN_RE = re.compile(
+    r"^(?:known|problemas conocidos|limitaciones conocidas|"
+    r"problèmes connus|limites connues|Известные проблемы|Известные ограничения|"
+    r"알려진 문제|알려진 제한 사항|problemas conhecidos|limitações conhecidas)\b", re.IGNORECASE
+)
 PREVIEW_RE = re.compile(
-    r"\b(new|fix|fixed|fixes|what|whats|changes|changed|novedades|correcciones|cambios|qué)\b",
+    r"\b(new|fix|fixed|fixes|what|whats|changes|changed|novedades|correcciones|cambios|qué|"
+    r"nouveautés|corrections|что нового|исправления|새로운 기능|수정 사항|novidades|correções)\b",
     re.IGNORECASE,
 )
 
@@ -306,11 +311,11 @@ class Release:
     url: str
     notes: Notes
     assets: list
-    es_notes: Notes | None = None
+    translations: dict[str, Notes] = field(default_factory=dict)
 
     def localized_notes(self, lang: str) -> tuple[Notes, str]:
-        if lang == "es" and self.es_notes is not None:
-            return self.es_notes, "es"
+        if lang in self.translations:
+            return self.translations[lang], lang
         return self.notes, "en"
 
     @property
@@ -470,11 +475,11 @@ def load_cache(config: dict, cache_dir: Path, report: list) -> tuple[dict, str |
 # Translations
 # ---------------------------------------------------------------------------
 
-def spanish_notes(directory: Path, repo: str, tag: str) -> Notes | None:
+def translated_notes(directory: Path, lang: str, repo: str, tag: str) -> Notes | None:
     # A tag can contain path separators. Only look up single-file release tags.
     if not re.fullmatch(r"[A-Za-z0-9._+-]+", tag):
         return None
-    path = directory / "es" / repo.replace("/", "__") / (tag + ".html")
+    path = directory / lang / repo.replace("/", "__") / (tag + ".html")
     try:
         fragment = path.read_text(encoding="utf-8")
     except (OSError, UnicodeError):
@@ -795,14 +800,9 @@ def page_html(ctx: Ctx, lang: str, page: str, title: str, description: str, body
             f"</head>\n<body>\n{header_html(ctx, lang, page)}\n{body}\n{footer_html(ctx, lang)}\n</body>\n</html>\n")
 
 
-def english_note(ctx: Ctx, lang: str) -> str:
-    if lang in (ctx.langs[0], "es"):
-        return ""
-    return f'<p class="lang-note">{ctx.tr[lang]("notes_in_english")}</p>\n'
-
-
 def badge(t: Translator, channel: str, small: bool = False) -> str:
-    return f'<span class="badge {channel}{" small" if small else ""}">{t("channel_" + channel)}</span>'
+    size = " small" if small else ""
+    return f'<span class="badge {channel}{size}">{t("channel_" + channel)}</span>'
 
 
 def issues_callout(t: Translator, title: str, body: str, body_lang: str, extra: str = "") -> str:
@@ -830,7 +830,7 @@ def card_html(ctx: Ctx, lang: str, r: Release, level: int, on_index: bool) -> st
 
     notes, body_lang = r.localized_notes(lang)
     notice = ""
-    if lang == "es" and body_lang == "en":
+    if lang != ctx.langs[0] and body_lang == "en":
         notice = f'<p class="lang-note">{t("notes_in_english")}</p>\n'
     preview, rest = split_preview(notes)
     known = known_issues(notes)
@@ -907,7 +907,7 @@ def render_index(ctx: Ctx, lang: str) -> str:
             f'{t("site_tagline")}</span></h1>\n<p>{t("index_intro")}</p>\n'
             f'<div class="keyline" aria-hidden="true">{keyline}</div>\n</div></section>')
     body = (f'{hero}\n{filter_bar(ctx, lang, "index.html", "timeline")}\n'
-            f'<main id="main" tabindex="-1"><div class="wrap" id="timeline">\n{english_note(ctx, lang)}'
+            f'<main id="main" tabindex="-1"><div class="wrap" id="timeline">\n'
             + ("\n".join(parts) if parts else f'<p class="muted">{t("no_releases")}</p>')
             + "\n</div></main>")
     return page_html(ctx, lang, "index.html", t("index_title"), t("index_description"), body, "index")
@@ -937,8 +937,7 @@ def render_source(ctx: Ctx, lang: str, src: dict) -> str:
             f'<div><h1>{label}</h1>\n<p class="lede">{intro}</p>\n<div class="stats">{stats}</div></div>\n</div>')
 
     cards = "\n".join(f'<li data-channel="{r.channel}">{card_html(ctx, lang, r, 2, False)}</li>' for r in releases)
-    main_col = (english_note(ctx, lang)
-                + (f'<ol class="cards" id="history">\n{cards}\n</ol>' if cards else f'<p class="muted">{t("no_releases")}</p>'))
+    main_col = (f'<ol class="cards" id="history">\n{cards}\n</ol>' if cards else f'<p class="muted">{t("no_releases")}</p>')
     for arch in ctx.archives.get(src["id"], []):
         old = ctx.releases[arch["id"]]
         if not old:
@@ -1008,7 +1007,7 @@ def render_start(ctx: Ctx, lang: str) -> str:
         for s in ctx.sources)
     body = (f'<main id="main" tabindex="-1" class="start-page"><div class="wrap">\n'
             f'<h1>{t("start_title")}</h1>\n<p class="lede">{t("start_intro")}</p>\n'
-            f'{english_note(ctx, lang)}<ol class="steps">\n{items}\n</ol>\n'
+            f'<ol class="steps">\n{items}\n</ol>\n'
             f'<p class="muted">{t("start_channels_note")}</p>\n'
             f'<section class="panel start-games" aria-labelledby="games-h"><h2 id="games-h">{t("start_games_heading")}</h2>'
             f'<ul class="glist">{games}</ul></section>\n</div></main>')
@@ -1028,7 +1027,7 @@ def render_online(ctx: Ctx, lang: str) -> str:
     items = "\n".join(f'<li class="card"><h2>{t(title)}</h2>\n<p>{body}</p></li>' for title, body in steps)
     body = (f'<main id="main" tabindex="-1" class="start-page"><div class="wrap">\n'
             f'<h1>{t("online_title")}</h1>\n<p class="lede">{t("online_intro")}</p>\n'
-            f'{english_note(ctx, lang)}<ol class="steps">\n{items}\n</ol>\n'
+            f'<ol class="steps">\n{items}\n</ol>\n'
             f'<p class="muted">{t("online_more_note")}</p>\n</div></main>')
     return page_html(ctx, lang, "online.html", t("online_title"), t("online_description"), body, "online")
 
@@ -1073,7 +1072,10 @@ def build(config: dict, data: dict, fetched_at: str | None, out: Path, design_di
     for src in active:
         releases[src["id"]] = select_releases(src, data.get(src["id"], []), owner, report)
         for release in releases[src["id"]]:
-            release.es_notes = spanish_notes(translations, src["repo"], release.tag)
+            for lang in langs[1:]:
+                notes = translated_notes(translations, lang, src["repo"], release.tag)
+                if notes is not None:
+                    release.translations[lang] = notes
 
     sources = [s for s in active if not s.get("archive_for")]
     archives = {}
@@ -1134,7 +1136,8 @@ def main(argv=None) -> int:
     ap.add_argument("--i18n", default=str(ROOT / "i18n"), help="translations folder (default ./i18n)")
     ap.add_argument("--translations", type=Path, default=ROOT / "translations", help="release translations folder")
     ap.add_argument("--check-translations", action="store_true",
-                    help="list cached releases missing Spanish notes without fetching or building")
+                    help="list cached releases missing translated notes without fetching or building")
+    ap.add_argument("--language", default="es", help="language to check (default es)")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args(argv)
 
@@ -1146,14 +1149,18 @@ def main(argv=None) -> int:
             fetch_all(config, cache_dir)
         data, fetched_at = load_cache(config, cache_dir, report)
         if args.check_translations:
+            lang = args.language
+            if lang not in config["languages"][1:]:
+                raise BuildError(f"unknown translation language: {lang}")
             missing = []
             for src in enabled_sources(config):
                 for release in select_releases(src, data[src["id"]], config["OWNER"], report):
-                    if spanish_notes(args.translations, src["repo"], release.tag) is None:
+                    if translated_notes(args.translations, lang, src["repo"], release.tag) is None:
                         missing.append(f"{src['repo']} {release.tag}")
             for line in report + missing:
                 print(line)
-            print(f"{len(missing)} missing Spanish translations")
+            name = "Spanish" if lang == "es" else lang
+            print(f"{len(missing)} missing {name} translations")
             return 0
         out = Path(args.out)
         result = build(config, data, fetched_at, out, Path(args.design), Path(args.i18n), report, args.translations)

@@ -1,0 +1,71 @@
+<p>Atualização 0.1.5 do motor e do servidor local do <strong>MLB The Show 20</strong> no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a>. Ela leva tudo das versões beta 0.1.5 para o canal Stable. Este conjunto exige o launcher 1.5.0 ou posterior. As imagens opcionais da versão 1.08 exigem a 1.9.9 ou posterior.</p>
+<p><strong>Como atualizar:</strong> na página do jogo no launcher, escolha <strong>Manage updates</strong>, depois <strong>Check for updates</strong>. Para MLB The Show 20, escolha <strong>Download 0.1.5</strong>, depois <strong>Update engine and server</strong>. O download é de cerca de 36 MB a partir da versão 0.1.4 ou cerca de 22 MB a partir da 0.1.5-beta.4. Seus arquivos salvos e seu progresso no Diamond Dynasty ficam onde estão.</p>
+<p><strong>Como voltar à versão anterior:</strong> <strong>Restore previous engine and server</strong> só funciona até você clicar em Play pela primeira vez na versão 0.1.5. Depois disso, o launcher bloqueia a opção para proteger seu progresso.</p>
+<h2>Novidades desde a versão 0.1.4</h2>
+<p><strong>Imagens do Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Collections:</strong> cada uma das seis coleções de divisão, as coleções da Liga Americana e da Liga Nacional e a coleção da MLB exibem sua própria imagem em vez da imagem de Live Series. As coleções de edições especiais do download opcional de cartas usam a imagem da série quando o jogo tem uma (All-Star, Breakout, Rookie, Veteran, Postseason, Signature).</li>
+<li><strong>Programs:</strong> os programas 2nd Inning, 3rd Inning e April Monthly Awards exibem suas próprias imagens em vez de uma imagem genérica.</li>
+<li><strong>Exchanges:</strong> o painel de recompensas mostra o pacote que você vai receber em vez de uma carta com um ponto de interrogação.</li>
+<li><strong>Conquest:</strong> a tela de seleção mostra a capa da campanha e uma prévia do mapa dela. Cada carta traz o nome da campanha.</li>
+</ul>
+<p><strong>Imagens opcionais da versão 1.08 (launcher 1.9.9 e posteriores)</strong></p>
+<ul>
+<li>Se você configurou o MLB The Show 20 com sua própria atualização 1.08, o jogo continua na versão 1.00, mas usa as imagens mais recentes da atualização. Cada conjunto de Headliners tem sua própria capa de pacote. Os Choice Packs de Prospect têm a arte do conjunto. Moments, o programa 2nd Inning, Granderson, Gibson e Posada e várias coleções usam as imagens da atualização. Algumas fotos de jogadores também são substituídas pelas da atualização.</li>
+<li>Nada muda se você não adicionou a atualização 1.08. Nenhum arquivo do jogo está incluído ou é baixado.</li>
+</ul>
+<p><strong>Motor</strong></p>
+<ul>
+<li><strong>Conexão mais estável com o servidor local:</strong> um evento de rede antigo ou uma falha em uma operação de conexão já não interrompe o jogo.</li>
+<li><strong>Placas GTX da série 10:</strong> corrigimos uma falha que fechava o jogo nessas placas. O jogo usa um formato de shader que elas não conseguem executar diretamente. Agora o motor reescreve o shader para essas placas. Não pudemos testar a correção em uma placa GTX da série 10 real. Nas outras placas, nada muda.</li>
+<li><strong>FSR 4 em placas mais lentas:</strong> se você tinha salvo FSR 4 como opção de upscaling em uma placa GTX ou em uma placa com menos de cerca de 7.5 GB de memória de vídeo, o motor muda para FSR 3.1 uma única vez e avisa no menu de configurações (Insert ou L3+R3). Você pode escolher FSR 4 de novo.</li>
+<li><strong>Menu de configurações:</strong> o título e a mensagem de processador incompatível agora mostram MLB The Show 20 em vez de MLB The Show 24. O menu já não exibe “Apply and restart the game”, que fechava o jogo em vez de reiniciá-lo. Agora informa que a alteração entra em vigor depois que você reinicia o jogo.</li>
+<li><strong>Privacidade:</strong> o texto que você digita no jogo, como uma quantidade ou um nome, já não é gravado no log do jogo. O log guarda apenas a quantidade de caracteres digitados.</li>
+<li><strong>Pacote do motor menor:</strong> cerca de 22 MB em vez de 61 MB. Agora o motor usa uma versão do FFmpeg só para decodificação, sem os codificadores de vídeo e as bibliotecas de rede que o jogo nunca usa.</li>
+<li><strong>Licenças:</strong> agora todas as bibliotecas do pacote do motor vêm com o texto da licença. Alguns textos faltavam na versão 0.1.4 e nas anteriores.</li>
+</ul>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li>Se o servidor local parar enquanto você joga, Diamond Dynasty mostra um erro de rede até você reiniciar o jogo.</li>
+<li>Na versão 1.00 sem as imagens da 1.08, todos os pacotes de Headliners exibem a mesma capa do disco, de um pacote antigo “Topps Standard”.</li>
+<li>Run It Back de Conquest não tem capa nem prévia do mapa na tela de seleção. Os arquivos do jogo não têm imagens para essa campanha.</li>
+<li>Nove cartas de recompensa cuja edição de 2020 não está no acervo usam a carta do mesmo jogador dos seus arquivos do jogo, marcada como substituta. São Patrick Corbin e Tyler Glasnow (abril), Hector Neris, Alex Wood e Carlos Correa (maio), Chipper Jones e Shane Victorino (3rd Inning), a carta Rookie de Andre Dawson e Hanley Ramírez (2nd Inning).</li>
+<li>Os Moments de setembro de Topps Now mostram “All Rewards Earned” no painel de recompensas antes de você jogar. A recompensa é o pacote do conjunto em que você escolhe três cartas.</li>
+<li>O mapa de Conquest não tem imagem de fundo.</li>
+<li>Em Exchanges, o campo de quantidade abre com um nome já preenchido. Substitua o nome pelo número de cópias que você quer trocar.</li>
+<li>Os perfis novos veem os tutoriais do jogo na primeira vez que abrem Conquest e Showdown.</li>
+<li>Run It Back de Showdown usa a imagem de outra campanha na tela de seleção.</li>
+<li>Em Play vs CPU, o rebatedor designado não rebate. O arremessador é o nono na ordem de rebatida. Ohtani rebate quando joga no campo externo.</li>
+<li>A escalação antes da partida mostra as cartas de arremessadores como Random Pitcher, inclusive a de um jogador de duas funções (arremessador e rebatedor) que está em campo.</li>
+<li>O equipamento dos catchers e algumas luvas podem parecer manchados.</li>
+<li>A atualização 1.08 só é usada para as imagens. O jogo roda na versão 1.00.</li>
+<li>Os Player Programs de Kaline, Hernandez e Dawson exibem uma imagem genérica (o jogo não tem imagens para eles). Sem as imagens da versão 1.08, o mesmo acontece com Granderson, Gibson e Posada.</li>
+</ul>
+<p>Nenhum arquivo do jogo está incluído. Respeite os termos do Internet Archive e do showzone.gg. Código-fonte: <code>server/</code> e <code>engine/</code> neste repositório.</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.5.zip</td>
+<td align="right">21,797,507</td>
+<td><code>2f8cd61b231be830ac6dd450c07d1a4ea0bbe0db5d9eda336eaaf47ba94186b0</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.5-beta.1.zip (unchanged since 0.1.5-beta.1)</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Código-fonte de terceiros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 e GNU libiconv 1.19.1, LGPL-2.1-or-later, os mesmos arquivos de biblioteca da versão 0.1.5-beta.4)</p>

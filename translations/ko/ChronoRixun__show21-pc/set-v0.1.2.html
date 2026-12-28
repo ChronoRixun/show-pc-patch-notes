@@ -1,0 +1,57 @@
+<p><strong>MLB The Show 21</strong> 엔진입니다. <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.9.14 이상)에서 사용합니다. 런처에서 이 릴리스를 자동으로 다운로드합니다. 1.9.15에서는 Settings &gt; Updates, 1.9.16-beta.5에서는 게임 페이지의 Settings &gt; Updates에서 확인하세요.</p>
+<p><strong>0.1.2 변경 사항</strong></p>
+<ul>
+<li><strong>그래픽 카드가 응답하지 않을 수 있던 오류를 수정했습니다.</strong> 일부 그래픽 카드는 게임에서 화면의 깊이를 표현할 때 사용하는 형식 중 하나를 지원하지 않습니다. 저희 RTX 50 카드도 여기에 해당합니다. 이런 카드에서 엔진이 게임에서 확보한 공간의 두 배에 달하는 데이터를 복사했습니다. MLB The Show 22에서 발견한 문제입니다. Show 21에도 같은 코드가 있어 동일하게 수정했습니다. 자체 오프라인 테스트 경기에서는 Show 21에서 한 번도 발생하지 않아 예방 차원에서 수정했습니다.</li>
+</ul>
+<p>다른 변경 사항은 없습니다. 설정과 저장 데이터는 그대로 유지됩니다. 여전히 오프라인 기술 데모입니다. Exhibition 경기를 컨트롤러로 플레이하거나 CPU vs CPU로 관전할 수 있습니다. Diamond Dynasty는 개발 중이며 이 버전에는 포함되지 않습니다.</p>
+<p>Windows 11과 RTX 5070에서 테스트했습니다. 게임을 연속 8회 불러오고 CPU vs CPU 경기를 36분간 진행했으며 비정상 종료는 없었습니다.</p>
+<p><strong>알려진 문제</strong> (마지막 두 항목은 게임에서 새로 발생한 문제가 아니라 목록에 새로 추가된 항목입니다)</p>
+<ul>
+<li>테스트 PC(RTX 5070)에서 타격 시 프레임 속도가 약 27 FPS로 떨어집니다. 수정 중입니다.</li>
+<li>클로즈업에서 글러브, 신발, 포수 장비가 얼룩덜룩하거나 거울처럼 보일 수 있습니다.</li>
+<li>메인 메뉴를 열면 "Server could not be accessed"가 표시됩니다. OK를 누르세요. 오프라인에서는 정상입니다.</li>
+<li>설치 후 처음 몇 경기는 셰이더를 컴파일하느라 느려지고 일부 긴 장면에서는 잠시 30 FPS 아래로 떨어질 수 있습니다.</li>
+<li>드물게 시작 시 로딩 화면에서 게임이 멈출 수 있습니다. 종료하고 다시 시작하세요.</li>
+<li>게임 시작 시 백신이나 백업 프로그램 등 다른 프로그램이 선수 파일을 차단하면 게임이 안내 없이 Road to the Show 선수를 새 기본 선수로 교체합니다. 자체 테스트에서 발견했습니다. 0.1.0과 0.1.1에서도 마찬가지이며 수정 중입니다. 그때까지는 게임 시작 중에 백업을 실행하지 않는 편이 안전합니다.</li>
+</ul>
+<p>게임 파일은 포함되지 않습니다. 직접 보유한 게임(CUSA25016, 기본 버전 01.00)이 필요합니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">크기</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.2.zip</td>
+<td align="right">22,448,334</td>
+<td>d6275ed29ea5b604f59465e00d3583ea123d407bc56c963f8f8d6d9ba68c7a21</td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td>768a87b59bb17fa1a4166d251edeed526067070b2684bc721ec556766a4c19fc</td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td>8b732719357c5d61602c8731a7ae3e6ae61ae81fde71b50f075c4c4362c1c9ed</td>
+</tr>
+</tbody>
+</table>
+<p>서버와 프로필 구성 요소는 0.1.0과 같은 파일입니다. 엔진 패키지의 bb-probe.exe는 17,751,040바이트이며 SHA-256은 <code>f619059c9135daf62499b93e693e2ff8afeae0e51ecdbe68250d50a1a72d5183</code>입니다.</p>
+<p>소스는 이 저장소의 <code>engine/</code>에 있습니다. <code>show23-0.2.0</code> 태그(<a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>)에 적용하는 패치 형태로 엔진 변경 사항을 담았습니다. bb-probe.exe는 이 저장소의 <code>set-v0.1.2</code> 태그에서 빌드한 엔진에서 디버그 정보를 제거한 버전입니다(llvm-strip --strip-debug). 다른 파일은 빌드 결과 그대로입니다.</p>
+<p><strong>외부 소스:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 및 GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+함께 제공되는 다른 라이브러리에는 허용 범위가 넓은 라이선스가 적용됩니다. 라이선스 전문은 엔진 패키지의 <code>licenses/</code>에 있습니다.</p>

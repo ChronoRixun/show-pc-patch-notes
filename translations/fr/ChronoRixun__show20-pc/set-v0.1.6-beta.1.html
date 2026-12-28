@@ -1,0 +1,74 @@
+<p>Première <strong>bêta</strong> de la version 0.1.6 du moteur et du serveur local de <strong>MLB The Show 20</strong> dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a>. Pour l’essayer, ouvrez les mises à jour du jeu dans le lanceur. Choisissez <strong>MLB The Show 20 &gt; Paramètres &gt; Mises à jour</strong> dans le lanceur 1.9.16-beta.5 et les versions ultérieures, ou <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Passez MLB The Show 20 sur <strong>Bêta</strong> (ou réglez le Canal de mise à jour du lanceur sur Bêta). Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.1.6-beta.1</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. La version stable reste la 0.1.5. Cet ensemble nécessite le lanceur 1.5.0 ou une version ultérieure. L’option <strong>Recommencer</strong> dans Diamond Dynasty nécessite le lanceur 1.9.16-beta.3 ou une version ultérieure (canal Bêta). Les versions antérieures du lanceur ne l’affichent pas. Vos sauvegardes et votre progression dans Diamond Dynasty restent en place.</p>
+<p><strong>Retour à la version précédente :</strong> <strong>Restaurer le moteur et le serveur précédents</strong> fonctionne uniquement jusqu’à votre premier clic sur Jouer avec cette bêta. Ensuite, le lanceur bloque cette option pour protéger votre progression.</p>
+<h2>Nouveautés depuis la version 0.1.5</h2>
+<p><strong>Diamond Dynasty</strong></p>
+<ul>
+<li><strong>Votre propre uniforme :</strong> dans Play vs CPU, l’équipe que vous avez créée porte désormais son propre uniforme au lieu de celui de Boston. Si le moteur ne peut pas lire votre uniforme, il utilise celui de Boston comme avant et le signale sur une ligne du journal du jeu.</li>
+<li><strong>Exchanges, nombre d’exemplaires :</strong> le champ de quantité affiche « 1 » à l’ouverture au lieu d’un nom. Il suffit de saisir le nombre d’exemplaires à échanger. Si vous maintenez encore un bouton enfoncé à l’ouverture du champ, cela ne saisit plus rien.</li>
+<li><strong>Exchanges, en plusieurs fois :</strong> vous pouvez remettre moins de cartes que demandé pour un échange. Votre progression est conservée et vous pouvez terminer l’échange plus tard. Les exemplaires en trop ne sont jamais prélevés.</li>
+<li><strong>Menu principal :</strong> les panneaux affichent désormais Road to the Show et une ligne Conquest à la place de vignettes vides.</li>
+<li><strong>Redémarrage du serveur :</strong> si le serveur local redémarre pendant que vous jouez, Diamond Dynasty reprend dès son retour, sans relancer le jeu.</li>
+<li><strong>Sauvegardes mieux protégées :</strong> votre progression dans Diamond Dynasty est enregistrée de façon plus sûre. Un plantage ou une coupure de courant pendant la sauvegarde ne laisse plus de fichier endommagé. Si le jeu doit réessayer de vous rembourser des Stubs, le remboursement n’est plus perdu.</li>
+<li><strong>Recommencer :</strong> le lanceur peut remettre à zéro votre progression dans Diamond Dynasty. Votre ancienne progression est mise de côté, sans être supprimée.</li>
+<li><strong>Récompenses :</strong> si le serveur ne trouve pas une carte ou un pack de récompense, il le signale désormais dans son journal et en garde une trace au lieu de verser des Stubs sans rien dire. Lors de notre vérification, aucune récompense accessible en version 1.00, en version 1.00 avec les images de la mise à jour 1.08 ou en version 1.08 n’a nécessité ce recours.</li>
+</ul>
+<p><strong>Moteur du jeu</strong></p>
+<ul>
+<li><strong>Textures :</strong> le moteur calcule désormais correctement la taille des très grandes textures et refuse les tailles impossibles, ce qui évite les dépassements de capacité. C’est la même correction que dans MLB The Show 24.</li>
+<li><strong>Copies sur la carte graphique :</strong> si une copie risque de dépasser la fin de la zone de mémoire prévue, le moteur l’ignore et le signale sur une ligne du journal du jeu au lieu d’écraser d’autres données en mémoire. C’est la même vérification que dans MLB The Show 22 et 24.</li>
+<li><strong>Cartes GTX série 10 :</strong> trois shaders supplémentaires bénéficient désormais de la même réécriture qu’en version 0.1.5, sous une forme plus sûre trouvée pour MLB The Show 23. Ils se trouvent dans une partie du jeu que nos tests n’ont jamais atteinte. Nous ignorons donc encore quel mode les utilise.</li>
+<li>Le fichier du moteur ne contient plus les noms des dossiers du PC sur lequel il a été compilé.</li>
+</ul>
+<h2>Non testé</h2>
+<ul>
+<li>Votre propre uniforme en dehors de Play vs CPU (Conquest, Showdown) et avec d’autres équipes créées (couleurs sombres, uniformes à l’extérieur, lettres et numéros).</li>
+<li>Quitter un échange en cours et revenir le terminer. La remise d’une partie des cartes a été testée.</li>
+<li>Un match complet de neuf manches avec la correction des textures. Avec les fichiers définitifs, un match Play vs CPU a duré 32 minutes sans plantage, jusqu’à la 5e manche (205 lancers).</li>
+<li>Une vraie carte GTX série 10. Le moteur a réussi notre vérification des shaders pour ces cartes (il ne reste aucun shader qu’elles ne peuvent pas exécuter), mais nous ne l’avons pas encore lancé sur l’une d’elles.</li>
+<li>Un match après avoir choisi <strong>Recommencer</strong>. L’option elle-même a été testée avec le lanceur 1.9.16-beta.5 et un vrai fichier de progression. L’ancienne progression a été mise de côté telle quelle et une nouvelle a commencé.</li>
+</ul>
+<h2>Problèmes connus</h2>
+<ul>
+<li>Si aucune des deux copies de votre profil de jeu ne peut être lue au démarrage, par exemple parce qu’un logiciel de sauvegarde ou un antivirus utilise les deux fichiers, le jeu réinitialise le profil sans message. Le temps de jeu par mode et vos statistiques (présences au bâton, coups sûrs, manches lancées, etc.) reviennent à zéro. Si une seule copie est bloquée, le jeu peut continuer avec une copie plus ancienne. Le temps de jeu ou les statistiques qui figuraient uniquement dans la copie bloquée peuvent être perdus. Vos cartes, Stubs et votre progression dans les programmes de Diamond Dynasty sont conservés. Nous travaillons à une correction.</li>
+<li>Si le serveur local s’arrête et ne redémarre pas pendant que vous jouez, Diamond Dynasty affiche une erreur réseau jusqu’au redémarrage du jeu.</li>
+<li>Dans la version 1.00 sans les images de la mise à jour 1.08, tous les packs Headliners affichent la même image de disque, celle d’un ancien pack « Topps Standard ».</li>
+<li>Dans Conquest, Run It Back n’a ni couverture ni aperçu de la carte dans le menu de sélection. Les fichiers du jeu ne contiennent aucune image pour cette campagne.</li>
+<li>Pour neuf cartes de récompense dont l’édition 2020 manque dans les archives, le jeu utilise la carte du même joueur issue de vos fichiers de jeu. Ces cartes sont signalées comme des remplacements. Il s’agit de Patrick Corbin et Tyler Glasnow (avril), Hector Neris, Alex Wood et Carlos Correa (mai), Chipper Jones et Shane Victorino (3rd Inning), la carte Rookie d’Andre Dawson et Hanley Ramírez (2nd Inning).</li>
+<li>Les Moments Topps Now de septembre affichent « All Rewards Earned » dans le panneau des récompenses avant même que vous y jouiez. La récompense est le pack de la série qui permet de choisir trois cartes.</li>
+<li>La carte de Conquest n’a pas d’image de fond.</li>
+<li>Les nouveaux profils voient les tutoriels du jeu à la première ouverture de Conquest et de Showdown.</li>
+<li>Dans Showdown, Run It Back utilise l’image d’une autre campagne dans le menu de sélection.</li>
+<li>Dans Play vs CPU, le frappeur désigné ne passe pas au bâton. Le lanceur frappe en neuvième position. Ohtani passe au bâton quand il joue au champ extérieur.</li>
+<li>La composition d’équipe avant le match affiche les cartes de lanceurs sous le nom Random Pitcher, même pour un joueur two-way (lanceur et frappeur) placé sur le terrain.</li>
+<li>L’équipement des receveurs et certains gants peuvent paraître tachetés.</li>
+<li>La mise à jour 1.08 sert uniquement pour les images. Le jeu fonctionne en version 1.00.</li>
+<li>Les Player Programs de Kaline, Hernandez et Dawson affichent une image générique (le jeu n’en a aucune pour eux). Sans les images de la mise à jour 1.08, c’est aussi le cas pour Granderson, Gibson et Posada.</li>
+</ul>
+<p>Aucun fichier du jeu n’est inclus. Merci de respecter les conditions d’utilisation d’Internet Archive et de showzone.gg. Code source : <code>server/</code> et <code>engine/</code> dans ce dépôt.</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.6-beta.1.zip</td>
+<td align="right">21,823,236</td>
+<td><code>69d520caadf0eb6cf2a915f106e7199e39d06d789e414d33015028353bfcd970</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.6-beta.1.zip</td>
+<td align="right">13,862,305</td>
+<td><code>82b65397ee1dee81411bad8941a94fe2fbc24209ec031768f6850d6bf8a2c082</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later, mêmes fichiers de bibliothèques que dans la version 0.1.5)</p>

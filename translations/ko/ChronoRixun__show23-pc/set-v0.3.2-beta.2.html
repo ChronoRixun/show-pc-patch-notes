@@ -1,0 +1,53 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.9.11 이상)의 MLB The Show 23 베타 업데이트 0.3.2-beta.2입니다.</p>
+<h2>변경 사항</h2>
+<ul>
+<li><strong>March to October에서 Play online 전환.</strong> 같은 <strong>Play online</strong> 설정으로 시작한 캠페인만 있다면 설정을 바꿔도 게임이 더 이상 캠페인에 "not eligible for Bonus XP"를 표시하지 않습니다. 네트워크 없이 플레이할 때도 마찬가지입니다.</li>
+<li><strong>게임 종료 시 저장을 기다립니다.</strong> 저장 중 창을 닫거나 런처에서 게임을 중지하면 최대 12초 동안 먼저 저장을 마칩니다.</li>
+<li><strong>설정과 저장 데이터 외의 진행 상황도 보호합니다.</strong> 이미 열어 본 모드 목록 등이 해당됩니다. 다른 프로그램이 이런 파일을 잠그고 있어도 게임이 더 이상 초기화하지 않습니다.</li>
+<li><strong>로딩 중 잠시 잠겼던 저장 데이터도 다시 저장할 수 있습니다.</strong> 0.3.1-beta.8과 beta.9에서는 드물게 저장 데이터를 완전히 불러온 뒤에도 게임을 재시작할 때까지 아무 안내 없이 저장이 불가능해질 수 있었습니다.</li>
+<li><strong>모드 파일 하나가 없어도 모든 모드가 꺼지지 않습니다.</strong> 해당 모드만 제외합니다.</li>
+<li><strong>Start over in Diamond Dynasty</strong> (런처 1.9.16-beta.8부터)는 게임 타일 메뉴에 있습니다. 카드, Stubs, 스쿼드, 프로그램 진행 상황과 프로필 레벨, 온라인 기록이 모두 처음부터 다시 시작됩니다. 커리어, Franchise 저장 데이터와 설정은 유지됩니다. 기존 진행 상황은 새 진행 상황과 함께 보관하며 아무것도 삭제하지 않습니다.</li>
+<li>특별 카드를 다운로드하기 전에 열었던 팩에서도 나중에 해당 카드가 지급됩니다.</li>
+</ul>
+<h2>테스트 결과</h2>
+<p>RTX 5070과 RTX 5060 Ti를 장착한 PC 두 대에서 항상 저장 데이터의 복사본으로 테스트했습니다.</p>
+<ul>
+<li>March to October에서 Stable로 시작한 캠페인을 Play online을 켜고 열었습니다. 또 다른 캠페인은 작은 파일 중 최신 파일이 잠긴 상태에서 다시 열었습니다. 둘 다 Bonus XP 메시지가 표시되지 않았습니다.</li>
+<li>저장 중 게임을 세 번 종료했으며 매번 저장이 완료되었습니다.</li>
+<li>모드 목록에서 파일 하나가 누락되어도 다른 모드는 계속 작동했습니다.</li>
+<li>Start over in Diamond Dynasty를 사용하자 게임이 새 팀을 만들도록 요청했습니다. 기존 팀의 요소는 아무것도 남지 않았으며 새 팀은 재시작 후에도 유지되었습니다.</li>
+<li>바로 이 파일들로 컴퓨터끼리 아홉 이닝 전체 경기를 진행했습니다. 비정상 종료는 없었으며 다른 모든 저장 데이터는 그대로 유지되었습니다.</li>
+<li>런처로 Stable 0.3.1과 Beta 0.3.2-beta.1에서 이 파일들로 업데이트했습니다. 모든 저장 데이터, Diamond Dynasty 진행 상황, 카드 이미지, 설정과 모드 하나가 유지되었습니다. Start over는 전용 페이지에서 정상 작동했습니다.</li>
+</ul>
+<p>차단된 파일에 대한 수정 사항 중 일부는 자체 테스트 프로그램에서만 확인할 수 있었습니다. Start over 후 새 팀으로 Diamond Dynasty 경기를 아직 플레이하지 않았습니다.</p>
+<h2>알려진 문제</h2>
+<ul>
+<li><strong>March to October에서 Stable 캠페인 하나와 베타 캠페인 하나가 있는 경우:</strong> 각 캠페인은 시작할 때 사용한 Play online 설정에서만 Bonus XP 지급 대상입니다. 안전하게 해결할 방법을 찾지 못했습니다.</li>
+<li><strong>March to October의 Reward Gates 보상은 아직 Diamond Dynasty에 지급되지 않습니다.</strong> 게임에서는 획득한 보상을 알려 주지만 로컬 서버는 아직 이를 추가하지 않습니다. 이 버전부터는 나중에 지급할 수 있도록 게임이 알려 준 내용을 기록합니다.</li>
+<li>이미 "can not be authenticated by this console" 메시지가 표시되는 캠페인에서는 계속 표시됩니다.</li>
+<li>드물게 게임 시작 순간 다른 프로그램이 March to October의 작은 기록 파일 두 개를 사용 중이면 해당 캠페인에 "not eligible for Bonus XP"가 영구적으로 표시됩니다. 기존 문제입니다. 저장 데이터 자체는 정상입니다.</li>
+<li>이 버전의 저장 데이터를 이전 베타가 설정된 곳으로 복사했다면 March to October 캠페인을 열기 전에 그곳에서 <strong>Play online</strong>을 끄세요.</li>
+<li>이전 버전의 저장 데이터 백업을 복원하기 전에 <strong>user</strong> 폴더 전체를 다른 곳으로 옮긴 뒤 백업을 복사하세요.</li>
+<li>저장 데이터를 기록하는 순간 PC 전원이 끊기거나 멈추거나 디스크가 가득 차면 기존 저장 데이터도 사라질 수 있습니다. 수정 중입니다. 그때까지는 중요한 저장 데이터의 복사본을 보관하세요.</li>
+<li>저장 데이터를 읽거나 쓸 수 없어도 아직은 메시지가 표시되지 않는 경우가 많습니다. 읽을 수 없는 저장 데이터는 로그에 기록됩니다.</li>
+<li>저장 데이터 폴더의 파일 하나라도 다른 프로그램이 약 한 초 넘게 잠그면 다음 실행까지 전체 저장 데이터를 읽을 수 없는 것으로 처리합니다.</li>
+<li>March to October에서 저장할 수 없으면 게임이 <strong>Save Progress &amp; Exit</strong> 또는 <strong>Delete Files</strong>를 선택하라고 합니다. <strong>Delete Files</strong>를 선택하지 마세요. 다른 프로그램을 닫고 <strong>Save Progress &amp; Exit</strong>를 다시 선택하세요.</li>
+<li>1.21 업데이트가 없거나 게임 메뉴를 교체하는 모드를 사용하는 경우처럼 Storylines를 열 수 없으면 게임 자체의 "NETWORK ERROR" 제목 아래에 이유가 표시됩니다. 네트워크와는 관계없습니다.</li>
+<li>특별 카드 이미지 다운로드가 도중에 중단되면 런처에 "The connection failed"가 표시됩니다. 카드는 그대로 남아 있습니다. 나중에 <strong>Download special cards</strong>를 다시 눌러 누락된 이미지를 받으세요.</li>
+<li>각 이야기에는 전용 영상이 없는 에피소드가 두 개씩 있습니다. 열자마자 완료로 표시됩니다.</li>
+<li>이 버전에서 PC 두 대 간 온라인 경기는 아직 플레이하지 않았습니다.</li>
+<li>대전 신청을 수락한 플레이어는 경기 도중 누군가 나가면 빈 경기 요약 화면을 보게 됩니다. 결과는 정상적으로 저장됩니다.</li>
+<li>Diamond Dynasty 대전 신청에는 <strong>Decline</strong> 버튼이 없습니다. <strong>Circle</strong>로 뒤로 돌아가면 나갈 수 있습니다.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<p>show-pc 런처의 <strong>Beta</strong> 채널에서 게임 업데이트를 여세요. 런처 1.9.16-beta.5 이상에서는 <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong>, 1.9.15 같은 이전 버전에서는 <strong>Settings &gt; Updates</strong>로 이동하세요. <strong>Check for updates</strong>, <strong>Download 0.3.2-beta.2</strong>, <strong>Update engine and server</strong> 순으로 선택하세요. 다운로드 크기는 약 41 MB입니다. 저장 데이터, Diamond Dynasty 진행 상황, 설정과 가져온 카드는 그대로 유지됩니다.</p>
+<p>Storylines와 Showdown 원본 이미지용 1.21 업데이트를 추가하려면 런처에서 <strong>Set up</strong>을 다시 실행하고 보유한 <strong>1.21 update</strong>를 선택하세요.</p>
+<h2>파일</h2>
+<p><code>set.json</code>에는 런처가 확인하는 게임 엔진, 로컬 서버 및 프로필 파일 목록이 있습니다. <code>SHA256SUMS.txt</code>에는 해당 파일의 해시가 있습니다.</p>
+<p><a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 Show PC Community</a> 또는 <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">문제 신고 양식</a>을 통해 질문이나 제보를 보내 주세요.</p>
+<p>게임은 직접 보유하고 있어야 합니다. 이 프로젝트는 Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다.</p>
+<h2>소스</h2>
+<ul>
+<li>게임 엔진 소스는 v0.3.2-beta.2 태그의 engine/에 있습니다(GPL-2.0-or-later).</li>
+<li>서버 소스는 v0.3.2-beta.2 태그의 server/에 있습니다.</li>
+</ul>

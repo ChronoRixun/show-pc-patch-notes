@@ -1,0 +1,58 @@
+<p><strong>International Classic 0.1.6</strong>은 사람에 초점을 맞췄습니다. 드디어 선수들에게 머리카락이 생겼고 많은 선수의 피부색이 개선되었습니다. 모든 국가에 실제 감독과 코치가 등장합니다.</p>
+<h3>변경 사항</h3>
+<ul>
+<li><strong>머리카락.</strong> 대부분의 선수가 대머리에 빨간 눈썹이었습니다. 공통 얼굴을 사용하는데 머리카락이 원래 스캔한 얼굴에 포함되어 있었기 때문입니다. 이제 선수 416명 모두 머리카락이 있고 눈썹은 어둡거나 머리색과 어울립니다. 일부 선수는 수염도 있습니다. 스타일과 색상은 게임에서 만든 가상 선수의 것을 사용합니다. 실행할 때마다 선수의 머리 모양은 같습니다.</li>
+<li><strong>피부색.</strong> 선수들이 자신이 대신한 MLB 선수의 피부색을 그대로 물려받아 많은 선수가 어색해 보였고 일부는 너무 창백했습니다. Show 24에 실제 머리 스캔이 있는 선수 154명은 보유한 게임 파일에서 피부색만 가져옵니다. 얼굴은 가져오지 않습니다. 이전 Show에서 스캔한 선수 15명은 이 에디션에 포함된 짧은 피부색 값 목록을 사용합니다. 나머지 247명은 게임의 기본 피부색을 사용합니다. 이름이나 국가, 사진으로 추측하지 않습니다.</li>
+<li><strong>감독과 코치.</strong> 지금까지는 MLB 구단 감독이 더그아웃에 남아 있었습니다. 이제 각 국가의 2023년 명단에 있는 감독과 코치 네 명이 실제 이름으로 등장합니다. 총 80명입니다. 선수와 마찬가지로 얼굴과 머리카락은 가상입니다. 네 명은 등번호가 명단에 없거나 선수가 이미 사용 중이라 비어 있는 번호를 배정했습니다.</li>
+<li><strong>등번호.</strong> 감독과 코치는 본인의 등번호를 유지합니다. 이전에는 국가대표팀에서도 MLB 구단의 영구 결번을 건너뛰었습니다. 감독이 마운드에 올라올 때는 풀오버를 입는 경우가 많아 등번호가 항상 보이지는 않습니다.</li>
+<li><strong>모드 제작자용.</strong> 이제 엔진이 팩의 로스터에서 팀의 세 글자 코드를 읽습니다. 자체 팀이 있는 팩에서 선수 카드가 화면에 계속 남는 문제가 사라졌습니다.</li>
+</ul>
+<p>팀, 유니폼, 능력치와 라인업은 0.1.5와 같습니다.</p>
+<h3>테스트 방법</h3>
+<p>NVIDIA RTX 5050을 장착한 노트북에서 이 버전으로 Colombia가 Korea를 상대로 치른 원정 낮 경기 아홉 이닝 전체를 플레이하고 녹화했습니다. 평균 43 FPS로 0.1.5와 비슷했으며 비정상 종료는 없었습니다. 타석에 들어서는 장면 70개를 모두 확인했으며 선수에게 삼각형이 나타나거나 선수가 어둡게 보이는 경우는 없었습니다. 선수 카드 두 장 모두 몇 초 안에 사라졌습니다.</p>
+<p>테스트 빌드로 짧은 경기 네 번 진행했습니다. 새 코치들은 해당 팀의 옷을 입고 마운드에 올라왔고 일부 코치의 실제 스캔 얼굴이 게임에 있지만 하나도 불러오지 않았습니다. 감독은 매번 풀오버를 입어 유니폼에 이름과 등번호가 표시되는지는 아직 확인하지 못했습니다. 이 버전은 야간이나 AMD 카드에서 테스트하지 않았습니다. 이상한 점이 보이면 스크린샷과 로그를 보내 주세요.</p>
+<h3>업데이트 방법</h3>
+<p>런처의 <strong>International Classic</strong> 페이지에서 <strong>Check for updates</strong>를 선택하세요. 그런 다음 <strong>Play</strong>를 누르고 <strong>Update and play</strong>를 선택하세요. 첫 실행 시 에디션 파일을 다시 만들기 때문에 조금 더 걸립니다. 저장 데이터는 그대로 유지됩니다. 모드를 적용한 Show 24 폴더를 사용하려면 <a href="https://github.com/ChronoRixun/show-pc-launcher">The Show PC Launcher</a> 1.9.15 이상이 필요합니다. 게임 파일은 포함되지 않습니다.</p>
+<h3>알려진 제한 사항</h3>
+<p>이 비공식 데모는 오프라인 Exhibition용입니다. 타이틀 화면에 표시되는 네트워크 오류는 정상입니다. <strong>OK</strong>로 닫으세요. 다른 모드도 메뉴에 표시될 수 있습니다. Franchise, Road to the Show, March to October, Home Run Derby, Diamond Dynasty와 온라인 플레이는 계속 비활성화되어 있습니다.</p>
+<p>얼굴, 구장, 사운드 등 Show 24 폴더에서 변경한 다른 내용도 International Classic에 그대로 나타납니다. 원본 파일이 없으면 런처의 <strong>Original files</strong> 패널에서 해결 방법을 안내합니다. 1.9.15-beta.7보다 오래된 런처에서는 메뉴 파일이 변경되면 파일 이름 대신 일반 오류 메시지를 표시하고 게임이 멈춥니다.</p>
+<p>구장 표지판과 해설에서 여전히 MLB 이름을 사용할 수 있습니다. 일부 장비에는 구단 색상이 남아 있고 헬멧 뒷면의 번호가 잘 안 보일 수 있습니다. 기본 피부색을 쓰는 선수는 실제 인물과 다르게 보일 수 있으며 이 에디션에서 변경할 수 없습니다. 공통 초상화가 반복될 수 있고 투타 겸업 선수는 투수로만 출전합니다. 이닝 수 등 설정은 재시작 시 초기화될 수 있습니다.</p>
+<h3>파일 및 소스</h3>
+<p><a href="https://github.com/ChronoRixun/show24IC-pc/tree/9df1fdf5d02225c27e4caf608b25eb32680a4721">에디션 소스</a>에는 <a href="https://github.com/ChronoRixun/show24-pc/tree/7e9ba2d0239c0b70505df79d852c7e6a27c6dadb">기본 엔진</a>의 변경 사항이 포함됩니다. <a href="https://github.com/ChronoRixun/show24-pc/tree/a3fec8fed276ea4e991e19bce91ef4487014c6f5/server">서버 소스</a>. <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">외부 소스 및 빌드 정보</a>는 별도로 제공됩니다.</p>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set.json</td>
+<td align="right">865</td>
+<td><code>fc96da54cf3cae3126daecc4750e739de10a9f20e823b8bc0ce74d39cdb5c84d</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">360</td>
+<td><code>e639d55767310c6a0e627232a4f93863ef23bc6ddd65eb0c1e27094517399ded</code></td>
+</tr>
+<tr>
+<td>show24intl-emulator-0.1.6.zip</td>
+<td align="right">21,885,026</td>
+<td><code>4abb21dc48964aaa2a5832c9d548a78e6bf61814a4d1b91ed83361096c8362f2</code></td>
+</tr>
+<tr>
+<td>show24intl-profile-0.1.6.zip</td>
+<td align="right">14,022,641</td>
+<td><code>dd31da988d53d92f0eaaf38764e935f361b5d368093a3caaefe81abaccfc4bb8</code></td>
+</tr>
+<tr>
+<td>show24intl-server-0.1.1.zip</td>
+<td align="right">19,862,719</td>
+<td><code>c9479ea0eb3fecd3ea038d49024cc9270f334241b5ffe4dfeced331a05689ead</code></td>
+</tr>
+</tbody>
+</table>
+<p>패키지에 포함된 엔진 실행 파일은 17,667,584바이트입니다. SHA-256은 <code>4f400cdff778ca09093633fca17c2d4c3d4d19ad291f9b9ba7d9ef796840bdb1</code>입니다.</p>

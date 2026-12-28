@@ -1,0 +1,57 @@
+<p>Le moteur de <strong>MLB The Show 21</strong> dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.14 et versions ultérieures). Le lanceur télécharge lui-même cette version. Dans la version 1.9.15, allez dans Paramètres &gt; Mises à jour. Dans la version 1.9.16-beta.5, allez dans Paramètres &gt; Mises à jour sur la page du jeu.</p>
+<p><strong>Nouveautés de la version 0.1.2</strong></p>
+<ul>
+<li><strong>Correction d’une erreur qui pouvait empêcher la carte graphique de répondre.</strong> Certaines cartes graphiques ne prennent pas en charge l’un des formats que le jeu utilise pour la profondeur de l’image. Nos cartes RTX 50 en font partie. Sur ces cartes, le moteur copiait deux fois la quantité de données que l’espace réservé par le jeu pouvait contenir. Nous avons découvert ce problème dans MLB The Show 22. Show 21 utilise le même code et bénéficie donc de la même correction. Nous n’avons jamais rencontré le problème dans nos matchs de test hors ligne sur Show 21. Il s’agit donc d’une précaution.</li>
+</ul>
+<p>Rien d’autre ne change. Vos paramètres et sauvegardes restent tels quels. Il s’agit toujours d’une démo technique hors ligne. Vous pouvez jouer des matchs Exhibition à la manette ou les regarder en CPU vs CPU. Diamond Dynasty est en préparation et ne figure pas dans cette version.</p>
+<p>Tests sous Windows 11 avec une RTX 5070 : 8 chargements de match consécutifs et 36 minutes d’un match CPU vs CPU, sans plantage.</p>
+<p><strong>Problèmes connus</strong> (les deux derniers sont nouveaux dans cette liste, pas dans le jeu)</p>
+<ul>
+<li>Quand vous êtes au bâton, la fréquence d’images tombe à environ 27 FPS sur notre PC de test (RTX 5070). Nous travaillons à une correction.</li>
+<li>En gros plan, les gants, les chaussures et l’équipement du receveur peuvent paraître tachetés ou réfléchissants comme un miroir.</li>
+<li>Le menu principal affiche « Server could not be accessed » à l’ouverture. Appuyez sur OK. C’est normal hors ligne.</li>
+<li>Les premiers matchs après l’installation sont plus lents pendant la compilation des shaders. Dans certaines scènes longues, la fréquence d’images peut brièvement passer sous les 30 FPS.</li>
+<li>Dans de rares cas, le jeu peut rester bloqué sur l’image de chargement au démarrage. Fermez-le et relancez-le.</li>
+<li>Si un autre programme, comme un antivirus ou un logiciel de sauvegarde, bloque le fichier de votre joueur au démarrage, le jeu remplace votre joueur de Road to the Show par un nouveau joueur par défaut, sans message. Nous l’avons constaté lors de notre propre test. C’est aussi le cas dans les versions 0.1.0 et 0.1.1. Nous travaillons à une correction. En attendant, mieux vaut éviter de lancer un logiciel de sauvegarde pendant le démarrage du jeu.</li>
+</ul>
+<p>Aucun fichier du jeu n’est inclus. Vous devez posséder votre propre copie du jeu (CUSA25016, version de base 01.00).</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show21-emulator-0.1.2.zip</td>
+<td align="right">22,448,334</td>
+<td>d6275ed29ea5b604f59465e00d3583ea123d407bc56c963f8f8d6d9ba68c7a21</td>
+</tr>
+<tr>
+<td>show21-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</td>
+</tr>
+<tr>
+<td>show21-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td>768a87b59bb17fa1a4166d251edeed526067070b2684bc721ec556766a4c19fc</td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td>8b732719357c5d61602c8731a7ae3e6ae61ae81fde71b50f075c4c4362c1c9ed</td>
+</tr>
+</tbody>
+</table>
+<p>Les composants du serveur et du profil sont les mêmes fichiers que dans la version 0.1.0. bb-probe.exe dans le paquet du moteur : 17,751,040 octets, SHA-256 <code>f619059c9135daf62499b93e693e2ff8afeae0e51ecdbe68250d50a1a72d5183</code>.</p>
+<p>Code source : <code>engine/</code> dans ce dépôt contient les modifications du moteur sous forme de correctifs appliqués à l’étiquette <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe est la version du moteur à l’étiquette <code>set-v0.1.2</code> de ce dépôt, sans les informations de débogage (llvm-strip --strip-debug). Les autres fichiers sont tels qu’ils ont été compilés.</p>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Les autres bibliothèques incluses sont sous licences permissives. Le texte de leurs licences se trouve dans <code>licenses/</code> à l’intérieur du paquet du moteur.</p>

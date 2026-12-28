@@ -1,0 +1,56 @@
+<p>Le moteur de <strong>MLB The Show 22</strong> (PS4, CUSA29733, version 1.00) dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.14 et versions ultérieures). Le lanceur télécharge lui-même cette version.</p>
+<p><strong>Nouveautés de la version 0.1.2</strong></p>
+<ul>
+<li><strong>Correction d’un problème qui pouvait bloquer la carte graphique au chargement d’un match.</strong> Nous avons trouvé et corrigé une erreur qui pouvait bloquer la carte graphique au chargement d’un match sur des cartes comme celles de la série RTX 50. Ces cartes stockent un type d’image de profondeur dans un format plus large. Le moteur le copiait dans un espace prévu pour le format plus étroit. Nous avons observé ce problème une fois pendant nos tests, au chargement d’un match en soirée sur une RTX 5070.</li>
+</ul>
+<p>Rien d’autre ne change. Vos paramètres et sauvegardes restent tels quels. Il s’agit toujours d’une démo technique hors ligne. Vous pouvez jouer des matchs Exhibition à la manette ou les regarder en CPU vs CPU. Diamond Dynasty est en préparation et ne figure pas dans cette version.</p>
+<p>Tests sous Windows 11 avec une RTX 5060 Ti : quatre matchs CPU vs CPU d’une manche, en alternant les versions 0.1.2 et 0.1.1 sur le même PC, puis un match de trois manches d’environ 33 minutes avec la version 0.1.2, sans plantage. La fréquence d’images est la même qu’en version 0.1.1.</p>
+<p><strong>Problèmes connus</strong></p>
+<ul>
+<li>Dans de rares cas, le jeu peut rester bloqué sur l’image de chargement au démarrage. Fermez-le et relancez-le.</li>
+<li>Si un autre programme verrouille vos joueurs sauvegardés au démarrage, le jeu peut les remplacer par de nouveaux joueurs par défaut, sans message. La correction arrive avec la prochaine version. En attendant, mieux vaut garder une copie de vos sauvegardes.</li>
+<li>Le menu principal s’ouvre avec le message « NETWORK ERROR: The Online features of MLB The Show are disabled ». Appuyez sur OK. Cette version fonctionne uniquement hors ligne.</li>
+<li>Le jeu compile les shaders au premier lancement. Les premiers chargements prennent donc plus de temps.</li>
+<li>Seules les cartes NVIDIA RTX 5070 et RTX 5060 Ti ont été testées jusqu’ici.</li>
+</ul>
+<p>Aucun fichier du jeu n’est inclus. Vous devez posséder votre propre copie du jeu (CUSA29733, version de base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.2.zip</td>
+<td align="right">22,449,300</td>
+<td><code>1a836c92e60f8ca9cc8e2fc38889304c4b569587c5d29956271ea6e95fce35dd</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">809</td>
+<td><code>a3e4ea102e301d487af6b75e22a29571f804a85bf2ed14d2611135083561f281</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">348</td>
+<td><code>09f355220010f86d4f08ffa5c045cdb39a57e26d080b2c0deef347921385d844</code></td>
+</tr>
+</tbody>
+</table>
+<p>Les composants du serveur et du profil sont les mêmes fichiers que dans la version 0.1.0. bb-probe.exe dans le paquet du moteur : 17,746,432 octets, SHA-256 <code>b929d1d8d38882e0850ac5b44dc28273bf19d5b653661abe98f7a57652a17d16</code>.</p>
+<p>Code source : <code>engine/</code> dans ce dépôt contient les modifications du moteur sous forme de correctifs appliqués à l’étiquette <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe est la version du moteur à l’étiquette <code>set-v0.1.2</code> de ce dépôt, sans les informations de débogage (llvm-strip --strip-debug). Les autres fichiers sont tels qu’ils ont été compilés.</p>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Les autres bibliothèques incluses sont sous licences permissives. Le texte de leurs licences se trouve dans <code>licenses/</code> à l’intérieur du paquet du moteur.</p>

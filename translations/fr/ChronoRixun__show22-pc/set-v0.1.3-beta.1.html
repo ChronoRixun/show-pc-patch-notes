@@ -1,0 +1,61 @@
+<p><strong>Cette version est une bêta.</strong> Elle protège mieux vos sauvegardes. Si vous préférez attendre, restez sur la version Stable 0.1.2. Vos sauvegardes y fonctionnent comme avant.</p>
+<p><strong>Nouveautés</strong></p>
+<ul>
+<li><strong>Vos sauvegardes sont mieux protégées.</strong> Si un autre programme (outil de sauvegarde ou de synchronisation, antivirus) bloque une sauvegarde au démarrage, le jeu ne la remplace plus par de nouvelles données par défaut. La sauvegarde reste simplement fermée jusqu’au prochain lancement du jeu, où elle est utilisée normalement. Auparavant, vous pouviez réellement perdre vos joueurs sauvegardés, remplacés par de nouveaux joueurs par défaut.</li>
+<li><strong>Les paramètres et la liste de lecture du juke-box</strong> bénéficient de la même protection.</li>
+<li><strong>Une liste de vos sauvegardes.</strong> Si vous avez plusieurs sauvegardes du même type (par exemple des effectifs), une liste vous permet de choisir laquelle charger. La touche Cercle ne charge rien. Si tous les emplacements d’un type sont occupés, la liste vous demande quelle sauvegarde remplacer, puis vous demande confirmation. Avant, le jeu choisissait pour vous.</li>
+<li><strong>Si vous fermez le jeu pendant une sauvegarde</strong> (avec la croix de la fenêtre, Alt+F4 ou le lanceur), le jeu attend désormais jusqu’à 12 secondes que la sauvegarde se termine. C’est une précaution. Lors de nos tests, la fermeture n’a jamais entraîné de perte de sauvegarde.</li>
+<li>Si un fichier graphique déjà préparé est endommagé, le jeu n’a plus besoin de tous les préparer à nouveau.</li>
+</ul>
+<p><strong>Problèmes connus</strong></p>
+<ul>
+<li>Une sauvegarde ou un fichier de paramètres qu’un autre programme garde verrouillé reste fermé jusqu’au prochain lancement. Les modifications que vous y apportez entre-temps ne sont pas conservées et le jeu ne vous prévient pas.</li>
+<li>Si le jeu ne peut pas lire March to October au démarrage et que vous choisissez ensuite Start New, il crée une nouvelle campagne à côté de l’ancienne et ouvre désormais la nouvelle. L’ancienne campagne est toujours là.</li>
+<li>Dans de rares cas, le jeu peut rester bloqué sur l’image de chargement au démarrage. Fermez-le et relancez-le.</li>
+<li>Le menu principal s’ouvre avec le message « NETWORK ERROR: The Online features of MLB The Show are disabled ». Appuyez sur OK. Cette version fonctionne uniquement hors ligne.</li>
+<li>Le jeu compile les shaders au premier lancement. Les premiers chargements prennent donc plus de temps.</li>
+</ul>
+<p><strong>Tests :</strong> après la mise à jour depuis la version 0.1.2 avec les lanceurs 1.9.15 et 1.9.16-beta.7, toutes les sauvegardes et tous les paramètres ont été conservés. Le retour à la version 0.1.2 après avoir joué fonctionne aussi. Tests sur une NVIDIA GeForce RTX 5070.</p>
+<p><strong>Pas encore testé :</strong> carrières Franchise et Road to the Show avec une sauvegarde verrouillée, fermeture pendant une sauvegarde en plein match, arrêt de Windows pendant une sauvegarde et match complet de neuf manches avec cette version.</p>
+<p><strong>Retour à Stable :</strong> ouvrez <strong>MLB The Show 22 &gt; Paramètres &gt; Mises à jour</strong> (dans le lanceur 1.9.15, ouvrez <strong>Paramètres &gt; Mises à jour</strong> du lanceur lui-même). Passez MLB The Show 22 sur <strong>Stable</strong>, puis choisissez <strong>Restaurer le moteur et le serveur précédents</strong>. Vous retrouvez la version que vous aviez avant la bêta. Le lanceur affiche encore <strong>Mettre à jour les fichiers du jeu</strong> après cela. Ne cliquez pas dessus, car cela réinstallerait la bêta. Vos sauvegardes fonctionnent comme avant avec la version 0.1.2. Si vous avez configuré le jeu avec la bêta, il n’y a pas de version antérieure à restaurer.</p>
+<p>Aucun fichier du jeu n’est inclus. Vous devez posséder votre propre copie du jeu (CUSA29733, version de base 1.00).</p>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th align="right">Taille</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show22-emulator-0.1.3-beta.1.zip</td>
+<td align="right">22,466,842</td>
+<td><code>a6dff0cdc7f015f0494e657c2e84ab625051fcb834059fd6195906ae53194790</code></td>
+</tr>
+<tr>
+<td>show22-server-0.1.0.zip</td>
+<td align="right">13,851,556</td>
+<td><code>ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e</code></td>
+</tr>
+<tr>
+<td>show22-profile-0.1.0.zip</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td>set.json</td>
+<td align="right">828</td>
+<td><code>0395992b9ce45a8cdbabc91601550e3a08d80f7bd91325d30fb243efca8afe13</code></td>
+</tr>
+<tr>
+<td>SHA256SUMS.txt</td>
+<td align="right">355</td>
+<td><code>5c0d2b6b1c6bea6e98a36e4474230294fa7be6c19ad4e7f3353c2b71b048abba</code></td>
+</tr>
+</tbody>
+</table>
+<p>Les composants du serveur et du profil sont les mêmes fichiers que dans la version 0.1.0. bb-probe.exe dans le paquet du moteur : 17,781,760 octets, SHA-256 <code>c314ce246831c6091a6b2bdec4c8d0fc4a1c008686989884dc60441628ed8a5f</code>.</p>
+<p>Code source : <code>engine/</code> dans ce dépôt contient les modifications du moteur sous forme de correctifs appliqués à l’étiquette <code>show23-0.2.0</code> de <a href="https://github.com/ChronoRixun/show24-pc">ChronoRixun/show24-pc</a>. bb-probe.exe est la version du moteur à l’étiquette <code>set-v0.1.3-beta.1</code> de ce dépôt, sans les informations de débogage (llvm-strip --strip-debug). Les autres fichiers sont tels qu’ils ont été compilés.</p>
+<p><strong>Sources tierces :</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 et GNU libiconv 1.19.1, LGPL-2.1-or-later)<br>
+Les autres bibliothèques incluses sont sous licences permissives. Le texte de leurs licences se trouve dans <code>licenses/</code> à l’intérieur du paquet du moteur.</p>

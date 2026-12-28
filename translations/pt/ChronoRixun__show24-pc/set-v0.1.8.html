@@ -1,0 +1,104 @@
+<p><strong>Atualização 0.1.8 do MLB The Show 24.</strong> Exige o Show PC Launcher <strong>1.8.0</strong> ou posterior e sua própria cópia do <strong>jogo base 1.00</strong>. Ela traz tudo que testamos no canal Beta desde a versão 0.1.6, exceto o jogo online.</p>
+<h2>Novidades</h2>
+<p><strong>Gráficos e desempenho</strong></p>
+<ul>
+<li><strong>Visão de rebatida mais rápida.</strong> Nos nossos testes com uma RTX 5070, cada quadro levou de 6 a 16 % menos tempo em dois estádios (Oriole Park e Yankee Stadium) e de 16 a 21 % menos com a memória de vídeo limitada a 6 GB. Uma parte dessa melhoria só é usada em placas NVIDIA.</li>
+<li>Os jogadores já não escurecem de um arremesso para o outro em partidas diurnas. Verificamos isso durante o dia em oito estádios, sempre no mesmo PC com uma placa NVIDIA. Uma partida curta à noite na próxima versão beta, que tem a mesma correção, também correu bem. Ainda não verificamos em placas AMD.</li>
+<li>Corrigimos as pontas longas e brilhantes como vidro que saíam da cabeça dos jogadores em close. Não vimos nenhuma em várias partidas de teste que filmamos.</li>
+<li>Corrigimos dois erros que podiam interromper uma partida com um erro de gráficos. O motor calculava errado o tamanho de algumas texturas e copiava algumas imagens de profundidade com dados demais. Nos dois casos, podia ultrapassar o limite da memória reservada. O segundo erro pode afetar qualquer placa que não aceite um dos formatos de profundidade do jogo, inclusive as placas GeForce RTX que usamos nos testes. Não podemos dizer se esses dois erros causaram todas as falhas que vocês relataram.</li>
+<li><strong>Séries GeForce GTX 10 e 16:</strong> a segunda correção acima também busca resolver as falhas em Swing Analysis e em campo. As placas GTX 10 recebem mais uma correção para uma falha ao carregar uma partida. Essa correção ainda não foi confirmada em uma placa real.</li>
+<li><strong>FSR 4</strong> exige muito das placas GeForce GTX e das placas com menos de 8 GB. Nessas placas, o jogo muda para FSR 3.1 uma única vez. Você pode escolher FSR 4 de novo no menu dentro do jogo.</li>
+<li><strong>AMD:</strong> placas sem o modo de exibição Mailbox agora usam Relaxed V-Sync, que deve deixar a taxa de quadros mais regular. <strong>Ainda não conseguimos testar isso em uma placa AMD real.</strong> Se algo parecer errado, escolha outro <strong>Display mode</strong> no menu dentro do jogo (Insert ou L3+R3) e avise a gente.</li>
+</ul>
+<p><strong>Mods e rostos</strong></p>
+<ul>
+<li><strong>Mods.</strong> Os pacotes que você adiciona na página <strong>Mods</strong> do launcher agora carregam no jogo, inclusive elencos.</li>
+<li><strong>Rostos escaneados da sua própria atualização 1.21.</strong> Com o launcher 1.9.0 ou posterior, o Show 24 pode copiar cerca de 550 rostos novos e atualizados da sua própria atualização extraída.</li>
+<li>É possível reproduzir a narração substituta de um mod de narração.</li>
+</ul>
+<p><strong>Diamond Dynasty</strong></p>
+<ul>
+<li>Seu progresso está mais seguro. Se outro programa estiver usando seu arquivo salvo, o jogo mantém a alteração e tenta de novo. Ele também guarda uma cópia de segurança.</li>
+<li>Os arremessadores ganham Parallel XP.</li>
+<li>Mini Seasons: escolher um substituto quando ninguém pode substituir um jogador já não expulsa você de Diamond Dynasty.</li>
+<li>Showdown e Mini Seasons exibem imagens e nomes que faltavam.</li>
+</ul>
+<p><strong>Abertura e encerramento</strong></p>
+<ul>
+<li>Se o jogo não conseguisse iniciar e mostrasse um erro, ele podia continuar rodando em segundo plano. Agora ele fecha corretamente.</li>
+<li><strong>Apply and restart the game</strong> no menu dentro do jogo agora se chama <strong>Save settings and quit the game</strong>, porque é isso que a opção faz.</li>
+</ul>
+<h2>O jogo online continua no canal Beta</h2>
+<p>Partidas entre amigos, Online Rated, Ranked, Events e Battle Royale funcionam no canal Beta. Queremos testar mais esses modos antes de levá-los ao canal Stable.</p>
+<p>Os menus desses modos continuam no canal Stable, mas ninguém pode entrar na partida com você:</p>
+<ul>
+<li><strong>Casual</strong> continua procurando um adversário.</li>
+<li><strong>Battle Royale</strong> abre um draft vazio e <strong>Events</strong> mostra “No Event Found”. Na primeira vez, o tutorial do jogo abre por cima da página. Pressione Circle e escolha <strong>Exit</strong> com Cross.</li>
+<li><strong>Ranked</strong> pede um elenco de “Season 0”, que não existe.</li>
+</ul>
+<p>Para voltar, pressione Circle mais de uma vez se necessário.</p>
+<p><strong>Se você joga no canal Beta agora e muda para Stable, o jogo online fica desativado para você.</strong> Seu progresso é mantido.</p>
+<h2>Antes de atualizar</h2>
+<ul>
+<li><strong>Como voltar à versão anterior:</strong> depois que você jogar nesta versão, o launcher não volta para a 0.1.6. Seu progresso passa para a nova versão.</li>
+<li><strong>Como começar do zero:</strong> feche o jogo e o launcher. Depois, mova para outra pasta todos os arquivos cujo nome começa com <code>state.</code>, não só o <code>state.json</code>.</li>
+</ul>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li><strong>Salvar manualmente quando todos os espaços de um tipo estão ocupados.</strong> O jogo guarda até 10 arquivos salvos de Franchise, 10 carreiras, 10 conjuntos de sliders, 9 elencos e 5 arquivos salvos de cada modo, March to October e Postseason. Se você estiver no limite, salvar manualmente pode substituir o arquivo mais recente desse tipo sem perguntar, mesmo que seja de outro Franchise. Por enquanto, fique abaixo desses limites. Estamos trabalhando em uma correção.</li>
+<li><strong>Suas configurações e sua playlist podem voltar ao padrão.</strong> Se outro programa, como uma ferramenta de backup ou sincronização, estiver usando esses arquivos enquanto o jogo inicia, o jogo pode substituí-los pelos padrões. Feche esses programas antes de abrir o jogo. Estamos trabalhando em uma correção.</li>
+<li><strong>Travamentos breves antes de um arremesso.</strong> A imagem pode parar por até cerca de meio segundo entre dois arremessos. Estamos testando uma correção.</li>
+<li><strong>As trocas em Exchanges no Diamond Dynasty</strong> só funcionam se as cartas que você escolher atingirem o valor total de uma vez. Com menos cartas, nada é trocado e o jogo não explica por quê. Você fica com suas cartas.</li>
+<li><strong>PCs com 16 GB de memória</strong> podem chegar bem perto do limite durante partidas longas. Feche outros programas, como o navegador, antes de jogar.</li>
+</ul>
+<p><strong>Como atualizar</strong></p>
+<ul>
+<li>No launcher 1.9.16-beta.5 ou posterior, abra <strong>MLB The Show 24 &gt; Settings &gt; Updates</strong>. Em versões anteriores do launcher, abra <strong>Settings &gt; Updates</strong> e vá até MLB The Show 24.</li>
+<li>Pressione <strong>Check for updates</strong>, depois <strong>Download</strong>.</li>
+<li>Quando o download terminar, escolha <strong>Update engine and server</strong> na página do Show 24.</li>
+</ul>
+<p>Dúvidas e relatos: <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Comunidade The Show PC no Discord</a>. Se o jogo parar, vá até <strong>Support</strong> no launcher, escolha <strong>Save logs</strong> e envie o ZIP para a gente.</p>
+<h2>Arquivos</h2>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th align="right">Tamanho</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">888 bytes</td>
+<td><code>44916dcf5ab0537fce78be95d72aff8e70bef9bd0226fef812c8de4847b701cc</code></td>
+</tr>
+<tr>
+<td><code>show24-emulator-0.1.8-beta.10.zip</code></td>
+<td align="right">21,883,611 bytes</td>
+<td><code>b3b7d4ddc37472d3fb1fb72a666b8f4d0928d8ac76fca4726e0ef87f39b19673</code></td>
+</tr>
+<tr>
+<td><code>show24-server-0.1.8-beta.10.zip</code></td>
+<td align="right">19,871,016 bytes</td>
+<td><code>1f3d244d661667fd15c40b63fa04680bd466ef9bbe0c885be70788d0f011d211</code></td>
+</tr>
+<tr>
+<td><code>show24-profile-0.1.0.zip</code></td>
+<td align="right">169 bytes</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+<tr>
+<td><code>SHA256SUMS.txt</code></td>
+<td align="right">364 bytes</td>
+<td><code>f024aa65d54e884018aa2d7fe61554eb0ae22e6ef793525ac611b01eba19e912</code></td>
+</tr>
+</tbody>
+</table>
+<p>Os três arquivos ZIP são os mesmos da versão 0.1.8-beta.10. Só <code>set.json</code> é diferente. Ele define esta versão como Stable e mantém o jogo online desativado.</p>
+<h2>Licenças e código-fonte</h2>
+<ul>
+<li><strong>Motor do jogo.</strong> GNU General Public License, versão 2 ou posterior. Veja <code>LICENSE</code> dentro do ZIP. Código-fonte: commit do motor <code>0af67becd38132c358ca253d3fabaaae8d44d4fb</code> em <code>pvp-beta</code>. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+<li><strong>Servidor local.</strong> Licença MIT. Veja <code>LICENSE.txt</code> dentro do ZIP. Código-fonte: commit <code>af48d2fab60e17dbf8afeea994287739577eda04</code> em <code>show24-beta</code>, pasta <code>server/</code>. As dependências incluídas têm suas próprias licenças. <a href="https://github.com/ChronoRixun/show24-pc">Repositório do código-fonte</a></li>
+</ul>
+<p>Projeto independente. Você precisa da sua própria cópia de MLB The Show 24 obtida legalmente.</p>
