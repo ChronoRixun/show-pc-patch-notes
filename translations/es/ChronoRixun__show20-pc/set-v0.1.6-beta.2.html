@@ -1,0 +1,70 @@
+<p>La segunda <strong>beta</strong> de la 0.1.6, el motor y el servidor local de <strong>MLB The Show 20</strong> en el <a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>. Primero actualiza el iniciador a la 1.9.16. En la página de MLB The Show 20 en el iniciador, elige <strong>Ajustes &gt; Actualizaciones</strong> y pon <strong>Canal de actualización</strong> en <strong>Beta</strong>. Después elige <strong>Buscar actualizaciones</strong>, <strong>Descargar 0.1.6-beta.2</strong> y <strong>Actualizar archivos del juego</strong>. El conjunto estable sigue siendo la 0.1.5. Tus partidas guardadas y tu progreso en Diamond Dynasty se conservan.</p>
+<p><strong>Volver atrás:</strong> <strong>Restaurar el motor y el servidor anteriores</strong> solo funciona hasta que pulses Jugar en esta beta por primera vez. Después, el iniciador lo bloquea para proteger tu progreso. En los iniciadores anteriores a la 1.9.16-beta.8, después sigue apareciendo <strong>Actualizar archivos del juego</strong>. No lo pulses: volvería a instalar la beta.</p>
+<h2>Novedades desde la 0.1.6-beta.1</h2>
+<p><strong>Guantes, bates y zapatos de los jugadores</strong></p>
+<ul>
+<li>Los jugadores llevaban el equipo equivocado: guantes de bateo gris azulado, bates marrones y zapatos marrones, y los receptores un equipo gris liso. Ahora llevan sus colores reales, por ejemplo los guantes rojos, la muñequera negra y los zapatos blancos de un bateador de los Red Sox, y el equipo negro y naranja del receptor de los Orioles. Esto estaba mal en todas las versiones de Show 20 hasta ahora. Los uniformes, cascos y caras se ven igual que antes.</li>
+</ul>
+<p><strong>Partidas guardadas y ajustes, cuando otro programa tiene abierto un archivo</strong> (una copia de seguridad, un antivirus, una herramienta de sincronización)</p>
+<ul>
+<li><strong>Ya no se pierde nada al iniciar:</strong> antes, tu tiempo de juego y tus estadísticas (turnos al bate, hits, entradas lanzadas, etc.) podían volver a cero, y las canciones que habías quitado de la jukebox podían volver a activarse, solo porque uno de esos programas estaba mirando el archivo mientras se iniciaba el juego. Ahora el juego deja tal como está un archivo que no puede leer hasta el siguiente inicio, y el registro del juego indica qué archivo era.</li>
+<li><strong>Road to the Show:</strong> si no se puede leer tu partida de carrera, el juego muestra un mensaje y vuelve al menú; no se escribe nada en la partida.</li>
+<li><strong>Una partida ocupada por un momento:</strong> si un programa tiene abierta una partida mientras el juego la lee y la libera antes de que el juego termine, la partida se lee completa y sigue en uso.</li>
+<li><strong>Cargar con varias partidas:</strong> <strong>Data Utility &gt; Load Data</strong> (en inglés en el juego) ahora muestra la lista de tus partidas para que elijas; Círculo no carga nada. Antes, el juego cargaba una de ellas por su cuenta.</li>
+</ul>
+<p><strong>También en esta versión, comprobado con nuestras pruebas pero aún no visto en el juego</strong></p>
+<ul>
+<li>Si falla un guardado, se vuelve a intentar durante hasta 10 segundos; después el juego recibe su propia respuesta de «no hay suficiente espacio» en lugar de esperar para siempre. Al cerrar el juego se esperan hasta 12 segundos a una partida que aún se está escribiendo.</li>
+<li>Diamond Dynasty: la copia de seguridad de tu progreso se mantiene al día aunque cambien otras partes del archivo.</li>
+<li>Importación de cartas: una importación ya no termina como «fallida» cuando otro programa (el iniciador mostrando el progreso de la importación, un antivirus) lee uno de sus archivos en el momento equivocado. Antes, pulsar otra vez la continuaba.</li>
+</ul>
+<h2>Sin probar</h2>
+<ul>
+<li>Una lista de partidas llena: las plantillas todavía tenían sitio con 12 partidas y Franchise con 10, así que no pudimos llegar a ella. No hemos probado a guardar una Franchise manualmente con tantas partidas; si el juego muestra una lista ahí, elige la partida que quieras sustituir.</li>
+<li>Un partido completo de nueve entradas con esta beta. Cinco entradas se jugaron sin problemas.</li>
+<li>Un archivo bloqueado por otro programa solo un momento mientras juegas. Se probaron archivos bloqueados durante toda la sesión y al iniciar.</li>
+</ul>
+<h2>Problemas conocidos</h2>
+<ul>
+<li>Si otro programa bloquea una de las dos copias de tu perfil durante toda una sesión, no se guarda el tiempo de juego de esa sesión. Si la libera durante la sesión, puede perderse en su lugar el tiempo de juego de la sesión anterior.</li>
+<li>Si el servidor local se detiene y no vuelve mientras juegas, Diamond Dynasty muestra un error de red hasta que reinicies el juego.</li>
+<li>En la versión 1.00 sin las imágenes de 1.08, todos los sobres de Headliners muestran la misma portada del disco, la de un sobre antiguo «Topps Standard».</li>
+<li>En Conquest, Run It Back no tiene portada ni vista previa del mapa en el selector porque los archivos del juego no incluyen esas imágenes.</li>
+<li>Para nueve cartas de recompensa cuya edición de 2020 no está en el archivo, se usa la carta del mismo jugador de tus archivos del juego (marcada como sustituta). Son Patrick Corbin y Tyler Glasnow (April), Hector Neris, Alex Wood y Carlos Correa (May), Chipper Jones y Shane Victorino (3rd Inning), la carta Rookie de Andre Dawson y Hanley Ramírez (2nd Inning).</li>
+<li>En Topps Now, los Moments de septiembre muestran «All Rewards Earned» en el panel de recompensas antes de jugarlos. La recompensa es el sobre del conjunto que permite elegir tres cartas.</li>
+<li>El mapa de Conquest no tiene imagen de fondo.</li>
+<li>Los perfiles nuevos ven los tutoriales del juego la primera vez que abren Conquest y Showdown.</li>
+<li>En Showdown, Run It Back usa la imagen de otra campaña en el selector.</li>
+<li>En Play vs CPU, el DH no batea y el lanzador ocupa el noveno turno al bate. Ohtani batea cuando juega en los jardines.</li>
+<li>En la alineación previa al partido, las cartas de lanzadores aparecen como Random Pitcher, incluso si se trata de un jugador de doble función que está en el campo.</li>
+<li>La actualización 1.08 solo se usa para las imágenes. El juego ejecuta la versión 1.00.</li>
+<li>Los Player Programs de Kaline, Hernandez y Dawson muestran una imagen genérica (el juego no tiene imágenes para ellos). Sin las imágenes de 1.08, ocurre lo mismo con Granderson, Gibson y Posada.</li>
+</ul>
+<p>No se incluyen archivos del juego. Respeta las condiciones de Internet Archive y showzone.gg. El código fuente está en <code>server/</code> y <code>engine/</code> en este repositorio.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th align="right">Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show20-emulator-0.1.6-beta.2.zip</td>
+<td align="right">21,842,403</td>
+<td><code>807511a455044f20027a945fe6a654629796e7f532de6a1cf2c1ad8e7b221cb3</code></td>
+</tr>
+<tr>
+<td>show20-server-0.1.6-beta.2.zip</td>
+<td align="right">13,862,752</td>
+<td><code>cb6268c5823437a3ab41225f48ac476d901b8f721ea2c3e1effc7b05ade82eea</code></td>
+</tr>
+<tr>
+<td>show20-profile-0.1.0.zip (unchanged)</td>
+<td align="right">169</td>
+<td><code>c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fuentes de terceros:</strong> <a href="https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218">https://github.com/ChronoRixun/show20-pc/releases/tag/sources-lgpl-20261218</a> (FFmpeg 9.1 y GNU libiconv 1.19.1, LGPL-2.1-or-later; los mismos archivos de biblioteca que en la 0.1.5)</p>
