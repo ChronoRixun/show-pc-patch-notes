@@ -1,0 +1,44 @@
+<p>Actualización beta 0.3.2-beta.4 de MLB The Show 23 en el <a href="https://github.com/ChronoRixun/show-pc-launcher">iniciador show-pc</a> (1.9.11 o más reciente).</p>
+<h2>Novedades</h2>
+<ul>
+<li><strong>Después de un partido de Diamond Dynasty, ves lo que ganaste.</strong> Si con el partido subes de nivel en la ruta de recompensas de XP, la página <strong>Rewards</strong> (recompensas) muestra la carta o el sobre de ese nivel y, arriba, el nivel. La cifra de abajo indica cuántos Stubs ganaste. Las recompensas de otros programas todavía no aparecen ahí, pero sí las recibes.</li>
+<li><strong>La barra de nivel de esa página ahora muestra los datos correctos.</strong> Muestra tu nivel actual y cuánto te falta para llegar al siguiente. Antes mostraba un nivel anterior o se quedaba vacía. <strong>Reward Path Progress</strong> (progreso en la ruta de recompensas) ahora muestra la lista de las próximas recompensas.</li>
+<li><strong>Guardado más seguro cuando otro programa bloquea tus archivos.</strong> Si otro programa, como un antivirus, bloquea tus archivos de guardado, el juego conserva tu guardado más reciente junto al anterior. Después sustituye el anterior por el más reciente, a más tardar cuando cierras el juego. Hasta que vuelvas a guardar, la lista puede seguir mostrando el título y la fecha anteriores. Si el juego se cierra por un error antes de que el guardado más reciente esté en su lugar, puede que te quedes con el anterior.</li>
+<li><strong>Nuestro menú de ajustes ahora deja claro qué pasa con el reescalado.</strong> Ahí aparecían FSR, TAA, los niveles de calidad, la generación de fotogramas y <strong>Output resolution</strong> (resolución de salida), pero nunca tuvieron efecto en este juego. Alguien de la comunidad se dio cuenta. Ahora aparecen en gris y el menú lo indica. En nuestras notas de la 0.3.1-beta.1 dijimos que todavía podías seleccionar FSR 4. Eso también era incorrecto. El propio juego genera la imagen a 1920 x 1080 y suaviza los bordes, así que la imagen y la velocidad siguen igual.</li>
+<li><strong>Unos 130 MB menos de memoria gráfica.</strong> El juego reservaba esa cantidad para un sistema de reescalado que nunca se usaba.</li>
+</ul>
+<h2>Probado</h2>
+<ul>
+<li>Diamond Dynasty: terminamos dos partidos contra la computadora, acortados a una entrada, el segundo con exactamente estos archivos. La página mostró el nombre de la carta que acabábamos de ganar y "Level 16", y la barra de nivel, el XP y los Stubs eran correctos.</li>
+<li>Guardar: guardamos una carrera, una partida de Franquicia y una campaña de March to October sobre partidas anteriores. Luego guardamos una partida de Franquicia veinte veces más, una tras otra. Al volver a iniciar el juego, todo se abrió de nuevo y no quedó nada de más. Lo hicimos con una RTX 5060 Ti, siempre con nuestras propias partidas de prueba.</li>
+<li>Otro programa bloqueando los archivos de la partida: lo probamos en nuestros propios programas de prueba y en el juego MLB The Show 24, pero todavía no en este juego.</li>
+<li>Reescalado: tomamos una foto de la misma escena con cada ajuste. Todas las fotos eran iguales.</li>
+<li>Memoria gráfica: la medimos con una RTX 5060 Ti, en el menú principal y en el vestuario de una carrera, con el sistema de reescalado y sin él.</li>
+<li>Un partido completo de nueve entradas, computadora contra computadora, con exactamente estos archivos: ningún cierre inesperado, y todas las demás partidas quedaron igual.</li>
+<li>El iniciador actualizó la versión estable 0.3.1 y la beta 0.3.2-beta.3 a estos archivos y conservó todas las partidas, el progreso de Diamond Dynasty, las imágenes de las cartas, los ajustes y un mod.</li>
+</ul>
+<h2>Problemas conocidos</h2>
+<ul>
+<li><strong>March to October con una campaña de la versión estable y otra de una Beta:</strong> cada una sigue teniendo derecho al XP adicional solo con el ajuste de Jugar en línea con el que se empezó. No pudimos resolverlo de forma segura.</li>
+<li>El botón <strong>Delete</strong> (eliminar) de la página <strong>File Management</strong> (administración de archivos) del juego todavía no hace nada. Tus partidas siguen igual. No es nuevo.</li>
+<li><strong>Las puertas de recompensa de March to October:</strong> vimos en el juego cómo paga la primera puerta, pero todavía no las siguientes. Es posible que la página del juego siga diciendo que las recompensas se pueden canjear al conectarse en línea. Aun así, se suman enseguida.</li>
+<li>En la lista de un sobre a elegir, todas las cartas dicen "x1", aunque no las tengas. Al abrir el sobre, el número es correcto.</li>
+<li>Una campaña que ya muestra el mensaje "can not be authenticated by this console" (esta consola no puede autenticarla) lo conserva.</li>
+<li>En casos raros, si otro programa tiene bloqueados los dos pequeños archivos de registro de March to October justo mientras se inicia el juego, el juego declara esa campaña sin derecho al XP adicional para siempre. No es nuevo. La partida en sí está bien.</li>
+<li>Si copias tus partidas guardadas de esta versión a una instalación con una Beta anterior, desactiva allí <strong>Jugar en línea</strong> antes de abrir una campaña de March to October.</li>
+<li>Antes de recuperar una copia de seguridad de tus partidas de una versión anterior, aparta la carpeta <strong>user</strong> completa y luego copia dentro la copia de seguridad.</li>
+<li>Probamos la nueva forma de guardar con partidas reales en el juego, pero no hemos cortado la corriente de un PC real en pleno guardado. Guarda una copia de las partidas que te importan.</li>
+<li>El aviso sobre un guardado fallido es nuevo. Si alguna vez aparece aunque tu partida esté bien, cuéntanoslo, por favor.</li>
+<li>Si otro programa bloquea durante más de un segundo, aproximadamente, cualquier archivo de la carpeta de una partida guardada, toda la partida cuenta como ilegible hasta el próximo inicio.</li>
+<li>Si March to October no puede escribir su partida, el juego pregunta <strong>Save Progress &amp; Exit</strong> o <strong>Delete Files</strong>. No elijas <strong>Delete Files</strong>. Cierra el otro programa y vuelve a elegir <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines no puede abrirse, por ejemplo sin la actualización 1.21 o con un mod que reemplaza los menús del juego, el motivo aparece bajo el título "NETWORK ERROR" del propio juego. No tiene nada que ver con tu red.</li>
+<li>Si la descarga de las imágenes de las cartas especiales se interrumpe, el iniciador muestra "Falló la conexión". Tus cartas siguen ahí. Pulsa <strong>Descargar cartas especiales</strong> más tarde para obtener las imágenes que faltan.</li>
+<li>Dos episodios de cada historia no tienen video propio. Se marcan como vistos en cuanto los abres.</li>
+<li>Todavía no hemos jugado un partido en línea entre dos PC con esta versión.</li>
+<li>El jugador que acepta el desafío ve un resumen en blanco después del partido si alguien abandona. El resultado se guarda correctamente.</li>
+<li>Los desafíos de Diamond Dynasty no tienen un botón <strong>Decline</strong> (rechazar). Pulsa <strong>Círculo</strong> para salir.</li>
+</ul>
+<h2>Cómo actualizar</h2>
+<p>En el iniciador, en el canal <strong>Beta</strong>, abre las actualizaciones del juego: <strong>MLB The Show 23 &gt; Ajustes &gt; Actualizaciones</strong> en el iniciador 1.9.16-beta.5 o más reciente, <strong>Ajustes &gt; Actualizaciones</strong> en versiones anteriores como la 1.9.15. Elige <strong>Buscar actualizaciones</strong>, luego <strong>Descargar 0.3.2-beta.4</strong> y <strong>Actualizar archivos del juego</strong>. La descarga ocupa unos 40 MB. Las partidas guardadas, el progreso de Diamond Dynasty, los ajustes y las cartas importadas se conservan.</p>
+<p>Para añadir la actualización 1.21, para Storylines y las imágenes originales de los Showdowns, vuelve a abrir <strong>Configurar</strong> en el iniciador y elige tu <strong>Actualización 1.21</strong>.</p>
+<p>Necesitas tu propia copia del juego. Este proyecto no está afiliado a Sony Interactive Entertainment, San Diego Studio ni MLB, ni cuenta con su respaldo.</p>
