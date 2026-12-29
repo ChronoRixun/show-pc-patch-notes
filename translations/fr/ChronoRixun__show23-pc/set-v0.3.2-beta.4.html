@@ -1,0 +1,52 @@
+<p>Mise à jour bêta 0.3.2-beta.4 de MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.11 et versions ultérieures).</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Après un match Diamond Dynasty, vous voyez ce que vous avez gagné.</strong> Si le jeu vous amène à un nouveau niveau du XP Reward Path, la page <strong>Rewards</strong> affiche la carte ou le pack de ce niveau, avec le niveau au-dessus. Les Stubs sont dans le nombre en dessous. Les récompenses des autres programmes n’y sont pas encore affichées, mais vous les recevez bien.</li>
+<li><strong>La barre de niveau de cette page est correcte.</strong> Elle affiche votre niveau actuel et la distance jusqu’au niveau suivant. Avant, elle affichait un ancien niveau, ou rien du tout. <strong>Reward Path Progress</strong> liste désormais les récompenses qui viennent ensuite.</li>
+<li><strong>Une sauvegarde plus sûre quand un autre programme bloque vos fichiers.</strong> Si un autre programme, comme un antivirus, bloque vos fichiers de sauvegarde, le jeu conserve votre sauvegarde la plus récente à côté de l’ancienne et la met en place plus tard, au plus tard quand vous fermez le jeu. Jusqu’à votre prochaine sauvegarde, la liste peut encore afficher l’ancien titre et l’ancienne date. Si le jeu plante avant que la sauvegarde la plus récente soit en place, vous pouvez vous retrouver avec l’ancienne.</li>
+<li><strong>Notre menu de paramètres est honnête sur l’upscaling.</strong> FSR, TAA, les niveaux de qualité, frame generation et <strong>Output resolution</strong> y étaient listés, mais ils n’ont jamais rien fait dans ce jeu. Un joueur l’a remarqué. Ils sont désormais grisés, et le menu le dit. Nos notes de la 0.3.1-beta.1 indiquaient que vous pouviez encore choisir FSR 4. C’était faux aussi. Le jeu dessine l’image en 1920 x 1080 et lisse lui-même les bords, si bien que votre image et votre fluidité restent les mêmes.</li>
+<li><strong>Environ 130 Mo de mémoire vidéo en moins.</strong> Le jeu gardait cette quantité prête pour un upscaler qui n’a jamais tourné.</li>
+</ul>
+<h2>Tests</h2>
+<ul>
+<li>Diamond Dynasty : deux matchs contre l’ordinateur ont été terminés et réduits à une manche, le second avec exactement ces fichiers. La page a nommé la carte tout juste gagnée, « Level 16 », et la barre de niveau, l’XP et les Stubs étaient corrects.</li>
+<li>Sauvegarde : une carrière, une Franchise et une campagne March to October ont été enregistrées par-dessus d’anciennes sauvegardes, puis une Franchise vingt fois de plus d’affilée. Tout s’est rouvert après un nouveau lancement, et il ne restait rien. C’était sur une RTX 5060 Ti, toujours avec nos propres sauvegardes de test.</li>
+<li>Un autre programme qui bloque les fichiers de sauvegarde : essayé dans nos propres programmes de test et dans le jeu MLB The Show 24, pas encore dans celui-ci.</li>
+<li>Upscaling : la même scène photographiée avec chaque réglage. Toutes les images étaient identiques.</li>
+<li>Mémoire vidéo : mesurée sur une RTX 5060 Ti, dans le menu principal et dans le clubhouse d’une carrière, avec et sans.</li>
+<li>Un match complet de neuf manches, ordinateur contre ordinateur, avec exactement ces fichiers. Aucun plantage et toutes les autres sauvegardes sont restées intactes.</li>
+<li>Le lanceur a mis à jour Stable 0.3.1 et Bêta 0.3.2-beta.3 avec ces fichiers et a conservé toutes les sauvegardes, la progression dans Diamond Dynasty, les images des cartes, les paramètres et un mod.</li>
+</ul>
+<h2>Problèmes connus</h2>
+<ul>
+<li><strong>March to October avec une campagne commencée sur Stable et une autre dans une bêta :</strong> chaque campagne reste admissible aux Bonus XP uniquement avec le réglage de Jouer en ligne choisi au départ. Nous n’avons pas pu résoudre ce problème sans risque.</li>
+<li>Le <strong>Delete</strong> du jeu sur la page <strong>File Management</strong> ne fait encore rien. Vos sauvegardes restent telles quelles. Ce n’est pas nouveau.</li>
+<li><strong>Les Reward Gates de March to October :</strong> nous avons vu le premier Gate verser ses récompenses dans le jeu, mais pas encore les suivants. La page du jeu peut toujours indiquer que les récompenses peuvent être réclamées en se connectant en ligne. Elles sont quand même ajoutées tout de suite.</li>
+<li>Dans la liste d’un Choice Pack, chaque carte indique « x1 », même si vous ne la possédez pas. Quand vous ouvrez le pack, le nombre est correct.</li>
+<li>Une campagne qui affiche déjà le message « can not be authenticated by this console » continue de l’afficher.</li>
+<li>Dans de rares cas, si un autre programme bloque les deux petits fichiers de suivi de March to October au moment précis où le jeu démarre, le jeu déclare définitivement cette campagne « not eligible for Bonus XP ». Ce problème est ancien. La sauvegarde elle-même est intacte.</li>
+<li>Si vous copiez vos sauvegardes de cette version dans une installation avec une bêta plus ancienne, désactivez-y <strong>Jouer en ligne</strong> avant d’ouvrir une campagne March to October.</li>
+<li>Avant de restaurer une copie de vos sauvegardes d’une version antérieure, mettez de côté tout le dossier <strong>user</strong>, puis copiez la sauvegarde à sa place.</li>
+<li>Nous avons testé la nouvelle façon de sauvegarder avec de vraies sauvegardes dans le jeu, mais nous n’avons pas coupé le courant d’un vrai PC en pleine sauvegarde. Gardez une copie des sauvegardes qui comptent pour vous.</li>
+<li>Le message sur l’échec d’une sauvegarde est nouveau. S’il apparaît un jour alors que votre sauvegarde est intacte, dites-le-nous.</li>
+<li>Si un autre programme verrouille un fichier du dossier d’une sauvegarde pendant plus d’environ une seconde, toute la sauvegarde est considérée comme illisible jusqu’au prochain lancement.</li>
+<li>Si March to October ne peut pas écrire sa sauvegarde, le jeu vous propose <strong>Save Progress &amp; Exit</strong> ou <strong>Delete Files</strong>. Ne choisissez pas <strong>Delete Files</strong>. Fermez l’autre programme, puis choisissez à nouveau <strong>Save Progress &amp; Exit</strong>.</li>
+<li>Si Storylines ne peut pas s’ouvrir, par exemple sans la mise à jour 1.21 ou avec un mod qui remplace les menus du jeu, la raison s’affiche sous le titre « NETWORK ERROR » du jeu. Cela n’a rien à voir avec votre réseau.</li>
+<li>Si le téléchargement des images des cartes spéciales s’interrompt, le lanceur indique « La connexion a échoué ». Vos cartes sont toujours là. Cliquez à nouveau sur <strong>Télécharger les cartes spéciales</strong> plus tard pour récupérer les images manquantes.</li>
+<li>Deux épisodes de chaque histoire n’ont pas de vidéo propre. Ils sont cochés dès que vous les ouvrez.</li>
+<li>Nous n’avons pas encore joué de match en ligne entre deux PC avec cette version.</li>
+<li>Le joueur qui accepte le défi voit un récapitulatif de fin de match vide après un abandon. Le résultat est correctement enregistré.</li>
+<li>Les défis Diamond Dynasty n’ont pas de bouton <strong>Decline</strong>. Revenez en arrière avec <strong>Cercle</strong> pour quitter le défi.</li>
+</ul>
+<h2>Mise à jour</h2>
+<p>Dans le lanceur show-pc sur le canal <strong>Bêta</strong>, ouvrez les mises à jour du jeu. Choisissez <strong>MLB The Show 23 &gt; Paramètres &gt; Mises à jour</strong> dans le lanceur 1.9.16-beta.5 et les versions ultérieures, ou <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.3.2-beta.4</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Le téléchargement fait environ 40 Mo. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</p>
+<p>Pour ajouter la mise à jour 1.21 pour Storylines et les images originales de Showdown, choisissez à nouveau <strong>Configurer</strong> dans le lanceur et sélectionnez votre <strong>mise à jour 1.21</strong>.</p>
+<h2>Fichiers</h2>
+<p><code>set.json</code> énumère les fichiers du moteur du jeu, du serveur local et du profil que le lanceur vérifie. <code>SHA256SUMS.txt</code> indique leurs empreintes.</p>
+<p>Vos questions et signalements sont les bienvenus dans la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté Show PC sur Discord</a> ou via les <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulaires de signalement</a>.</p>
+<p>Vous devez posséder votre propre copie du jeu. Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces entités.</p>
+<h2>Code source</h2>
+<ul>
+<li>Le code source du moteur du jeu se trouve à l’étiquette v0.3.2-beta.4, dans engine/ (GPL-2.0-or-later).</li>
+<li>Le code source du serveur se trouve à l’étiquette v0.3.2-beta.4, dans server/.</li>
+</ul>
