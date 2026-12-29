@@ -1,0 +1,46 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.9.11 이상)의 MLB The Show 23 Beta 업데이트 0.3.2-beta.5입니다.</p>
+<h2>새 기능</h2>
+<ul>
+<li><strong>Road to the Show에서 경기 로그에 실제로 상대하지 않은 타자가 더 이상 기록되지 않습니다.</strong> <strong>Player Lock Game Flow</strong>(선수 고정 시 경기 진행 방식)를 <strong>Show Sim Screen</strong>(시뮬레이션 화면 표시)으로 설정하고 투구하거나 일시 정지 메뉴에서 <strong>Next Appearance</strong>(다음 출전)를 선택하면 아직 타석에 들어서지 않은 타자가 기록될 때가 있었습니다. 그 타자가 실제로 타석에 들어서면 투구 수가 실제보다 많게 표시됐습니다. 이 문제는 저희 엔진이 아니라 원래 게임에서 발생합니다. 테스터 한 분이 이 문제를 발견했고 이제 저희 엔진이 게임 실행 중에 바로잡습니다. 게임 파일은 그대로입니다.</li>
+</ul>
+<h2>테스트 결과</h2>
+<ul>
+<li>Road to the Show에서는 저희가 직접 선발 투수로 커리어를 진행하며 홈 경기와 원정 경기를 치렀습니다. <strong>Show Sim Screen</strong>을 사용했고 <strong>Next Appearance</strong>도 연속으로 여러 번 선택했습니다. 경기 로그와 투구 수는 정확했습니다.</li>
+<li>바로 이 파일들로 컴퓨터끼리 9이닝 전체 경기를 진행했습니다. 강제 종료는 없었으며 다른 모든 저장 데이터는 그대로 유지되었습니다.</li>
+<li>Road to the Show에서 <strong>Show Sim Screen</strong>을 사용해 바로 이 파일들로 10이닝짜리 원정 경기를 한 경기 끝까지 치렀습니다. 저희 투수가 상대했던 타자는 모두 경기 로그에 정확히 한 번씩 기록됐고 투수가 공을 던진 모든 이닝에서 시작 시점의 투구 수가 정확했습니다.</li>
+<li>런처로 Stable 0.3.1과 Beta 0.3.2-beta.4에서 이 파일들로 업데이트했습니다. 모든 저장 데이터, Diamond Dynasty 진행 상황, 카드 이미지와 모드 하나가 유지되었습니다.</li>
+</ul>
+<h2>알려진 문제</h2>
+<ul>
+<li>Road to the Show의 수정 사항은 구원 투수, 야수, 투타 겸업 선수로는 아직 테스트해 보지 않았습니다. <strong>Sim to Next Appearance</strong>(다음 출전까지 시뮬레이션)와 <strong>Watch Full Game</strong>(경기 전체 보기)도 아직 테스트해 보지 않았습니다. 이미 치른 경기는 저장된 그대로입니다.</li>
+<li><strong>March to October에서 Stable 캠페인 하나와 Beta 캠페인 하나가 있는 경우:</strong> 각 캠페인은 시작할 때 사용한 Play online 설정에서만 Bonus XP 지급 대상입니다. 안전하게 해결할 방법을 찾지 못했습니다.</li>
+<li>게임의 <strong>File Management</strong> 페이지에서 <strong>Delete</strong>는 아직 작동하지 않습니다. 저장 데이터는 그대로입니다. 기존 문제입니다.</li>
+<li><strong>March to October의 Reward Gates:</strong> 게임에서 첫 번째 단계의 보상이 지급되는 것을 확인했지만 이후 단계는 아직 확인하지 못했습니다. 게임 내 페이지에는 온라인으로 연결하면 보상을 받을 수 있다고 표시될 수 있습니다. 그래도 보상은 바로 지급됩니다.</li>
+<li>Choice Pack 목록에서는 보유 여부와 관계없이 모든 카드가 "x1"로 표시됩니다. 팩을 열면 정확한 수량이 표시됩니다.</li>
+<li>이미 "can not be authenticated by this console" 메시지가 표시되는 캠페인에서는 계속 표시됩니다.</li>
+<li>드물게 게임 시작 순간 다른 프로그램이 March to October의 작은 기록 파일 2개를 사용 중이면 해당 캠페인은 영구적으로 Bonus XP 지급 대상에서 제외되며 "not eligible for Bonus XP"라고 표시됩니다. 기존 문제입니다. 저장 데이터 자체는 정상입니다.</li>
+<li>이 버전의 저장 데이터를 이전 Beta가 설정된 곳으로 복사했다면 March to October 캠페인을 열기 전에 그곳에서 <strong>Play online</strong>을 끄세요.</li>
+<li>이전 버전의 저장 데이터 백업을 복원하기 전에 <strong>user</strong> 폴더 전체를 다른 곳으로 옮긴 뒤 백업을 복사하세요.</li>
+<li>게임에서 실제 저장 데이터로 새 저장 방식을 테스트했지만 저장 도중 실제 PC의 전원을 끊어 보지는 않았습니다. 중요한 저장 데이터의 복사본을 보관하세요.</li>
+<li>저장 실패 메시지는 이번에 새로 추가됐습니다. 저장 데이터가 정상인데도 이 메시지가 표시되면 알려 주세요.</li>
+<li>저장 데이터 폴더의 파일 하나라도 다른 프로그램이 약 1초 넘게 잠그면 다음 실행까지 해당 저장 데이터 전체를 읽을 수 없는 것으로 처리합니다.</li>
+<li>March to October에서 저장할 수 없으면 게임이 <strong>Save Progress &amp; Exit</strong> 또는 <strong>Delete Files</strong>를 선택하라고 합니다. <strong>Delete Files</strong>를 선택하지 마세요. 다른 프로그램을 닫고 <strong>Save Progress &amp; Exit</strong>를 다시 선택하세요.</li>
+<li>1.21 업데이트가 없거나 게임 메뉴를 교체하는 모드를 사용하는 경우처럼 Storylines를 열 수 없으면 게임 자체의 "NETWORK ERROR" 제목 아래에 이유가 표시됩니다. 네트워크와는 관계없습니다.</li>
+<li>특별 카드 이미지 다운로드가 도중에 중단되면 런처에 "The connection failed"가 표시됩니다. 카드는 그대로 남아 있습니다. 나중에 <strong>Download special cards</strong>를 다시 눌러 누락된 이미지를 받으세요.</li>
+<li>각 이야기에는 전용 영상이 없는 에피소드가 2개씩 있습니다. 열자마자 완료로 표시됩니다.</li>
+<li>이 버전에서 PC 두 대 간 온라인 경기는 아직 플레이하지 않았습니다.</li>
+<li>대전 신청을 수락한 플레이어는 경기 도중 누군가 나가면 빈 경기 요약 화면을 보게 됩니다. 결과는 정상적으로 저장됩니다.</li>
+<li>Diamond Dynasty 대전 신청에는 <strong>Decline</strong> 버튼이 없습니다. <strong>Circle</strong>로 뒤로 돌아가면 나갈 수 있습니다.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<p>show-pc 런처의 <strong>Beta</strong> 채널에서 게임 업데이트를 여세요. 런처 1.9.16-beta.5 이상에서는 <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong>, 1.9.15 같은 이전 버전에서는 <strong>Settings &gt; Updates</strong>로 이동하세요. <strong>Check for updates</strong>, <strong>Download 0.3.2-beta.5</strong>, <strong>Update engine and server</strong> 순으로 선택하세요. 다운로드 크기는 0.3.2-beta.4에서 업데이트하면 약 20 MB, Stable 0.3.1에서 업데이트하면 약 40 MB입니다. 저장 데이터, Diamond Dynasty 진행 상황, 설정과 가져온 카드는 그대로 유지됩니다.</p>
+<p>Storylines를 플레이하고 Showdown 원본 이미지를 사용하기 위해 1.21 업데이트를 추가하려면 런처에서 <strong>Set up</strong>을 다시 실행하고 보유한 <strong>1.21 update</strong>를 선택하세요.</p>
+<h2>파일</h2>
+<p><code>set.json</code>에는 런처가 확인하는 게임 엔진, 로컬 서버 및 프로필 파일 목록이 있습니다. <code>SHA256SUMS.txt</code>에는 해당 파일의 해시가 있습니다.</p>
+<p><a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 Show PC Community</a> 또는 <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">문제 신고 양식</a>을 통해 질문이나 제보를 보내 주세요.</p>
+<p>게임은 직접 보유하고 있어야 합니다. 이 프로젝트는 Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다.</p>
+<h2>소스</h2>
+<ul>
+<li>게임 엔진 소스는 v0.3.2-beta.5 태그의 engine/에 있습니다(GPL-2.0-or-later).</li>
+<li>서버 소스는 v0.3.2-beta.5 태그의 server/에 있습니다.</li>
+</ul>
