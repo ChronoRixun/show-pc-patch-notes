@@ -1,0 +1,82 @@
+<p>Windows용 MLB The Show 26 0.1.19-beta.4는 직접 보유한 PS5 게임(<code>PPSA30630</code>, 업데이트 <code>01.018.000</code>)으로 실행됩니다. 다운로드에는 게임 파일이 전혀 포함되지 않습니다.</p>
+<p><strong>이번 소규모 Beta는 AMD Radeon 그래픽 카드를 위한 버전입니다.</strong> 일부 카드에서는 메뉴가 나오기도 전에 게임이 셰이더를 준비하다가 강제 종료됐습니다.</p>
+<h2>수정 사항</h2>
+<ul>
+<li><strong>이제 해당 카드에서도 셰이더를 준비하는 도중 게임이 강제 종료되는 문제는 해결됐을 것으로 보입니다.</strong> 그래픽 드라이버가 아주 큰 셰이더 1개를 만드는 도중에 게임이 강제 종료됐습니다. Kelvin Quida가 문제를 추적해 찾아내고 수정 코드를 작성했습니다. 이 수정 코드를 적용한 뒤 Radeon RX 6650 XT에서 게임이 셰이더 준비를 마치고 경기를 시작했습니다.</li>
+<li>그래픽 드라이버가 셰이더를 만들다가 여전히 강제 종료된다면 이제 로그에 그 셰이더의 이름이 표시될 것으로 보입니다. <strong>이런 문제가 발생하면 로그를 보내 주세요.</strong></li>
+</ul>
+<h2>참고 사항</h2>
+<ul>
+<li>저희는 AMD 그래픽 카드를 보유하고 있지 않습니다. 이번 버전은 NVIDIA 그래픽 카드로 테스트했습니다. RTX 5060 Ti로 2경기를 끝까지 플레이했고 RTX 5070으로는 1경기를 더 짧게 플레이했습니다. 게임이 강제 종료되지 않았고 선수들의 모습도 정상입니다.</li>
+<li>이번 수정으로 게임이 더 빨라지지는 않습니다.</li>
+<li>업데이트 후 처음 실행할 때 게임이 셰이더를 한 번 더 준비합니다. 대부분은 몇 초면 끝납니다. 새로 설치한 경우에는 1분 이상 걸리며 AMD 그래픽 카드에서도 그만큼 걸릴 수 있습니다.</li>
+<li><a href="https://github.com/ChronoRixun/show26-pc/releases/tag/v0.1.19-beta.3">0.1.19-beta.3</a>의 모든 내용이 이번 버전에도 포함되어 있습니다.</li>
+</ul>
+<h2>설치 방법</h2>
+<p>이 Beta는 런처의 Beta 채널에서만 제공됩니다. MLB The Show 26 &gt; Settings &gt; Updates를 열고 Beta를 선택하세요. 0.1.19-beta.3에서 업데이트하면 다운로드 용량은 약 189 MB입니다. 런처 1.9.16-beta.7 이상을 사용해 주세요.<br>
+저장 데이터와 팀은 그대로 유지됩니다. 이전 버전으로 돌아가려면 같은 곳에서 Stable을 선택하세요.</p>
+<h2>알려진 제한 사항</h2>
+<p><a href="https://github.com/ChronoRixun/show26-pc/releases/tag/v0.1.19-beta.3">0.1.19-beta.3</a>의 알려진 제한 사항도 그대로 적용됩니다.</p>
+<h2>다운로드</h2>
+<ul>
+<li><strong>런처 1.4.0 이상</strong>에서는 <code>set.json</code>을 사용해 필요한 부분만 다운로드합니다.</li>
+<li><strong>런처 1.2.1–1.3.x 및 수동 설치</strong>에서는 <code>show26-pc-0.1.19-beta.4.zip</code>과 <code>show26-set.json</code>을 함께 사용합니다.</li>
+<li><strong>소스</strong>는 <code>show26-source-0.1.19-beta.4.zip</code>에서 확인할 수 있습니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th align="right">바이트</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>set.json</code></td>
+<td align="right">1,248</td>
+<td><code>91759436eda541a20b54dab51c06eefdc001f057342c4c6690fb073aba846930</code></td>
+</tr>
+<tr>
+<td><code>show26-content-0.1.15-beta.7.zip</code></td>
+<td align="right">30,713</td>
+<td><code>112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb</code></td>
+</tr>
+<tr>
+<td><code>show26-pc-0.1.19-beta.4.zip</code></td>
+<td align="right">530,422,319</td>
+<td><code>326c8729e3361bce2a488f2b49db73e0130bd1ad1dcb4488643ba90ace1f6558</code></td>
+</tr>
+<tr>
+<td><code>show26-python-0.1.7.zip</code></td>
+<td align="right">20,007,335</td>
+<td><code>c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0</code></td>
+</tr>
+<tr>
+<td><code>show26-runtime-0.1.19-beta.4.zip</code></td>
+<td align="right">187,808,881</td>
+<td><code>62b13636b3f6e3580c4184ea4229ddf2d7549c5407efc3bf2bb92ad7dc3f06b7</code></td>
+</tr>
+<tr>
+<td><code>show26-server-0.1.19-beta.3.zip</code></td>
+<td align="right">331,710</td>
+<td><code>7a3f74e98a207fb6bafc6db295eadc159a414f78a3f0249f33c129022aa1fee3</code></td>
+</tr>
+<tr>
+<td><code>show26-set.json</code></td>
+<td align="right">283</td>
+<td><code>ea8540fa07622bd2c028fb3e73f1505016d9e990d5787f366851a9442c726519</code></td>
+</tr>
+<tr>
+<td><code>show26-source-0.1.19-beta.4.zip</code></td>
+<td align="right">321,321,054</td>
+<td><code>e02d97ae0a4ea7b4fda32d3a7a732b454711ad3843b33b806941844961ddc087</code></td>
+</tr>
+<tr>
+<td><code>show26-tools-0.1.19-beta.4.zip</code></td>
+<td align="right">888,798</td>
+<td><code>a0121557a2598ed89d9a2510d2c548c48ac2d88c84176fb239c4df70863fe970</code></td>
+</tr>
+</tbody>
+</table>
+<p>도움말과 소식은 <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">The Show PC Community Discord</a>에서 확인하세요.</p>
