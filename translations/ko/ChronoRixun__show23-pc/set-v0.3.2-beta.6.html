@@ -1,0 +1,57 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.9.11 이상)의 MLB The Show 23 Beta 업데이트 0.3.2-beta.6입니다.</p>
+<h2>새 기능</h2>
+<ul>
+<li><strong>Manage Squad에서 선수 이동</strong> 이제 수비 화면에서 두 선수의 자리를 바꾸면 수비 위치만 바뀌고 타순은 그대로입니다. 타순 화면에서는 두 선수의 타순만 바뀌고 수비 위치는 그대로입니다. 전에는 반대로 작동했습니다.</li>
+<li><strong>스쿼드 저장</strong> Diamond Dynasty에서 스쿼드를 최대 4개까지 저장할 수 있습니다. 각 스쿼드에 이름을 붙이고 스쿼드를 복사하거나 다른 스쿼드로 전환할 수 있습니다. <strong>Delete</strong>를 선택하면 확인 절차 없이 스쿼드가 바로 삭제됩니다. 스쿼드가 1개뿐이면 삭제할 수 없습니다.</li>
+<li><strong>Lineup</strong> 이제 <strong>OVR</strong> 열에 0 대신 각 선수의 종합 능력치가 표시됩니다.</li>
+<li><strong>Rewards</strong> 이제 오프라인 경기 후 이 페이지에 다른 프로그램에서 획득한 카드와 팩의 이름도 표시됩니다.</li>
+<li><strong>Moments</strong> 다시 도전하면 해당 Moment의 제목이 다시 표시됩니다. 목표에는 몇 점을 내야 하는지, 몇 아웃이 되면 도전이 끝나는지 표시됩니다.</li>
+</ul>
+<h2>테스트 결과</h2>
+<p>12월 30일에 RTX 5060 Ti를 장착한 PC 1대에서 게임을 실행해 다음과 같이 테스트했습니다.</p>
+<ul>
+<li>두 선수의 수비 위치를 바꾸고 타순이 그대로인지 확인했습니다. 이어서 두 타자의 타순을 바꾸고 수비 위치가 그대로인지 확인했습니다.</li>
+<li>스쿼드를 만들고 복사하고 이름을 바꾸고 다른 스쿼드로 전환했습니다. 스쿼드 1개에서만 선수 1명을 교체하고 사용 중이 아닌 스쿼드 1개를 삭제했습니다. 세 번째 스쿼드로 컴퓨터와 경기를 시작했을 때 1번부터 9번 타자까지 라인업이 정확했습니다.</li>
+<li>첫 경기 후 <strong>Rewards</strong>에서 팩 위에 <strong>Career Tribute</strong>가 표시됐고 팩 1개를 받았습니다. 두 번째 경기 후에는 그 팩의 이름이 다시 표시되지 않았고 팩도 다시 지급되지 않았습니다. 두 경기 모두 XP와 Stubs가 정확하게 합산됐습니다.</li>
+<li>Road to the Show에서 투타 겸업 선수가 5⅔이닝을 던졌습니다. 투구 수는 0에서 46까지 빠짐없이 올라갔고 타순도 정확했습니다. 다른 경기에서는 2이닝 동안 경기 로그와 전광판을 비교했고 내용이 일치했습니다.</li>
+<li><strong>WBC Walk-Off</strong>에 다시 도전하자 같은 제목이 다시 표시됐습니다. 두 줄에 각각 “Score 2 runs”와 “Fails at 3 outs”라고 표시됐습니다.</li>
+<li>Road to the Show에서 선발 투수로 <strong>Watch Full Game</strong>(경기 전체 보기)을 선택했습니다. 2이닝을 마치고 3회 초반까지 투구 수는 15개에 이르렀고 경기 로그에는 각 타자가 한 번씩 기록됐습니다.</li>
+<li>스쿼드 3개를 둔 채 게임을 다시 시작하자 세 스쿼드 모두 그대로였고 사용 중인 스쿼드도 같았습니다. 사용 중인 스쿼드를 삭제하자 다른 스쿼드로 전환됐습니다. 사용 중이 아닌 스쿼드도 게임에서 최적의 구성으로 자동 편성해 봤고 벤치 선수 1명과 선발 투수 1명의 자리도 옮겼습니다.</li>
+</ul>
+<p>두 번째 스쿼드로 한 경기를 끝까지 치르는 것과 캡틴이 있는 스쿼드는 아직 테스트해 보지 않았습니다. AMD나 Intel 그래픽 카드에서도 이 버전을 테스트하지 않았습니다.</p>
+<h2>알려진 문제</h2>
+<ul>
+<li>Jeremy Peña처럼 이름에 발음 구별 기호가 있는 일부 선수는 Diamond Dynasty 경기에서 본인 얼굴 대신 공용 얼굴로 나올 때가 있습니다. 기존 문제이며 수정 중입니다.</li>
+<li>Road to the Show에서 타석 도중 수비에 들어가면 팀 동료의 투구 수에 그 전에 던진 공이 빠질 때가 있습니다. 이미 치른 경기는 저장된 그대로입니다.</li>
+<li>Stable 캠페인 하나와 Beta 캠페인 하나가 있는 경우 각 캠페인은 시작할 때 사용한 <strong>Play online</strong> 설정에서만 Bonus XP 지급 대상입니다.</li>
+<li><strong>Delete</strong>는 <strong>File Management</strong>에서 선택해도 저장 데이터를 삭제하지 않습니다.</li>
+<li>March to October에서는 게임에서 온라인으로 연결하라고 해도 보상은 바로 지급됩니다. 첫 번째 Reward Gate는 확인했습니다.</li>
+<li>Choice Pack을 열기 전에는 모든 카드가 “x1”로 표시됩니다. 팩을 열면 보유 수량이 표시됩니다.</li>
+<li>이미 “can not be authenticated by this console” 메시지가 표시되는 캠페인에서는 계속 표시됩니다.</li>
+<li>게임 시작 시 다른 프로그램이 March to October의 기록 파일 2개를 모두 잠그면 해당 캠페인은 영구적으로 Bonus XP 지급 대상에서 제외될 수 있습니다. 저장 데이터 자체는 정상입니다.</li>
+<li>복사해 둔 March to October 캠페인을 이전 Beta에서 열려면 먼저 그곳에서 <strong>Play online</strong>을 끄세요.</li>
+<li>이전 백업을 복원하려면 먼저 <strong>user</strong> 폴더 전체를 다른 곳으로 옮기세요. 그다음 백업을 복사하세요.</li>
+<li>중요한 저장 데이터의 백업을 보관하세요. 저장 도중 전원이 끊기는 경우는 테스트해 보지 않았습니다.</li>
+<li>저장 데이터가 정상인데도 저장 실패 경고가 표시되면 알려 주세요.</li>
+<li>다른 프로그램이 파일 하나를 약 1초 넘게 잠그면 게임을 다시 시작할 때까지 해당 저장 데이터를 읽지 못할 수 있습니다.</li>
+<li>March to October에서 저장할 수 없으면 다른 프로그램을 닫고 <strong>Save Progress &amp; Exit</strong>를 다시 선택하세요. <strong>Delete Files</strong>는 선택하지 마세요.</li>
+<li>Storylines를 열 수 없으면 “NETWORK ERROR” 아래에서 이유를 확인하세요. 1.21 업데이트가 설치되어 있는지, 메뉴를 교체하는 모드를 사용 중인지 확인하세요.</li>
+<li>이미지 다운로드가 중단돼도 특별 카드는 그대로 남아 있습니다. 나중에 <strong>Download special cards</strong>를 다시 눌러 누락된 이미지를 받으세요.</li>
+<li>각 이야기에는 영상이 없는 에피소드가 2개씩 있습니다. 열면 게임에서 시청 완료로 표시합니다.</li>
+<li>이 버전에서 PC 두 대 간 온라인 경기는 아직 플레이하지 않았습니다.</li>
+<li>누군가 경기에서 나가면 대전 신청을 수락한 플레이어는 빈 경기 요약 화면을 보게 됩니다. 결과는 저장됩니다.</li>
+<li>Diamond Dynasty 대전 신청에는 <strong>Decline</strong> 버튼이 없습니다. <strong>Circle</strong>을 눌러 나가세요.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<p>show-pc 런처의 <strong>Beta</strong> 채널에서 게임 업데이트를 여세요. 런처 1.9.16-beta.5 이상에서는 <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong>, 1.9.15 같은 이전 버전에서는 <strong>Settings &gt; Updates</strong>로 이동하세요. <strong>Check for updates</strong>, <strong>Download 0.3.2-beta.6</strong>, <strong>Update engine and server</strong> 순으로 선택하세요. 다운로드 크기는 0.3.2-beta.5에서 업데이트하면 약 20 MB, Stable 0.3.1에서 업데이트하면 약 40 MB입니다. 저장 데이터, Diamond Dynasty 진행 상황, 설정과 가져온 카드는 그대로 유지됩니다.</p>
+<p><strong>이전 버전으로 돌아가기</strong> 이 버전에서 처음으로 <strong>Play</strong>를 누르기 전까지는 런처에서 <strong>Restore previous engine and server</strong>(이전 엔진과 서버 복원)를 사용할 수 있습니다. 그 후에는 런처에서 이전 버전으로 돌아갈 수 없습니다.</p>
+<p>Storylines를 플레이하고 Showdown 원본 이미지를 사용하기 위해 1.21 업데이트를 추가하려면 런처에서 <strong>Set up</strong>을 다시 실행하고 보유한 <strong>1.21 update</strong>를 선택하세요.</p>
+<h2>파일</h2>
+<p>로컬 서버만 변경됐습니다. 다운로드에는 게임 엔진과 프로필 파일도 포함됩니다.</p>
+<p><a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 Show PC Community</a> 또는 <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">문제 신고 양식</a>을 통해 질문이나 제보를 보내 주세요.</p>
+<p>게임은 직접 보유하고 있어야 합니다. 이 프로젝트는 Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다.</p>
+<h2>소스</h2>
+<ul>
+<li>게임 엔진 소스는 v0.3.2-beta.6 태그의 engine/에 있습니다(GPL-2.0-or-later).</li>
+<li>서버 소스는 v0.3.2-beta.6 태그의 server/에 있습니다.</li>
+</ul>
