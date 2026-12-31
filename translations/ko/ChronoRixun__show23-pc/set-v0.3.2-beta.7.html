@@ -1,0 +1,48 @@
+<p><a href="https://github.com/ChronoRixun/show-pc-launcher">show-pc launcher</a>(1.9.11 이상)의 MLB The Show 23 Beta 업데이트 0.3.2-beta.7입니다.</p>
+<h2>새 기능</h2>
+<ul>
+<li><strong>AMD 그래픽 카드에서 특정 표면이 화면에 나타날 때 게임이 튕기는 문제에 대한 수정 사항입니다.</strong> 일부 AMD 그래픽 카드에서는 Oriole Park 등에서 경기가 시작되기 직전에 그래픽 오류로 Show 23이 멈출 때가 있었습니다. 이 문제를 제보하고 원인을 찾아 수정 코드를 작성해 주신 <strong>GiulioFreitaS</strong>님께 감사드립니다. 수정 코드를 작성한 플레이어에 따르면 이 코드를 적용하면 게임이 실행된다고 합니다. 저희는 아직 AMD 그래픽 카드에서 직접 테스트해 보지 못했습니다. AMD 그래픽 카드가 있다면 실행 결과를 알려 주세요.</li>
+</ul>
+<h2>테스트 결과</h2>
+<ul>
+<li>RTX 5060 Ti를 사용해 Oriole Park에서 1이닝을 플레이했습니다. 화면은 정상으로 보였습니다.</li>
+<li>AMD 기능을 켜고 게임의 모든 셰이더를 엔진의 셰이더 변환 프로그램으로 처리해 봤습니다. 전에는 셰이더 1개를 변환할 때 처리가 중단됐지만 이제는 모두 끝까지 처리됩니다. NVIDIA 그래픽 카드용 변환 결과는 전과 같습니다.</li>
+</ul>
+<p>두 번째 스쿼드로 한 경기를 끝까지 치르는 것과 캡틴이 있는 스쿼드는 아직 테스트해 보지 않았습니다. AMD나 Intel 그래픽 카드에서도 이 버전을 테스트하지 않았습니다.</p>
+<p>Diamond Dynasty에서 <strong>Delete</strong>를 선택하면 확인 절차 없이 스쿼드가 바로 삭제됩니다. 스쿼드가 1개뿐이면 삭제할 수 없습니다.</p>
+<h2>알려진 문제</h2>
+<ul>
+<li>Jeremy Peña처럼 이름에 발음 구별 기호가 있는 일부 선수는 Diamond Dynasty 경기에서 본인 얼굴 대신 공용 얼굴로 나올 때가 있습니다. 기존 문제이며 수정 중입니다.</li>
+<li>Road to the Show에서 타석 도중 수비에 들어가면 팀 동료의 투구 수에 그 전에 던진 공이 빠질 때가 있습니다. 이미 치른 경기는 저장된 그대로입니다.</li>
+<li>Stable 캠페인 하나와 Beta 캠페인 하나가 있는 경우 각 캠페인은 시작할 때 사용한 <strong>Play online</strong> 설정에서만 Bonus XP 지급 대상입니다.</li>
+<li><strong>Delete</strong>는 <strong>File Management</strong>에서 선택해도 저장 데이터를 삭제하지 않습니다.</li>
+<li>March to October에서는 게임에서 온라인으로 연결하라고 해도 보상은 바로 지급됩니다. 첫 번째 Reward Gate는 확인했습니다.</li>
+<li>Choice Pack을 열기 전에는 모든 카드가 “x1”로 표시됩니다. 팩을 열면 보유 수량이 표시됩니다.</li>
+<li>이미 “can not be authenticated by this console” 메시지가 표시되는 캠페인에서는 계속 표시됩니다.</li>
+<li>게임 시작 시 다른 프로그램이 March to October의 기록 파일 2개를 모두 잠그면 해당 캠페인은 영구적으로 Bonus XP 지급 대상에서 제외될 수 있습니다. 저장 데이터 자체는 정상입니다.</li>
+<li>복사해 둔 March to October 캠페인을 이전 Beta에서 열려면 먼저 그곳에서 <strong>Play online</strong>을 끄세요.</li>
+<li>이전 백업을 복원하려면 먼저 <strong>user</strong> 폴더 전체를 다른 곳으로 옮기세요. 그다음 백업을 복사하세요.</li>
+<li>중요한 저장 데이터의 백업을 보관하세요. 저장 도중 전원이 끊기는 경우는 테스트해 보지 않았습니다.</li>
+<li>저장 데이터가 정상인데도 저장 실패 경고가 표시되면 알려 주세요.</li>
+<li>다른 프로그램이 파일 하나를 약 1초 넘게 잠그면 게임을 다시 시작할 때까지 해당 저장 데이터를 읽지 못할 수 있습니다.</li>
+<li>March to October에서 저장할 수 없으면 다른 프로그램을 닫고 <strong>Save Progress &amp; Exit</strong>를 다시 선택하세요. <strong>Delete Files</strong>는 선택하지 마세요.</li>
+<li>Storylines를 열 수 없으면 “NETWORK ERROR” 아래에서 이유를 확인하세요. 1.21 업데이트가 설치되어 있는지, 메뉴를 교체하는 모드를 사용 중인지 확인하세요.</li>
+<li>이미지 다운로드가 중단돼도 특별 카드는 그대로 남아 있습니다. 나중에 <strong>Download special cards</strong>를 다시 눌러 누락된 이미지를 받으세요.</li>
+<li>각 이야기에는 영상이 없는 에피소드가 2개씩 있습니다. 열면 게임에서 시청 완료로 표시합니다.</li>
+<li>이 버전에서 PC 두 대 간 온라인 경기는 아직 플레이하지 않았습니다.</li>
+<li>누군가 경기에서 나가면 대전 신청을 수락한 플레이어는 빈 경기 요약 화면을 보게 됩니다. 결과는 저장됩니다.</li>
+<li>Diamond Dynasty 대전 신청에는 <strong>Decline</strong> 버튼이 없습니다. <strong>Circle</strong>을 눌러 나가세요.</li>
+</ul>
+<h2>업데이트 방법</h2>
+<p>show-pc 런처의 <strong>Beta</strong> 채널에서 게임 업데이트를 여세요. 런처 1.9.16-beta.5 이상에서는 <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong>, 1.9.15 같은 이전 버전에서는 <strong>Settings &gt; Updates</strong>로 이동하세요. <strong>Check for updates</strong>, <strong>Download 0.3.2-beta.7</strong>, <strong>Update engine and server</strong> 순으로 선택하세요. 다운로드 크기는 0.3.2-beta.6에서 업데이트하면 약 20 MB, Stable 0.3.1에서 업데이트하면 약 40 MB입니다. 저장 데이터, Diamond Dynasty 진행 상황, 설정과 가져온 카드는 그대로 유지됩니다.</p>
+<p><strong>이전 버전으로 돌아가기</strong> 이 버전에서 처음으로 <strong>Play</strong>를 누르기 전까지는 런처에서 <strong>Restore previous engine and server</strong>(이전 엔진과 서버 복원)를 사용할 수 있습니다. 그 후에는 런처에서 이전 버전으로 돌아갈 수 없습니다.</p>
+<p>Storylines를 플레이하고 Showdown 원본 이미지를 사용하기 위해 1.21 업데이트를 추가하려면 런처에서 <strong>Set up</strong>을 다시 실행하고 보유한 <strong>1.21 update</strong>를 선택하세요.</p>
+<h2>파일</h2>
+<p>엔진만 변경됐습니다. 서버와 프로필은 beta.6과 같습니다.</p>
+<p><a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">Discord의 Show PC Community</a> 또는 <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">문제 신고 양식</a>을 통해 질문이나 제보를 보내 주세요.</p>
+<p>게임은 직접 보유하고 있어야 합니다. 이 프로젝트는 Sony Interactive Entertainment, San Diego Studio 또는 MLB와 제휴 관계가 없으며 이들의 보증을 받지 않았습니다.</p>
+<h2>소스</h2>
+<ul>
+<li>게임 엔진 소스는 v0.3.2-beta.7 태그의 engine/에 있습니다(GPL-2.0-or-later).</li>
+<li>서버 소스는 v0.3.2-beta.7 태그의 server/에 있습니다.</li>
+</ul>

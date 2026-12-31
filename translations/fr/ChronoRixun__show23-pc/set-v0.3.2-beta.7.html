@@ -1,0 +1,48 @@
+<p>Mise à jour bêta 0.3.2-beta.7 de MLB The Show 23 dans le <a href="https://github.com/ChronoRixun/show-pc-launcher">lanceur show-pc</a> (1.9.11 et versions ultérieures).</p>
+<h2>Nouveautés</h2>
+<ul>
+<li><strong>Cartes graphiques AMD : correction d’un plantage à l’apparition de certaines surfaces.</strong> Sur certaines cartes AMD, Show 23 pouvait s’arrêter avec une erreur graphique, juste avant le début d’un match, par exemple à Oriole Park. Merci à <strong>GiulioFreitaS</strong>, qui a signalé le plantage, trouvé la cause et écrit le correctif. La personne qui a écrit ce correctif dit que le jeu fonctionne avec. Nous n’avons pas pu le tester nous-mêmes sur une carte AMD. Si vous en avez une, dites-nous comment ça se passe.</li>
+</ul>
+<h2>Tests</h2>
+<ul>
+<li>Sur une RTX 5060 Ti, nous avons joué une manche à Oriole Park. L’image était correcte.</li>
+<li>Nous avons fait passer tous les shaders du jeu par le traducteur du moteur, avec les fonctions d’AMD activées. Avant, l’un d’eux s’arrêtait ; maintenant, aucun ne s’arrête. Pour les cartes NVIDIA, les résultats sont les mêmes qu’avant.</li>
+</ul>
+<p>Non testé : un match complet avec une deuxième équipe, une équipe avec un capitaine, et cette version sur des cartes graphiques AMD ou Intel.</p>
+<p>Dans Diamond Dynasty, <strong>Delete</strong> (supprimer) retire immédiatement une équipe sans demander de confirmation. Vous ne pouvez pas supprimer votre unique équipe.</p>
+<h2>Problèmes connus</h2>
+<ul>
+<li>Certains joueurs dont le nom comporte un accent, comme Jeremy Peña, peuvent avoir un visage générique dans les matchs de Diamond Dynasty. Ce n’est pas nouveau, et nous y travaillons.</li>
+<li>Dans Road to the Show, si vous entrez sur le terrain en plein passage au bâton, le nombre de lancers de votre coéquipier peut ne pas compter les lancers précédents. Les matchs que vous avez déjà joués conservent leurs résultats sauvegardés.</li>
+<li>Si vous avez une campagne Stable et une campagne Bêta, chacune ne gagne des Bonus XP qu’avec son réglage <strong>Jouer en ligne</strong> d’origine.</li>
+<li><strong>Delete</strong> dans <strong>File Management</strong> laisse la sauvegarde en place.</li>
+<li>Les récompenses de March to October arrivent tout de suite, même si le jeu indique de se connecter en ligne. Nous avons vérifié le premier Reward Gate.</li>
+<li>Chaque carte d’un Choice Pack indique « x1 » tant que vous n’ouvrez pas le pack. Vous voyez ensuite combien vous en possédez.</li>
+<li>Une campagne qui indique déjà « can not be authenticated by this console » conserve ce message.</li>
+<li>Si un autre programme bloque les deux fichiers de suivi de March to October au démarrage, la campagne peut perdre définitivement les Bonus XP. La sauvegarde reste intacte.</li>
+<li>Avant d’ouvrir une campagne March to October copiée dans une bêta plus ancienne, désactivez-y <strong>Jouer en ligne</strong>.</li>
+<li>Pour restaurer une copie de sauvegarde plus ancienne, mettez d’abord de côté tout le dossier <strong>user</strong>, puis copiez la sauvegarde à sa place.</li>
+<li>Gardez une copie de vos sauvegardes importantes. Nous n’avons pas testé une coupure de courant pendant une sauvegarde.</li>
+<li>Si vous voyez un avertissement d’échec de sauvegarde alors que votre sauvegarde est intacte, dites-le-nous.</li>
+<li>Si un autre programme verrouille un fichier pendant plus d’environ une seconde, le jeu peut ne pas réussir à lire cette sauvegarde jusqu’à ce que vous redémarriez.</li>
+<li>Si March to October ne peut pas sauvegarder, fermez l’autre programme et choisissez à nouveau <strong>Save Progress &amp; Exit</strong>. Évitez <strong>Delete Files</strong>.</li>
+<li>Si Storylines ne peut pas s’ouvrir, regardez la raison sous « NETWORK ERROR ». Vérifiez la mise à jour 1.21 ou la présence d’un mod qui remplace les menus.</li>
+<li>Si le téléchargement des images s’interrompt, vos cartes spéciales restent en sécurité. Choisissez à nouveau <strong>Télécharger les cartes spéciales</strong> plus tard pour récupérer les images manquantes.</li>
+<li>Deux épisodes par histoire n’ont pas de vidéo. Le jeu les marque comme vus quand vous les ouvrez.</li>
+<li>Nous devons encore essayer un match en ligne entre deux PC avec cette version.</li>
+<li>Après un abandon, le joueur qui a accepté le défi voit un récapitulatif vide. Le résultat est enregistré.</li>
+<li>Les défis Diamond Dynasty n’ont pas de bouton <strong>Decline</strong>. Appuyez sur <strong>Cercle</strong> pour quitter.</li>
+</ul>
+<h2>Mise à jour</h2>
+<p>Dans le lanceur show-pc sur le canal <strong>Bêta</strong>, ouvrez les mises à jour du jeu : <strong>MLB The Show 23 &gt; Paramètres &gt; Mises à jour</strong> dans le lanceur 1.9.16-beta.5 et les versions ultérieures, <strong>Paramètres &gt; Mises à jour</strong> dans les versions antérieures comme la 1.9.15. Choisissez <strong>Rechercher des mises à jour</strong>, puis <strong>Télécharger 0.3.2-beta.7</strong> et <strong>Mettre à jour les fichiers du jeu</strong>. Le téléchargement fait environ 20 Mo si vous venez de la version 0.3.2-beta.6, et environ 40 Mo si vous venez de la version Stable 0.3.1. Vos sauvegardes, votre progression dans Diamond Dynasty, vos paramètres et vos cartes importées restent en place.</p>
+<p><strong>Revenir en arrière :</strong> <strong>Restaurer le moteur et le serveur précédents</strong> dans le lanceur fonctionne jusqu’à ce que vous appuyiez sur <strong>Jouer</strong> avec cette version pour la première fois. Ensuite, le lanceur ne revient plus à une version antérieure.</p>
+<p>Pour ajouter la mise à jour 1.21 pour Storylines et les images originales de Showdown, choisissez à nouveau <strong>Configurer</strong> dans le lanceur et sélectionnez votre <strong>mise à jour 1.21</strong>.</p>
+<h2>Fichiers</h2>
+<p>Seul le moteur du jeu a changé. Le serveur et le profil sont les mêmes que dans la beta.6.</p>
+<p>Vos questions et signalements sont les bienvenus dans la <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">communauté Show PC sur Discord</a> ou via les <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulaires de signalement</a>.</p>
+<p>Vous devez posséder votre propre copie du jeu. Ce projet n’est ni affilié à Sony Interactive Entertainment, San Diego Studio ou MLB, ni approuvé par ces entités.</p>
+<h2>Code source</h2>
+<ul>
+<li>Le code source du moteur du jeu se trouve à l’étiquette v0.3.2-beta.7, dans engine/ (GPL-2.0-or-later).</li>
+<li>Le code source du serveur se trouve à l’étiquette v0.3.2-beta.7, dans server/.</li>
+</ul>
