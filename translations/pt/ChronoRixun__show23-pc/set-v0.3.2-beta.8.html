@@ -1,0 +1,64 @@
+<p>Atualização beta 0.3.2-beta.8 do MLB The Show 23 no <a href="https://github.com/ChronoRixun/show-pc-launcher">launcher show-pc</a> (1.9.11 e posteriores).</p>
+<h2>Novidades</h2>
+<ul>
+<li><strong>Aquela pausa longa na imagem quando um novo rebatedor vai ao bastão quase sumiu.</strong> Nessa hora, o jogo calculava toda a iluminação do estádio de uma só vez e a imagem podia ficar parada por cerca de um quarto de segundo. Agora o jogo faz esse cálculo aos poucos. Se você prefere como era antes, pressione <strong>Insert</strong> ou <strong>L3 + R3</strong> no jogo, procure <strong>Display</strong>, desative <strong>Shorten the freeze when a new batter comes up</strong> (reduzir a pausa na imagem quando um novo rebatedor vai ao bastão) e reinicie o jogo. Nas partidas online, essa opção fica sempre desativada.</li>
+<li><strong>O Challenge of the Week voltou.</strong> No menu principal, role para baixo até <strong>Quick Play</strong>. Toda segunda-feira tem um novo confronto: um rebatedor, um arremessador e a chance de marcar o máximo de pontos que você conseguir até acumular nove strikes. Jogue quantas vezes quiser. Só conta a sua melhor rodada concluída na semana. Você pode sair de uma rodada e continuar depois, mas isso custa um strike. São 16 confrontos que se revezam. Suas pontuações ficam no seu PC. Não tem ranking online nem prêmios, mesmo que o jogo fale em sorteios.</li>
+<li><strong>Road to the Show: pacotes dos Dynamic Challenges.</strong> Se você vencer um Dynamic Challenge que promete um pacote de equipamentos, o pacote fica esperando por você em Diamond Dynasty, em <strong>Shop &gt; Packs &gt; Open Packs</strong>. Ele vem com um taco, um par de luvas de rebatida, uma luva de defesa ou um par de chuteiras da sua própria cópia do jogo. Para equipar o item em Road to the Show, abra seu Ballplayer no canto superior esquerdo e vá até <strong>Playstyle &gt; Equipment</strong>. O item aumenta um dos seus atributos. Agradecemos a <strong>AXI0M_</strong> por avisar a gente e enviar um log.</li>
+<li><strong>Sobre esses pacotes:</strong> você abre os pacotes em Diamond Dynasty. Se ainda não tem um time lá, crie um primeiro. Seus pacotes ficam esperando por você. Nós mesmos definimos as chances de conseguir cada item, a raridade e o bônus de cada um. Quando você já tiver todos os itens desses pacotes (40 no jogo normal), eles passam a dar Stubs no lugar dos itens.</li>
+<li><strong>Agora dá pra ver todas as missões de três programas de Diamond Dynasty.</strong> Em Forever Wonders, Kaiju Series e Career Tribute, algumas missões não abriam. Agora todos os grupos ficam na mesma página. O progresso que você já fez nessas missões conta.</li>
+<li><strong>O jogo respeita sua escolha de fechador.</strong> Em Diamond Dynasty, o arremessador que você coloca na vaga de fechador agora é o seu fechador na partida, mesmo que outra carta no seu bullpen tenha fechador como posição principal.</li>
+<li><strong>Generate Best Squad encontra mais cartas boas da sua coleção.</strong> Agora o jogo também leva em conta os jogadores que você conseguiu em pacotes e pode colocar um jogador em uma das suas posições secundárias se isso melhorar o time.</li>
+</ul>
+<h2>Testes</h2>
+<ul>
+<li><strong>Pausas na imagem:</strong> com uma RTX 5060 Ti, de dia e à noite, em Houston, Los Angeles e Anaheim, contamos as pausas de mais de 0,2 segundo quando um novo rebatedor ia ao bastão. Antes, isso acontecia com 78 de 121 rebatedores. Agora, aconteceu com 1 de 120. Nas imagens que comparamos, a iluminação parecia igual.</li>
+<li><strong>Challenge of the Week:</strong> jogamos 13 rodadas, saímos de uma delas e depois continuamos. Reiniciamos o jogo e a melhor pontuação ainda estava lá.</li>
+<li><strong>Pacotes:</strong> abrimos um pacote, equipamos as luvas de rebatida que vieram nele (+3 Contact), salvamos e reiniciamos o jogo. As luvas continuaram equipadas.</li>
+<li><strong>Programas:</strong> abrimos Forever Wonders, Kaiju Series e Career Tribute e rolamos a página até o último grupo. Todos os grupos e o progresso estavam lá, inclusive depois de reiniciar o jogo.</li>
+<li><strong>Com a atualização 1.21 instalada,</strong> em uma RTX 5070: jogamos uma entrada no Fenway Park. A imagem não ficou parada por mais de 0,2 segundo na vez de nenhum dos 11 rebatedores. Storylines abriu e os blocos dos programas tinham suas imagens.</li>
+<li><strong>Novo jogador:</strong> começamos do zero, criamos um time e chegamos ao primeiro arremesso em um Moment, em Mini Seasons, Conquest, Showdown, Play vs. CPU, March to October e Road to the Show. Também jogamos uma rodada de Challenge of the Week. Depois de reiniciar o jogo, tudo continuava lá.</li>
+<li><strong>Uma partida inteira:</strong> deixamos o computador jogar pelos dois times por nove entradas na RTX 5060 Ti. O jogo não travou e a imagem não ficou congelada. Quando 3 dos 81 novos rebatedores foram ao bastão, a imagem parou por mais de 0,2 segundo, no máximo 0,3 segundo.</li>
+<li><strong>Pacotes depois de um Moment:</strong> perdemos um Moment, fomos direto para <strong>Open Packs</strong> e abrimos um Choice Pack e um pacote normal.</li>
+</ul>
+<p>Ainda não testamos esta versão em placas de vídeo AMD ou Intel nem uma partida completa de nove entradas em Diamond Dynasty ou Franchise.</p>
+<p>No Diamond Dynasty, <strong>Delete</strong> apaga o elenco na hora, sem pedir confirmação. Se você só tem um elenco, não pode apagá-lo.</p>
+<h2>Problemas conhecidos</h2>
+<ul>
+<li>Em alguns lugares, você pode aparecer como “ScoutLocal” em vez do seu nome, por exemplo, no ranking do Challenge of the Week. Depois de Play vs. CPU, a página do resultado mostra um número longo no lugar da data.</li>
+<li>A imagem ainda pode parar por períodos mais curtos, de cerca de 0,2 a 0,3 segundo, em outros momentos, como na troca de cena. Contamos de uma a cinco pausas em cada partida curta de teste e dez na partida inteira.</li>
+<li>Os Dynamic Challenges que prometem estrelas de programa ainda não dão essas estrelas.</li>
+<li>No Challenge of the Week, o ranking que aparece durante uma rodada só é atualizado quando você sai do desafio.</li>
+<li>Nas partidas de Diamond Dynasty, alguns jogadores com acento no nome, como Jeremy Peña, às vezes aparecem com um rosto genérico no lugar do próprio rosto. Isso já acontecia e estamos trabalhando nisso.</li>
+<li>Em Road to the Show, se você entrar em campo no meio da vez de um rebatedor, a contagem de arremessos do seu companheiro de equipe pode deixar de fora os arremessos anteriores. As partidas que você já jogou mantêm os resultados salvos.</li>
+<li>Se você tem uma campanha do canal Stable e outra do canal Beta, cada uma só rende Bonus XP com a configuração de <strong>Play online</strong> usada ao iniciá-la.</li>
+<li>O botão <strong>Delete</strong> em <strong>File Management</strong> deixa o save onde está.</li>
+<li>As recompensas de March to October chegam na hora, mesmo que o jogo peça para você se conectar online. Conferimos o primeiro Reward Gate.</li>
+<li>Todas as cartas de um Choice Pack aparecem com “x1” até você abrir o pacote. Aí você vê quantas cópias de cada carta tem.</li>
+<li>Uma campanha que já mostra a mensagem “can not be authenticated by this console” continua mostrando a mensagem.</li>
+<li>Se outro programa bloquear os dois arquivos de registro de March to October na inicialização, a campanha pode perder o direito a Bonus XP em definitivo. O save continua intacto.</li>
+<li>Antes de abrir uma campanha copiada de March to October em uma beta mais antiga, desative <strong>Play online</strong> nessa instalação.</li>
+<li>Para restaurar uma cópia de segurança mais antiga, primeiro mova a pasta <strong>user</strong> inteira para outro lugar. Depois copie o backup para o local original.</li>
+<li>Guarde uma cópia de segurança dos saves importantes. Ainda não testamos o que acontece se faltar energia durante uma gravação.</li>
+<li>Se o aviso de falha ao salvar aparecer e o seu save estiver em ordem, por favor, avise a gente.</li>
+<li>Se outro programa bloquear um arquivo por mais de cerca de um segundo, o jogo pode não conseguir ler aquele save até você reiniciar o jogo.</li>
+<li>Se March to October não conseguir salvar, feche o outro programa e escolha <strong>Save Progress &amp; Exit</strong> de novo. Evite <strong>Delete Files</strong>.</li>
+<li>Se você não conseguir abrir Storylines, procure o motivo sob o título “NETWORK ERROR”. Confira se você tem a atualização 1.21 ou se há algum mod que substitui os menus.</li>
+<li>Se o download das imagens parar, suas cartas especiais continuam lá. Escolha <strong>Download special cards</strong> de novo mais tarde para obter as imagens que faltam.</li>
+<li>Dois episódios de cada história não têm vídeo. O jogo marca esses episódios como assistidos assim que você os abre.</li>
+<li>Ainda precisamos testar uma partida online entre dois PCs nesta versão.</li>
+<li>Depois de uma desistência, o jogador que aceitou o desafio vê um resumo em branco. O resultado é salvo.</li>
+<li>Os desafios de Diamond Dynasty não têm o botão <strong>Decline</strong>. Pressione <strong>Circle</strong> para sair.</li>
+</ul>
+<h2>Como atualizar</h2>
+<p>No launcher show-pc, no canal <strong>Beta</strong>, abra as atualizações do jogo: <strong>MLB The Show 23 &gt; Settings &gt; Updates</strong> no launcher 1.9.16-beta.5 e posteriores, <strong>Settings &gt; Updates</strong> em versões anteriores como a 1.9.15. Escolha <strong>Check for updates</strong>, depois <strong>Download 0.3.2-beta.8</strong> e <strong>Update engine and server</strong>. O download é de cerca de 40 MB. Seus saves, progresso no Diamond Dynasty, configurações e cartas importadas ficam onde estão.</p>
+<p><strong>Para voltar à versão anterior:</strong> a opção <strong>Restore previous engine and server</strong> do launcher funciona até você clicar em <strong>Play</strong> nesta versão pela primeira vez. Depois disso, o launcher não volta a uma versão mais antiga.</p>
+<p>Para adicionar a atualização 1.21 para Storylines e as imagens originais de Showdown, execute <strong>Set up</strong> de novo no launcher e selecione a sua atualização na opção <strong>1.21 update</strong>.</p>
+<h2>Arquivos</h2>
+<p>O motor do jogo e o servidor mudaram. O perfil continua igual. O motor também recebeu duas pequenas correções nos cálculos da iluminação do estádio.</p>
+<p>Você pode enviar dúvidas e relatos na <a href="https://discord.gg/uJ729Q9TYJ" rel="nofollow">comunidade Show PC no Discord</a> ou pelos <a href="https://github.com/ChronoRixun/show23-pc/issues/new/choose">formulários de problemas</a>.</p>
+<p>Você precisa da sua própria cópia do jogo. Este projeto não tem vínculo com Sony Interactive Entertainment, San Diego Studio ou MLB nem conta com o aval dessas organizações.</p>
+<h2>Código-fonte</h2>
+<ul>
+<li>O código-fonte do motor do jogo está na tag v0.3.2-beta.8, em engine/ (GPL-2.0-or-later).</li>
+<li>O código-fonte do servidor está na tag v0.3.2-beta.8, em server/.</li>
+</ul>
